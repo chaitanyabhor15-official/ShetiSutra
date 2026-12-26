@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "version": "1.0",
+    "reviewedDate": "2026-12-24",
+    "soilSourceName": "ICAR & Soil Health Card Portal (Govt. of India)",
+    "soilSourceUrl": "https://soilhealth.dac.gov.in/",
+    "waterSourceName": "FAO-56 Irrigation & Drainage / ICAR Reference",
+    "waterSourceUrl": "https://icar.org.in/"
+  },
+  "soilThresholds": {
+    "ph": {
+      "acidicMax": 6.5,
+      "idealMax": 7.5,
+      "slightlyAlkalineMax": 8.2,
+      "unit": "pH"
+    },
+    "oc": {
+      "lowMax": 0.5,
+      "mediumMax": 0.75,
+      "unit": "%"
+    },
+    "ec": {
+      "normalMax": 1.0,
+      "criticalMax": 2.0,
+      "unit": "dS/m"
+    },
+    "n": {
+      "lowMax": 280,
+      "mediumMax": 560,
+      "unit": "kg/ha"
+    },
+    "p": {
+      "lowMax": 10,
+      "mediumMax": 25,
+      "unit": "kg/ha"
+    },
+    "k": {
+      "lowMax": 108,
+      "mediumMax": 280,
+      "unit": "kg/ha"
+    }
+  },
+  "soilFactors": {
+    "black": 0.92,
+    "clayey": 0.92,
+    "alluvial": 0.98,
+    "loamy": 1.0,
+    "red": 1.05,
+    "sandy": 1.1
+  },
+  "irrigationEfficiency": {
+    "drip": 0.9,
+    "sprinkler": 0.75,
+    "flood": 0.5
+  },
+  "cropWaterRefMmPerDay": {
+    "onion": { "initial": 2.5, "mid": 5.0, "late": 3.5 },
+    "grapes": { "initial": 2.0, "mid": 4.8, "late": 3.2 },
+    "sugarcane": { "initial": 3.0, "mid": 6.5, "late": 4.5 },
+    "cotton": { "initial": 2.5, "mid": 5.5, "late": 3.5 },
+    "soybean": { "initial": 2.2, "mid": 5.2, "late": 2.8 },
+    "wheat": { "initial": 2.0, "mid": 4.8, "late": 2.5 },
+    "rice": { "initial": 4.5, "mid": 6.8, "late": 4.2 },
+    "pomegranate": { "initial": 2.2, "mid": 4.5, "late": 3.2 },
+    "turmeric": { "initial": 2.5, "mid": 5.0, "late": 3.0 }
+  }
+}

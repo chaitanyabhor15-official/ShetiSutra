@@ -1,0 +1,447 @@
+/* =========================================================
+   ShetiSutra (शेतीसूत्र) - Stage 5D Agritech Lab CSS
+   Distinct visual identities for the 3 interactive tools:
+     1. Soil Health Analyzer  -> Warm Terracotta Soil (#C46542)
+     2. Water Calculator      -> Monsoon Sky Blue     (#2E7AA3)
+     3. Yield & Profit Est.   -> Harvest Amber/Green  (#D49022 / #2F7D4C)
+   ========================================================= */
+
+/* --- Cross-Stage Navigation Strip (5B / 5C / 5D) --- */
+.sw-stage-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-sage-border);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-xs);
+}
+
+.sw-stage-nav a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--color-charcoal);
+}
+
+.sw-stage-nav a:hover {
+  background: var(--color-sage-light);
+  color: var(--color-forest);
+}
+
+.sw-stage-nav a.active {
+  background: var(--color-forest);
+  color: #FFFFFF;
+}
+
+/* --- Tool Quick-Jump Cards --- */
+.sw-tool-switcher {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  margin-bottom: 30px;
+}
+
+.sw-switch-btn {
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border-light);
+  border-top: 4px solid var(--color-forest);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: var(--color-charcoal);
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+  text-decoration: none;
+}
+
+.sw-switch-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.sw-switch-btn.soil { border-top-color: var(--color-terra); }
+.sw-switch-btn.water { border-top-color: var(--color-sky); }
+.sw-switch-btn.yield { border-top-color: var(--color-wheat); }
+
+.sw-switch-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+}
+
+.sw-switch-btn.soil .sw-switch-icon { background: var(--color-terra-soft); color: var(--color-terra); }
+.sw-switch-btn.water .sw-switch-icon { background: var(--color-sky-soft); color: var(--color-sky); }
+.sw-switch-btn.yield .sw-switch-icon { background: var(--color-wheat-soft); color: var(--color-wheat-dark); }
+
+.sw-switch-title {
+  display: block;
+  font-weight: 800;
+  font-size: 0.99rem;
+  color: var(--color-forest-deep);
+}
+
+.sw-switch-sub {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--color-muted);
+}
+
+/* --- Distinct Tool Section Shell --- */
+.sw-module {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 36px;
+}
+
+.sw-module-banner {
+  position: relative;
+  min-height: 165px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  color: #FFFFFF;
+}
+
+.sw-module-banner img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sw-module-overlay {
+  position: absolute;
+  inset: 0;
+}
+
+.sw-module.soil .sw-module-overlay {
+  background: linear-gradient(95deg, rgba(112, 46, 26, 0.88) 0%, rgba(168, 82, 48, 0.62) 60%, rgba(112, 46, 26, 0.25) 100%);
+}
+
+.sw-module.water .sw-module-overlay {
+  background: linear-gradient(95deg, rgba(20, 68, 96, 0.88) 0%, rgba(46, 122, 163, 0.62) 60%, rgba(20, 68, 96, 0.25) 100%);
+}
+
+.sw-module.yield .sw-module-overlay {
+  background: linear-gradient(95deg, rgba(30, 74, 46, 0.88) 0%, rgba(162, 112, 22, 0.62) 65%, rgba(30, 74, 46, 0.25) 100%);
+}
+
+.sw-module-banner-content {
+  position: relative;
+  z-index: 2;
+  padding: 24px 28px;
+}
+
+.sw-module-tag {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  margin-bottom: 8px;
+}
+
+.sw-module-banner h2 {
+  font-size: clamp(1.38rem, 2.5vw, 1.85rem);
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+
+.sw-module-banner p {
+  font-size: 0.93rem;
+  color: rgba(255, 255, 255, 0.92);
+  max-width: 660px;
+}
+
+.sw-module-body {
+  padding: 26px;
+}
+
+.sw-workspace {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.sw-input-box {
+  background: var(--color-cloud);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  padding: 20px;
+}
+
+.sw-form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 13px;
+}
+
+/* --- Soil Health Parameter Meter Cards --- */
+.sw-soil-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.sw-param-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  padding: 13px 15px;
+}
+
+.sw-param-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.sw-param-name {
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--color-forest-deep);
+}
+
+.sw-param-val {
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--color-charcoal);
+}
+
+.sw-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.sw-status-ok { background: #E5F5E9; color: #1E6133; border: 1px solid #B5DFBF; }
+.sw-status-warn { background: #FFF4DC; color: #8A5807; border: 1px solid #EDD090; }
+.sw-status-bad { background: #FDEEEC; color: #962D20; border: 1px solid #EABEB8; }
+.sw-status-na { background: #EEF1EF; color: #54635A; border: 1px solid #CFD8D2; }
+
+.sw-meter-track {
+  height: 8px;
+  background: #E9EFEA;
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+  margin: 7px 0;
+}
+
+.sw-meter-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--color-forest);
+  transition: width 0.35s ease;
+}
+
+.sw-meter-fill.warn { background: var(--color-wheat); }
+.sw-meter-fill.bad { background: #C44D34; }
+.sw-meter-fill.na { background: #BAC5BD; }
+
+.sw-param-guide {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  line-height: 1.48;
+}
+
+/* --- Water Volume Readout & Comparison Bars --- */
+.sw-water-hero-kpi {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.sw-water-stat {
+  background: var(--color-sky-soft);
+  border: 1px solid var(--color-sky-border);
+  border-left: 5px solid var(--color-sky);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+}
+
+.sw-water-stat span {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #1F5B7D;
+}
+
+.sw-water-stat strong {
+  display: block;
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  font-weight: 800;
+  color: #144460;
+  line-height: 1.2;
+}
+
+.sw-bar-chart {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.sw-bar-row {
+  display: grid;
+  grid-template-columns: 92px 1fr auto;
+  gap: 10px;
+  align-items: center;
+  font-size: 0.84rem;
+}
+
+.sw-bar-label {
+  font-weight: 700;
+  color: var(--color-charcoal);
+}
+
+.sw-bar-track {
+  height: 14px;
+  background: #ECF2EF;
+  border-radius: var(--radius-pill);
+  overflow: hidden;
+}
+
+.sw-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  background: var(--color-sky);
+  transition: width 0.35s ease;
+}
+
+.sw-bar-fill.drip { background: #2F7D4C; }
+.sw-bar-fill.sprinkler { background: #2E7AA3; }
+.sw-bar-fill.flood { background: #C46542; }
+.sw-bar-fill.rev { background: #2F7D4C; }
+.sw-bar-fill.exp { background: #D49022; }
+.sw-bar-fill.loss { background: #C44D34; }
+
+.sw-bar-val {
+  font-weight: 800;
+  font-size: 0.82rem;
+  color: var(--color-forest-deep);
+  white-space: nowrap;
+}
+
+/* --- Yield Estimator KPI Tiles --- */
+.sw-yield-kpis {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.sw-yield-tile {
+  background: var(--color-cloud);
+  border: 1px solid var(--color-border-light);
+  border-top: 3px solid var(--color-forest);
+  border-radius: var(--radius-sm);
+  padding: 13px 14px;
+}
+
+.sw-yield-tile.rev { border-top-color: var(--color-forest); background: #F4FBF6; }
+.sw-yield-tile.exp { border-top-color: var(--color-wheat); background: #FFFBF0; }
+.sw-yield-tile.profit { border-top-color: #2F7D4C; background: #ECF7EF; }
+.sw-yield-tile.loss { border-top-color: #C44D34; background: #FEF2F0; }
+
+.sw-yield-tile span {
+  display: block;
+  font-size: 0.77rem;
+  font-weight: 700;
+  color: var(--color-muted);
+}
+
+.sw-yield-tile strong {
+  display: block;
+  font-size: clamp(1.08rem, 2vw, 1.32rem);
+  font-weight: 800;
+  color: var(--color-forest-deep);
+  margin-top: 2px;
+}
+
+.sw-yield-tile.loss strong { color: #962D20; }
+
+/* --- Formula & Assumptions Box --- */
+.sw-formula-box {
+  background: var(--color-cream-light);
+  border: 1px solid var(--color-cream-border);
+  border-radius: var(--radius-sm);
+  padding: 12px 15px;
+  font-size: 0.82rem;
+  color: var(--color-charcoal);
+  line-height: 1.58;
+  margin-top: 14px;
+}
+
+/* --- Saved Local Records List --- */
+.sw-saved-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.sw-saved-item {
+  background: var(--color-cloud);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+}
+
+/* --- Responsive Breakpoints --- */
+@media (min-width: 600px) {
+  .sw-tool-switcher { grid-template-columns: repeat(3, 1fr); }
+  .sw-form-grid { grid-template-columns: repeat(2, 1fr); }
+  .sw-soil-grid { grid-template-columns: repeat(2, 1fr); }
+  .sw-water-hero-kpi { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 960px) {
+  .sw-workspace { grid-template-columns: 1.05fr 1fr; }
+  .sw-yield-kpis { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 480px) {
+  .sw-module-body { padding: 16px; }
+  .sw-module-banner-content { padding: 18px; }
+  .sw-yield-kpis { grid-template-columns: 1fr; }
+  .sw-bar-row { grid-template-columns: 74px 1fr auto; gap: 6px; font-size: 0.78rem; }
+}

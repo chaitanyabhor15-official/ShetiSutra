@@ -1,0 +1,404 @@
+[
+  {
+    "id": "pm-kisan",
+    "category": "income",
+    "code": "PM-KISAN",
+    "name": {
+      "mr": "पीएम-किसान सन्मान निधी योजना",
+      "en": "PM-KISAN Samman Nidhi",
+      "hi": "पीएम-किसान सम्मान निधि योजना"
+    },
+    "intro": {
+      "mr": "देशातील पात्र भूमिधारक शेतकरी कुटुंबांना शेतीच्या गरजांसाठी थेट आर्थिक मदत देणारी केंद्र सरकारची प्रमुख योजना.",
+      "en": "A central government scheme providing direct income support to eligible landholding farmer families across India to meet agricultural input needs.",
+      "hi": "देश के पात्र भूमिधारक किसान परिवारों को खेती की जरूरतों के लिए सीधी आर्थिक सहायता देने वाली केंद्र सरकार की प्रमुख योजना।"
+    },
+    "eligibility": {
+      "mr": "ज्या शेतकरी कुटुंबाच्या नावावर लागवडीयोग्य जमीन आहे ते पात्र आहेत. अपवाद: संस्थात्मक जमीनधारक, आयकरदाते, व्यावसायिक (डॉक्टर/वकील/इंजिनिअर/सीए), तसेच ₹१०,००० किंवा अधिक मासिक पेन्शन घेणारे सेवानिवृत्त कर्मचारी (चतुर्थ श्रेणी/एमटीएस वगळून).",
+      "en": "All landholding farmer families with cultivable land in their names. Exclusions include institutional landholders, income tax payers, professionals (doctors, lawyers, engineers, CAs), and serving/retired government staff or pensioners receiving ₹10,000+ monthly (excluding MTS/Group D).",
+      "hi": "जिन किसान परिवारों के नाम पर खेती योग्य जमीन है वे पात्र हैं। अपवाद: संस्थागत भूमिधारक, आयकरदाता, पेशेवर (डॉक्टर/वकील/इंजीनियर/सीए) और ₹10,000 या अधिक मासिक पेंशन पाने वाले कर्मचारी (चतुर्थ श्रेणी/एमटीएस को छोड़कर)।"
+    },
+    "benefits": {
+      "mr": "दरवर्षी ₹६,००० ची आर्थिक मदत; प्रत्येक चार महिन्यांनी ₹२,००० चे तीन समान हप्ते थेट बँक खात्यात (DBT) जमा केले जातात.",
+      "en": "₹6,000 per year paid in three equal installments of ₹2,000 every four months directly into Aadhaar-linked bank accounts via Direct Benefit Transfer (DBT).",
+      "hi": "प्रति वर्ष ₹6,000 की आर्थिक सहायता, जो हर चार महीने में ₹2,000 की तीन समान किस्तों में सीधे बैंक खाते (DBT) में भेजी जाती है।"
+    },
+    "documents": {
+      "mr": [
+        "आधार कार्ड (अनिवार्य व ई-केवायसी पूर्ण)",
+        "जमिनीची कागदपत्रे (७/१२ उतारा व ८-अ)",
+        "आधार लिंक असलेले बँक पासबुक",
+        "सक्रिय मोबाईल क्रमांक"
+      ],
+      "en": [
+        "Aadhaar Card (mandatory with e-KYC)",
+        "Land ownership records (e.g., 7/12 & 8A / Khasra-Khatauni)",
+        "Aadhaar-linked bank passbook",
+        "Active mobile number"
+      ],
+      "hi": [
+        "आधार कार्ड (अनिवार्य व ई-केवाईसी सहित)",
+        "भूमि स्वामित्व दस्तावेज (खसरा/खतौनी या 7/12)",
+        "आधार से लिंक बैंक पासबुक",
+        "सक्रिय मोबाइल नंबर"
+      ]
+    },
+    "officialUrl": "https://pmkisan.gov.in/",
+    "sourceLabel": {
+      "mr": "अधिकृत संकेतस्थळ: pmkisan.gov.in",
+      "en": "Official portal: pmkisan.gov.in",
+      "hi": "आधिकारिक पोर्टल: pmkisan.gov.in"
+    }
+  },
+  {
+    "id": "pmfby",
+    "category": "insurance",
+    "code": "PMFBY",
+    "name": {
+      "mr": "प्रधानमंत्री पीक विमा योजना",
+      "en": "Pradhan Mantri Fasal Bima Yojana (PMFBY)",
+      "hi": "प्रधानमंत्री फसल बीमा योजना (PMFBY)"
+    },
+    "intro": {
+      "mr": "नैसर्गिक आपत्ती, अतिवृष्टी, दुष्काळ, कीड व रोगांमुळे पिकांचे नुकसान झाल्यास शेतकऱ्यांना विमा संरक्षण देणारी योजना.",
+      "en": "A government crop insurance scheme protecting farmers against financial loss from natural calamities, pests, diseases, and post-harvest risks.",
+      "hi": "प्राकृतिक आपदाओं, कीटों, रोगों और कटाई उपरांत जोखिमों से फसल नुकसान की स्थिति में किसानों को सुरक्षा देने वाली बीमा योजना।"
+    },
+    "eligibility": {
+      "mr": "अधिसूचित क्षेत्रातील अधिसूचित पिके घेणारे सर्व शेतकरी (कुळ व भाडेतत्त्वावरील शेतकऱ्यांसह) या योजनेसाठी पात्र आहेत.",
+      "en": "All farmers—including sharecroppers and tenant farmers—growing notified crops in notified areas during Kharif and/or Rabi seasons.",
+      "hi": "अधिसूचित क्षेत्रों में खरीफ या रबी की अधिसूचित फसलें उगाने वाले सभी किसान (बटाईदार व किरायेदार किसानों सहित) पात्र हैं।"
+    },
+    "benefits": {
+      "mr": "अत्यल्प विमा हप्ता: खरीप पिकांसाठी कमाल २%, रब्बी पिकांसाठी १.५% आणि व्यावसायिक/फळबाग पिकांसाठी ५% (उर्वरित हप्ता शासनाकडून अनुदानित).",
+      "en": "Uniform low farmer premium rates: maximum 2% for Kharif crops, 1.5% for Rabi crops, and 5% for commercial/horticultural crops; the balance is subsidized by the government.",
+      "hi": "बहुत कम प्रीमियम दरें: खरीफ फसलों के लिए अधिकतम 2%, रबी फसलों के लिए 1.5% और वाणिज्यिक/बागवानी फसलों के लिए 5% (शेष सरकार द्वारा अनुदानित)।"
+    },
+    "documents": {
+      "mr": [
+        "आधार कार्ड",
+        "जमिनीचा उतारा (७/१२) किंवा भाडेकरार पत्र",
+        "बँक पासबुक प्रत",
+        "पीक पेरणी घोषणापत्र / पीक नोंद",
+        "कर्ज खाते तपशील (पीक कर्जदार शेतकऱ्यांसाठी)"
+      ],
+      "en": [
+        "Aadhaar Card",
+        "Land record (7/12 extract / Khatauni) or tenancy agreement",
+        "Bank passbook copy",
+        "Sowing declaration / crop details",
+        "Loan account details (if loanee farmer)"
+      ],
+      "hi": [
+        "आधार कार्ड",
+        "भूमि दस्तावेज (खतौनी/7/12) या बटाईदारी/किराया प्रमाण",
+        "बैंक पासबुक की प्रति",
+        "बुवाई घोषणापत्र / फसल विवरण",
+        "ऋण खाते का विवरण (यदि ऋणी किसान हैं)"
+      ]
+    },
+    "officialUrl": "https://pmfby.gov.in/",
+    "sourceLabel": {
+      "mr": "अधिकृत संकेतस्थळ: pmfby.gov.in",
+      "en": "Official portal: pmfby.gov.in",
+      "hi": "आधिकारिक पोर्टल: pmfby.gov.in"
+    }
+  },
+  {
+    "id": "pm-kusum",
+    "category": "energy",
+    "code": "PM-KUSUM",
+    "name": {
+      "mr": "पीएम-कुसुम सौर ऊर्जा योजना",
+      "en": "PM-KUSUM Solar Agriculture Scheme",
+      "hi": "पीएम-कुसुम सौर कृषि योजना"
+    },
+    "intro": {
+      "mr": "शेतकऱ्यांना दिवसा व खात्रीशीर वीज उपलब्ध व्हावी आणि डिझेलवरील अवलंबित्व कमी व्हावे म्हणून सौर कृषी पंप व सौर ऊर्जा प्रकल्पांना प्रोत्साहन देणारी योजना.",
+      "en": "Promotes standalone solar agriculture pumps, solarization of grid-connected pumps, and farm-land solar plants to give farmers clean, reliable daytime power.",
+      "hi": "किसानों को दिन में भरोसेमंद बिजली देने और डीजल पर निर्भरता घटाने के लिए सौर कृषि पंप व सौर ऊर्जा संयंत्रों को बढ़ावा देने वाली योजना।"
+    },
+    "eligibility": {
+      "mr": "वैयक्तिक शेतकरी, शेतकरी गट, एफपीओ (FPO), जलवापर संस्था, सहकारी संस्था किंवा ग्रामपंचायत (राज्याच्या संबंधित पोर्टलवर लागू अटींनुसार).",
+      "en": "Individual farmers, farmer groups, FPOs, Water User Associations, cooperatives, or panchayats (subject to state portal guidelines).",
+      "hi": "व्यक्तिगत किसान, किसान समूह, एफपीओ, जल उपयोगकर्ता संघ, सहकारी समितियाँ या पंचायतें (राज्य पोर्टल नियमों के अनुसार)।"
+    },
+    "benefits": {
+      "mr": "घटक अ: नापिक/पडीक जमिनीवर २ मेगावॅटपर्यंत सौर ऊर्जा प्रकल्प. घटक ब: स्वतंत्र सौर कृषी पंपासाठी केंद्र व राज्य अनुदान (नियमांनुसार ३०%–५०% व राज्य वाटा). घटक क: विद्यमान ग्रिड-जोडलेल्या पंपांचे सौर ऊर्जेत रूपांतर.",
+      "en": "Component A: Up to 2 MW solar plants on barren/fallow land. Component B: Subsidy support (central/state rules) for standalone solar pumps. Component C: Solarization of existing grid-connected pumps.",
+      "hi": "घटक अ: बंजर/परती भूमि पर 2 मेगावाट तक सौर संयंत्र। घटक ब: स्वतंत्र सौर कृषि पंपों पर केंद्र व राज्य अनुदान। घटक क: मौजूदा ग्रिड पंपों का सौर्यीकरण।"
+    },
+    "documents": {
+      "mr": [
+        "आधार कार्ड",
+        "जमिनीची कागदपत्रे (७/१२ उतारा किंवा भाडेकरार)",
+        "बँक पासबुक प्रत",
+        "पासपोर्ट आकाराचे छायाचित्र",
+        "आधार लिंक मोबाईल क्रमांक"
+      ],
+      "en": [
+        "Aadhaar Card",
+        "Land ownership extract or lease agreement",
+        "Bank passbook copy",
+        "Passport-size photographs",
+        "Aadhaar-linked mobile number"
+      ],
+      "hi": [
+        "आधार कार्ड",
+        "भूमि स्वामित्व दस्तावेज या लीज समझौता",
+        "बैंक पासबुक की प्रति",
+        "पासपोर्ट आकार के फोटो",
+        "आधार से लिंक मोबाइल नंबर"
+      ]
+    },
+    "officialUrl": "https://pmkusum.mnre.gov.in/",
+    "sourceLabel": {
+      "mr": "अधिकृत संकेतस्थळ: pmkusum.mnre.gov.in",
+      "en": "Official portal: pmkusum.mnre.gov.in",
+      "hi": "आधिकारिक पोर्टल: pmkusum.mnre.gov.in"
+    }
+  },
+  {
+    "id": "pmksy",
+    "category": "irrigation",
+    "code": "PMKSY",
+    "name": {
+      "mr": "प्रधानमंत्री कृषी सिंचन योजना (ठिबक/तुषार)",
+      "en": "Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)",
+      "hi": "प्रधानमंत्री कृषि सिंचाई योजना (PMKSY)"
+    },
+    "intro": {
+      "mr": "'हर खेत को पानी' आणि 'प्रति थेंब अधिक पीक' या उद्देशाने सूक्ष्म सिंचन (ठिबक व तुषार) आणि जलसंधारणास प्रोत्साहन देणारी योजना.",
+      "en": "Aims for 'Har Khet Ko Pani' (water to every field) and 'Per Drop More Crop' by expanding protective irrigation and micro-irrigation systems.",
+      "hi": "'हर खेत को पानी' और 'प्रति बूँद अधिक फसल' के उद्देश्य से सूक्ष्म सिंचाई (ड्रिप व स्प्रिंकलर) और जल संरक्षण को बढ़ावा देने वाली योजना।"
+    },
+    "eligibility": {
+      "mr": "स्वतःच्या नावावर जमीन व पाण्याचा स्रोत असलेले सर्व पात्र शेतकरी (महाराष्ट्रात महाडीबीटी पोर्टलद्वारे अर्ज स्वीकारले जातात).",
+      "en": "Farmers seeking protective irrigation and water-use efficiency (micro-irrigation components are implemented through state agriculture portals such as MahaDBT in Maharashtra).",
+      "hi": "सिंचाई सुविधा और सूक्ष्म सिंचाई अपनाने के इच्छुक सभी पात्र किसान (महाराष्ट्र में महाडीबीटी पोर्टल के माध्यम से आवेदन)।"
+    },
+    "benefits": {
+      "mr": "ठिबक व तुषार सिंचन संच बसवण्यासाठी नियमानुसार अनुदान; पाण्याच्या अपव्ययात घट आणि उत्पादनक्षमतेत वाढ.",
+      "en": "Financial subsidies for installing drip and sprinkler systems and water-harvesting structures; reduces water wastage and improves crop yield efficiency.",
+      "hi": "ड्रिप व स्प्रिंकलर प्रणाली और जल संरक्षण संरचनाओं पर नियमानुसार अनुदान; पानी की बचत और बेहतर उत्पादकता।"
+    },
+    "documents": {
+      "mr": [
+        "आधार कार्ड",
+        "जमिनीचा उतारा व पाण्याच्या स्रोताचा पुरावा (वीजबिल/विहीर नोंद)",
+        "बँक पासबुक प्रत",
+        "जात प्रमाणपत्र (लागू प्रवर्गासाठी)"
+      ],
+      "en": [
+        "Aadhaar Card",
+        "Land papers & irrigation source proof (well/electricity bill)",
+        "Bank passbook copy",
+        "Caste certificate (if applying under SC/ST category)"
+      ],
+      "hi": [
+        "आधार कार्ड",
+        "भूमि दस्तावेज और सिंचाई स्रोत का प्रमाण",
+        "बैंक पासबुक की प्रति",
+        "जाति प्रमाणपत्र (लागू श्रेणी के लिए)"
+      ]
+    },
+    "officialUrl": "https://pmksy.gov.in/",
+    "sourceLabel": {
+      "mr": "अधिकृत संकेतस्थळ: pmksy.gov.in",
+      "en": "Official portal: pmksy.gov.in",
+      "hi": "आधिकारिक पोर्टल: pmksy.gov.in"
+    }
+  },
+  {
+    "id": "soil-health-card",
+    "category": "soil",
+    "code": "SHC",
+    "name": {
+      "mr": "मृदा आरोग्य पत्रिका योजना (Soil Health Card)",
+      "en": "Soil Health Card Scheme",
+      "hi": "मृदा स्वास्थ्य कार्ड योजना (Soil Health Card)"
+    },
+    "intro": {
+      "mr": "शेतकऱ्यांच्या शेतातील मातीची तपासणी करून त्यातील १२ घटकांची माहिती व संतुलित खत वापराच्या शिफारशी देणारी योजना.",
+      "en": "Tests farm soil across 12 nutrient and chemical parameters and gives farmers a crop-wise recommendation card for balanced fertilizer use.",
+      "hi": "खेत की मिट्टी के 12 प्रमुख मापदंडों की जाँच कर संतुलित उर्वरक उपयोग हेतु फसलवार सुझाव कार्ड देने वाली योजना।"
+    },
+    "eligibility": {
+      "mr": "देशातील सर्व शेतकरी पात्र; जमीन क्षेत्र किंवा उत्पन्नाची कोणतीही मर्यादा नाही.",
+      "en": "Open to all farmers across India with no landholding size or income restrictions.",
+      "hi": "देश के सभी किसानों के लिए खुली योजना; भूमि आकार या आय की कोई सीमा नहीं है।"
+    },
+    "benefits": {
+      "mr": "मातीतील नत्र, स्फुरद, पालाश, सेंद्रिय कर्ब, सामू (pH), ईसी व सूक्ष्म अन्नद्रव्यांचा अहवाल तसेच अनावश्यक रासायनिक खत खर्च कमी करण्यासाठी मार्गदर्शन.",
+      "en": "Reports 12 parameters (macro/micro-nutrients, pH, EC, organic carbon) every 3 years with tailored crop fertilizer advice to optimize input costs and yields.",
+      "hi": "हर 3 साल में 12 मापदंडों (प्रमुख व सूक्ष्म पोषक तत्व, pH, EC, जैविक कार्बन) की रिपोर्ट व अनावश्यक रासायनिक खाद खर्च घटाने हेतु मार्गदर्शन।"
+    },
+    "documents": {
+      "mr": [
+        "शेतकऱ्याचा मोबाईल क्रमांक व मूलभूत माहिती",
+        "जमिनीचा सर्व्हे/गट क्रमांक व नकाशा तपशील"
+      ],
+      "en": [
+        "Farmer contact details (mobile number)",
+        "Land location and survey/plot number for sample collection"
+      ],
+      "hi": [
+        "किसान का मोबाइल नंबर और मूल जानकारी",
+        "मिट्टी नमूना संग्रह हेतु भूमि का स्थान व खसरा/सर्वे नंबर"
+      ]
+    },
+    "officialUrl": "https://soilhealth.dac.gov.in/",
+    "sourceLabel": {
+      "mr": "अधिकृत संकेतस्थळ: soilhealth.dac.gov.in",
+      "en": "Official portal: soilhealth.dac.gov.in",
+      "hi": "आधिकारिक पोर्टल: soilhealth.dac.gov.in"
+    }
+  },
+  {
+    "id": "kcc",
+    "category": "credit",
+    "code": "KCC",
+    "name": {
+      "mr": "किसान क्रेडिट कार्ड योजना (KCC)",
+      "en": "Kisan Credit Card (KCC)",
+      "hi": "किसान क्रेडिट कार्ड योजना (KCC)"
+    },
+    "intro": {
+      "mr": "बियाणे, खते, शेती अवजारे व पूरक व्यवसायांसाठी (पशुपालन, दुग्धव्यवसाय, मत्स्यपालन) कमी व्याजदरात वेळेवर कर्ज उपलब्ध करून देणारी योजना.",
+      "en": "Single-window bank credit providing timely, affordable short-term loans for crop cultivation as well as animal husbandry, dairy, and fisheries.",
+      "hi": "खेती के साथ-साथ पशुपालन, डेयरी और मत्स्य पालन के लिए कम ब्याज दर पर समय पर ऋण देने वाली एकल-खिड़की बैंक योजना।"
+    },
+    "eligibility": {
+      "mr": "वैयक्तिक/संयुक्त जमीनधारक शेतकरी, कुळ व भाडेतत्त्वावरील शेतकरी, बचत गट (SHG/JLG) तसेच पशुपालन व मत्स्यपालन करणारे शेतकरी.",
+      "en": "Owner cultivators, joint borrowers, tenant farmers, oral lessees, sharecroppers, SHGs/JLGs, and dairy/fishery farmers.",
+      "hi": "भूमिधारक किसान, संयुक्त ऋणी, बटाईदार व किरायेदार किसान, स्वयं सहायता समूह (SHG/JLG) तथा पशुपालन व मत्स्य किसान।"
+    },
+    "benefits": {
+      "mr": "अल्पमुदतीच्या ₹३ लाखापर्यंतच्या पीक कर्जावर ७% व्याजदर व वेळेवर परतफेड केल्यास ३% प्रोत्साहन सवलतीने प्रभावी ४% व्याजदर; लागू नियमानुसार ₹२ लाखापर्यंत तारणमुक्त कर्ज व रुपे कार्ड सुविधा.",
+      "en": "Short-term crop loans up to ₹3 lakh at 7% p.a., reduced to effective 4% p.a. with 3% prompt repayment incentive; RuPay ATM card and collateral-free limits as per standard guidelines (up to ₹2 lakh).",
+      "hi": "₹3 लाख तक के अल्पकालिक फसल ऋण पर 7% ब्याज दर, समय पर भुगतान पर 3% छूट के साथ प्रभावी 4% दर; रुपे कार्ड और मानक नियमों के अनुसार ₹2 लाख तक बिना गारंटी ऋण सुविधा।"
+    },
+    "documents": {
+      "mr": [
+        "भरलेला केसीसी अर्ज",
+        "ओळख व पत्त्याचा पुरावा (आधार कार्ड, मतदार ओळखपत्र किंवा पॅन कार्ड)",
+        "जमिनीचा उतारा (७/१२ / खतौनी)",
+        "पासपोर्ट आकाराचे छायाचित्र"
+      ],
+      "en": [
+        "Completed KCC application form",
+        "Identity & address proof (Aadhaar, Voter ID, PAN, etc.)",
+        "Land holding records (7/12 / Khatauni)",
+        "Passport-size photographs"
+      ],
+      "hi": [
+        "भरा हुआ केसीसी आवेदन पत्र",
+        "पहचान व पते का प्रमाण (आधार, मतदाता पहचान पत्र, पैन आदि)",
+        "भूमि दस्तावेज (खसरा/खतौनी या 7/12)",
+        "पासपोर्ट आकार के फोटो"
+      ]
+    },
+    "officialUrl": "https://www.myscheme.gov.in/",
+    "sourceLabel": {
+      "mr": "माहिती पोर्टल: myscheme.gov.in / जवळची बँक",
+      "en": "Info portal: myscheme.gov.in / Participating banks",
+      "hi": "जानकारी पोर्टल: myscheme.gov.in / नजदीकी बैंक"
+    }
+  },
+  {
+    "id": "enam",
+    "category": "market",
+    "code": "e-NAM",
+    "name": {
+      "mr": "राष्ट्रीय कृषी बाजार (e-NAM)",
+      "en": "National Agriculture Market (e-NAM)",
+      "hi": "राष्ट्रीय कृषि बाजार (e-NAM)"
+    },
+    "intro": {
+      "mr": "'एक देश, एक बाजार' संकल्पनेतून देशातील कृषी उत्पन्न बाजार समित्या (APMC) ऑनलाइन जोडणारे पारदर्शक ई-ट्रेडिंग व्यासपीठ.",
+      "en": "A pan-India electronic trading portal linking APMC mandis into a unified national market for transparent bidding and better price discovery.",
+      "hi": "'एक देश, एक बाजार' की अवधारणा से देश की एपीएमसी मंडियों को ऑनलाइन जोड़ने वाला पारदर्शी ई-ट्रेडिंग पोर्टल।"
+    },
+    "eligibility": {
+      "mr": "शेतमाल विकणारे सर्व शेतकरी, शेतकरी उत्पादक कंपन्या (FPO) आणि परवानाधारक व्यापारी/खरेदीदार (नोंदणी मोफत).",
+      "en": "Individual farmers, Farmer Producer Organizations (FPOs), and licensed traders/buyers (free farmer registration).",
+      "hi": "कृषि उपज बेचने वाले सभी किसान, एफपीओ (FPO) और लाइसेंसधारी व्यापारी/खरीदार (किसान पंजीकरण निःशुल्क)।"
+    },
+    "benefits": {
+      "mr": "ऑनलाइन पारदर्शक लिलाव, देशभरातील खरेदीदारांपर्यंत पोहोच, मोफत गुणवत्ता तपासणी प्रयोगशाळा व विक्रीची रक्कम थेट बँक खात्यात.",
+      "en": "Transparent online bidding, wider buyer access across mandis, quality assaying support at integrated mandis, and direct bank payment settlement.",
+      "hi": "पारदर्शी ऑनलाइन बोली, अन्य मंडियों के खरीदारों तक पहुँच, गुणवत्ता जाँच सुविधा और बिक्री राशि का सीधा बैंक भुगतान।"
+    },
+    "documents": {
+      "mr": [
+        "ओळखपत्र (आधार कार्ड/मतदार कार्ड)",
+        "मोबाईल क्रमांक",
+        "बँक पासबुक किंवा रद्द केलेला धनादेश"
+      ],
+      "en": [
+        "Government ID proof (Aadhaar / Voter ID)",
+        "Mobile number",
+        "Bank passbook copy or cancelled cheque"
+      ],
+      "hi": [
+        "सरकारी पहचान पत्र (आधार / मतदाता कार्ड)",
+        "मोबाइल नंबर",
+        "बैंक पासबुक की प्रति या निरस्त चेक"
+      ]
+    },
+    "officialUrl": "https://www.enam.gov.in/",
+    "sourceLabel": {
+      "mr": "अधिकृत संकेतस्थळ: enam.gov.in (हेल्पलाइन: 1800-270-0224)",
+      "en": "Official portal: enam.gov.in (Helpline: 1800-270-0224)",
+      "hi": "आधिकारिक पोर्टल: enam.gov.in (हेल्पलाइन: 1800-270-0224)"
+    }
+  },
+  {
+    "id": "pocra",
+    "category": "maharashtra",
+    "code": "PoCRA",
+    "name": {
+      "mr": "नानाजी देशमुख कृषी संजीवनी प्रकल्प (पोकरा)",
+      "en": "Nanaji Deshmukh Krishi Sanjivani (PoCRA)",
+      "hi": "नानाजी देशमुख कृषि संजीवनी परियोजना (PoCRA)"
+    },
+    "intro": {
+      "mr": "महाराष्ट्र शासन व जागतिक बँकेच्या सहकार्याने दुष्काळप्रवण व हवामान बदलास संवेदनशील निवडक गावांसाठी राबवला जाणारा हवामान-अनुकूल शेती प्रकल्प.",
+      "en": "A Government of Maharashtra initiative with World Bank partnership supporting climate-resilient agriculture in selected drought-prone and salinity-affected villages.",
+      "hi": "महाराष्ट्र सरकार और विश्व बैंक की साझेदारी में सूखा-ग्रस्त व जलवायु संवेदनशील चयनित गाँवों के लिए जलवायु-अनुकूल कृषि परियोजना।"
+    },
+    "eligibility": {
+      "mr": "महाराष्ट्रातील प्रकल्पाअंतर्गत निवडलेल्या अधिसूचित गावांमधील पात्र शेतकरी, एफपीओ (FPO), शेतकरी गट व महिला बचत गट.",
+      "en": "Eligible farmers, FPOs, farmer interest groups, and women self-help groups residing in designated PoCRA project villages of Maharashtra.",
+      "hi": "महाराष्ट्र के चयनित PoCRA परियोजना गाँवों के पात्र किसान, एफपीओ, किसान समूह और महिला स्वयं सहायता समूह।"
+    },
+    "benefits": {
+      "mr": "शेततळे अस्तरीकरण, सूक्ष्म सिंचन, नवीन विहीर, कांदा चाळ, गांडूळ खत युनिट, शेडनेट/पॉलीहाऊस व कृषी यांत्रिकीकरणासाठी थेट अनुदान (DBT) व महाविस्तार-एआय सारखी सल्ला सेवा.",
+      "en": "DBT support for farm pond lining, micro-irrigation, onion storage (kanda chawl), vermicompost units, shade nets/polyhouses, farm mechanization, plus advisory tools like MahaVISTAAR-AI.",
+      "hi": "खेत तालाब लाइनिंग, सूक्ष्म सिंचाई, प्याज भंडारण (कांदा चाळ), वर्मीकम्पोस्ट इकाई, शेडनेट/पॉलीहाउस और कृषि यंत्रों हेतु DBT सहायता एवं महाविस्तार-AI सलाह सेवा।"
+    },
+    "documents": {
+      "mr": [
+        "आधार क्रमांक किंवा अ‍ॅग्रीस्टॅक शेतकरी ओळखपत्र (Farmer ID)",
+        "जमिनीची अद्ययावत कागदपत्रे (७/१२, ८-अ)",
+        "निवडलेल्या घटकासाठी पोर्टलवरील ऑनलाइन अर्ज"
+      ],
+      "en": [
+        "Aadhaar Number or AgriStack Farmer ID (OTP verification)",
+        "Updated land records (7/12, 8A extracts)",
+        "Online application for the chosen component"
+      ],
+      "hi": [
+        "आधार नंबर या एग्रीस्टैक किसान आईडी (OTP सत्यापन)",
+        "अद्यतन भूमि दस्तावेज (7/12, 8-अ)",
+        "चयनित घटक के लिए ऑनलाइन आवेदन"
+      ]
+    },
+    "officialUrl": "https://mahapocra.gov.in/",
+    "sourceLabel": {
+      "mr": "अधिकृत संकेतस्थळ: mahapocra.gov.in | महाडीबीटी: mahadbt.maharashtra.gov.in",
+      "en": "Official portal: mahapocra.gov.in | MahaDBT: mahadbt.maharashtra.gov.in",
+      "hi": "आधिकारिक पोर्टल: mahapocra.gov.in | महाडीबीटी: mahadbt.maharashtra.gov.in"
+    }
+  }
+]

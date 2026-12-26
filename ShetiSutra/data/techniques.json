@@ -1,0 +1,456 @@
+[
+  {
+    "id": "drip-irrigation",
+    "image": "assets/images/tech-drip.jpg",
+    "name": {
+      "mr": "ठिबक सिंचन (Drip Irrigation)",
+      "en": "Drip Irrigation",
+      "hi": "ड्रिप सिंचाई (टपक सिंचाई)"
+    },
+    "intro": {
+      "mr": "थेंब-थेंब पाणी थेट पिकाच्या मुळाजवळ देणारी ही आधुनिक जलसंधारण पद्धत आहे. कमी पाण्यात अधिक उत्पादन घेण्यासाठी ती अत्यंत उपयुक्त ठरते.",
+      "en": "A modern micro-irrigation method that delivers water drop by drop directly to the root zone, ideal for getting more crop per drop.",
+      "hi": "यह आधुनिक सूक्ष्म सिंचाई प्रणाली है जो पानी की एक-एक बूँद सीधे पौधे की जड़ों तक पहुँचाती है। कम पानी में अधिक उत्पादन के लिए यह अत्यंत उपयोगी है।"
+    },
+    "howItWorks": {
+      "mr": "विहीर किंवा बोअरवेलमधून पाणी फिल्टर युनिटद्वारे गाळून मुख्य व उपमुख्य पाइपलाइनमधून लॅटरल नळ्यांवाटे प्रत्येक रोपाजवळील ड्रीपरमधून थेंब-थेंब सोडले जाते.",
+      "en": "Water from a well, pond, or tank passes through filters and flows via main/sub-main pipes into lateral tubes fitted with emitters near each plant root.",
+      "hi": "कुएँ, तालाब या टैंक का पानी फिल्टर से छनकर मुख्य व उप-मुख्य पाइपों से होता हुआ लैटरल नलियों और ड्रिपर द्वारा सीधे जड़ों तक पहुँचता है।"
+    },
+    "steps": {
+      "mr": [
+        "जमिनीचा उतार, मातीचा प्रकार व पिकातील अंतर मोजून आराखडा तयार करा.",
+        "पाण्याच्या स्रोतानुसार स्क्रीन किंवा सँड फिल्टर आणि व्हेंचुरी बसवा.",
+        "मुख्य व उपमुख्य पीव्हीसी पाइपलाइन जमिनीखाली योग्य खोलीवर टाका.",
+        "पिकाच्या ओळीनुसार लॅटरल नळ्या आणि योग्य क्षमतेचे ड्रीपर्स जोडा.",
+        "नियमितपणे फिल्टर स्वच्छ करा व गरजेनुसार फ्लशिंग करा."
+      ],
+      "en": [
+        "Survey field slope, soil type, and crop spacing to prepare a layout plan.",
+        "Install a suitable filter unit (sand/screen/disc) and fertigation unit (venturi).",
+        "Lay main and sub-main PVC pipes underground across the plot.",
+        "Place lateral drip lines along crop rows with matched-discharge emitters.",
+        "Clean filters regularly and flush lateral ends to prevent clogging."
+      ],
+      "hi": [
+        "खेत का ढलान, मिट्टी का प्रकार और फसल की दूरी मापकर लेआउट बनाएँ।",
+        "पानी की गुणवत्ता के अनुसार फिल्टर और वेंचुरी (फर्टिगेशन इकाई) लगाएँ।",
+        "मुख्य और उप-मुख्य पाइपलाइन जमीन के नीचे सही गहराई पर बिछाएँ।",
+        "फसल की कतारों के साथ लैटरल नलियाँ और उचित क्षमता के ड्रिपर लगाएँ।",
+        "फिल्टर नियमित साफ करें और नलियों की फ्लशिंग करते रहें।"
+      ]
+    },
+    "advantages": {
+      "mr": [
+        "पारंपरिक सिंचनाच्या तुलनेत मोठ्या प्रमाणात पाण्याची बचत होते.",
+        "तण वाढ कमी होते व मजुरी खर्चात बचत होते.",
+        "पाण्यासोबत विद्राव्य खते (फर्टिगेशन) थेट मुळांजवळ देता येतात.",
+        "ओलसरपणामुळे येणाऱ्या काही बुरशीजन्य रोगांचा प्रादुर्भाव कमी होतो."
+      ],
+      "en": [
+        "Saves substantial irrigation water compared to flood/furrow methods.",
+        "Reduces weed growth between rows and lowers labor costs.",
+        "Enables precise fertigation (water-soluble fertilizers directly at roots).",
+        "Keeps foliage dry, reducing certain humidity-driven fungal diseases."
+      ],
+      "hi": [
+        "पारंपरिक सिंचाई की तुलना में भारी मात्रा में पानी की बचत होती है।",
+        "कतारों के बीच खरपतवार कम उगते हैं और मजदूरी घटती है।",
+        "पानी के साथ घुलनशील उर्वरक सीधे जड़ों तक दिए जा सकते हैं।",
+        "पत्तियाँ सूखी रहने से कुछ फफूँद जनित रोगों का प्रकोप कम होता है।"
+      ]
+    },
+    "suitableFor": {
+      "mr": "ऊस, द्राक्ष, डाळिंब, केळी, कांदा, भाजीपाला, कापूस आणि फळबागा.",
+      "en": "Sugarcane, grapes, pomegranate, banana, onion, vegetables, cotton, and fruit orchards.",
+      "hi": "गन्ना, अंगूर, अनार, केला, प्याज, सब्जियाँ, कपास और फल बाग।"
+    }
+  },
+  {
+    "id": "organic-farming",
+    "image": "assets/images/tech-organic.jpg",
+    "name": {
+      "mr": "सेंद्रिय शेती (Organic Farming)",
+      "en": "Organic Farming",
+      "hi": "जैविक खेती (Organic Farming)"
+    },
+    "intro": {
+      "mr": "रासायनिक खते व कीटकनाशकांचा वापर टाळून शेणखत, गांडूळखत, जीवामृत, हिरवळीची खते आणि नैसर्गिक कीड नियंत्रण यांच्या साहाय्याने केली जाणारी शाश्वत शेती.",
+      "en": "A sustainable farming system that avoids synthetic chemicals and relies on compost, vermicompost, green manure, crop rotation, and biological pest control.",
+      "hi": "रासायनिक उर्वरकों और कीटनाशकों से बचकर गोबर खाद, केंचुआ खाद, हरी खाद और प्राकृतिक कीट प्रबंधन से की जाने वाली टिकाऊ खेती।"
+    },
+    "howItWorks": {
+      "mr": "सेंद्रिय पदार्थांमुळे मातीतील उपयुक्त सूक्ष्मजीवांची संख्या वाढते, जमिनीचा सेंद्रिय कर्ब सुधारतो आणि पिकांची नैसर्गिक रोगप्रतिकारक शक्ती बळकट होते.",
+      "en": "Organic matter feeds beneficial soil microbes, builds humus and organic carbon, enhances water retention, and helps plants resist stress naturally.",
+      "hi": "जैविक पदार्थ मिट्टी के लाभकारी सूक्ष्मजीवों को बढ़ाते हैं, जैविक कार्बन सुधारते हैं और पौधों की प्राकृतिक रोग प्रतिरोधक क्षमता मजबूत करते हैं।"
+    },
+    "steps": {
+      "mr": [
+        "सेंद्रिय शेतीकडे टप्प्याटप्प्याने वळा; सुरुवातीला शेतातील एका भागावर प्रयोग करा.",
+        "माती परीक्षण करून शेणखत, कंपोस्ट आणि हिरवळीच्या खतांचा (उदा. ताग, धैंचा) वापर करा.",
+        "पिकांची फेरपालट आणि मिश्रपिके घ्या.",
+        "निंबोळी अर्क, दशपर्णी अर्क, सापळे व मित्रकीटकांद्वारे कीड नियंत्रण करा."
+      ],
+      "en": [
+        "Transition gradually by testing practices on a smaller plot first.",
+        "Apply compost, farmyard manure, and green manures (such as sunn hemp or dhaincha) after soil testing.",
+        "Follow crop rotation and mixed cropping to break pest cycles.",
+        "Use neem-based sprays, pheromone/sticky traps, and beneficial insects for pest control."
+      ],
+      "hi": [
+        "एकदम बदलने के बजाय पहले छोटे क्षेत्र में जैविक विधि का अभ्यास करें।",
+        "मिट्टी परीक्षण के बाद गोबर खाद, कम्पोस्ट और हरी खाद (सनई, ढैंचा) का प्रयोग करें।",
+        "कीट चक्र तोड़ने के लिए फसल चक्र और मिश्रित खेती अपनाएँ।",
+        "नीम अर्क, फेरोमोन ट्रैप और मित्र कीटों से कीट प्रबंधन करें।"
+      ]
+    },
+    "advantages": {
+      "mr": [
+        "जमिनीची सुपीकता व सेंद्रिय कर्ब दीर्घकाळ टिकून राहतो.",
+        "रसायनमुक्त अन्नधान्य व भाजीपाला मिळतो.",
+        "स्थानिक संसाधनांचा वापर केल्याने बाह्य खर्चावरील अवलंबित्व कमी होते.",
+        "पाणी धरून ठेवण्याची जमिनीची क्षमता सुधारते."
+      ],
+      "en": [
+        "Builds long-term soil health, structure, and organic carbon.",
+        "Produces chemical-residue-free food for families and markets.",
+        "Lowers dependence on costly purchased synthetic inputs.",
+        "Improves soil moisture retention and resilience to dry spells."
+      ],
+      "hi": [
+        "मिट्टी की उर्वरता और जैविक कार्बन लंबे समय तक बेहतर रहते हैं।",
+        "रासायनिक अवशेषों से मुक्त सुरक्षित भोजन प्राप्त होता है।",
+        "बाहरी महँगे आदानों पर निर्भरता कम होती है।",
+        "मिट्टी की नमी धारण करने की क्षमता बढ़ती है।"
+      ]
+    },
+    "suitableFor": {
+      "mr": "अन्नधान्य, डाळी, भाजीपाला, फळपिके, हळद व मसाले पिके.",
+      "en": "Cereals, pulses, vegetables, fruits, turmeric, and spice crops.",
+      "hi": "अनाज, दालें, सब्जियाँ, फल, हल्दी और मसाला फसलें।"
+    }
+  },
+  {
+    "id": "vermicomposting",
+    "image": "assets/images/tech-vermicompost.jpg",
+    "name": {
+      "mr": "गांडूळ खत निर्मिती (Vermicomposting)",
+      "en": "Vermicomposting",
+      "hi": "केंचुआ खाद निर्माण (Vermicomposting)"
+    },
+    "intro": {
+      "mr": "विशिष्ट जातीच्या गांडुळांच्या (उदा. आयसेनिया फोटिडा) मदतीने शेतातील काडीकचरा, पालापाचोळा व शेण यांचे उत्कृष्ट सेंद्रिय खतात रूपांतर करण्याची सोपी पद्धत.",
+      "en": "A simple on-farm process using composting earthworms (such as Eisenia fetida) to convert cow dung and crop residues into nutrient-rich organic manure.",
+      "hi": "विशेष केंचुओं (जैसे आइसीनिया फेटिडा) की सहायता से गोबर और खेत के जैविक कचरे को पोषक तत्वों से भरपूर खाद में बदलने की सरल विधि।"
+    },
+    "howItWorks": {
+      "mr": "गांडुळे सेंद्रिय कचरा खाऊन त्याची विष्ठा (कास्टिंग) बाहेर टाकतात, ज्यात वनस्पतींसाठी उपयुक्त पोषक तत्त्वे व सूक्ष्मजीव मोठ्या प्रमाणात असतात.",
+      "en": "Earthworms consume partially decomposed organic waste and excrete fine, dark castings rich in plant-available nutrients and beneficial microbes.",
+      "hi": "केंचुए अधसड़े जैविक कचरे को खाकर बारीक काली विष्ठा (कास्टिंग) निकालते हैं जो पौधों के लिए उपयोगी पोषक तत्वों व सूक्ष्मजीवों से भरपूर होती है।"
+    },
+    "steps": {
+      "mr": [
+        "सावलीच्या ठिकाणी ओलसरपणा टिकणारा गांडूळ खताचा बेड किंवा एचडीपीई वाफा तयार करा.",
+        "तळाशी वाळलेला पालापाचोळा किंवा नारळाचा काथ्या पसरून त्यावर अर्धवट कुजलेले शेण व कचरा थर द्या.",
+        "आवश्यकतेनुसार ओलावा ठेवून (साधारण ५०–६०%) वरून गांडुळे सोडा.",
+        "उन्हापासून व पावसापासून संरक्षणासाठी गोणपाटाने झाका व वेळोवेळी हलके पाणी शिंपडा.",
+        "सुमारे ४५–६० दिवसांत चहाच्या पत्तीसारखे दाणेदार खत तयार झाल्यावर चाळून वापरा."
+      ],
+      "en": [
+        "Set up a shaded pit or HDPE vermibed where rainwater cannot flood in.",
+        "Layer dry leaves or coco husk at the bottom, followed by partially decomposed cow dung and farm waste.",
+        "Maintain gentle moisture (around 50–60%) and release composting earthworms on top.",
+        "Cover with moist gunny bags to protect from direct sun and birds; sprinkle water periodically.",
+        "In roughly 45–60 days, harvest dark, tea-leaf-like granular compost and sieve carefully."
+      ],
+      "hi": [
+        "छायादार स्थान पर गड्ढा या एचडीपीई वर्मीबेड बनाएँ जहाँ बारिश का पानी न भरे।",
+        "नीचे सूखी पत्तियों की परत बिछाएँ, फिर अधसड़ा गोबर व जैविक कचरा डालें।",
+        "हल्की नमी (लगभग 50–60%) बनाए रखें और ऊपर केंचुए छोड़ें।",
+        "धूप व पक्षियों से बचाव के लिए गीले बोरों से ढँकें और समय-समय पर पानी छिड़कें।",
+        "लगभग 45–60 दिनों में चाय पत्ती जैसा दानेदार खाद तैयार होने पर छानकर उपयोग करें।"
+      ]
+    },
+    "advantages": {
+      "mr": [
+        "शेतातील कचऱ्याचे मौल्यवान खतात रूपांतर होते.",
+        "पिकांच्या वाढीस उपयुक्त सूक्ष्म अन्नद्रव्ये मिळतात.",
+        "घरच्या घरी कमी खर्चात तयार करता येते; अतिरिक्त खत विक्रीतून पूरक उत्पन्न मिळू शकते.",
+        "जमीन भुसभुशीत होऊन मुळांची वाढ चांगली होते."
+      ],
+      "en": [
+        "Recycles crop residues and animal dung into valuable manure.",
+        "Provides balanced micronutrients alongside organic matter.",
+        "Low-cost to produce at home; surplus can generate supplementary income.",
+        "Improves soil aeration and root development."
+      ],
+      "hi": [
+        "खेत के कचरे और गोबर का मूल्यवान खाद में सदुपयोग होता है।",
+        "जैविक पदार्थों के साथ आवश्यक सूक्ष्म पोषक तत्व भी मिलते हैं।",
+        "कम लागत में घर पर बनती है; अतिरिक्त खाद बेचकर पूरक आय हो सकती है।",
+        "मिट्टी भुरभुरी होती है और जड़ों का विकास अच्छा होता है।"
+      ]
+    },
+    "suitableFor": {
+      "mr": "सर्व प्रकारची फळबाग, भाजीपाला, ऊस, अन्नधान्य व परसबाग शेती.",
+      "en": "All fruit orchards, vegetables, sugarcane, field crops, and kitchen gardens.",
+      "hi": "सभी फल बाग, सब्जियाँ, गन्ना, खेत की फसलें और गृह वाटिकाएँ।"
+    }
+  },
+  {
+    "id": "mulching",
+    "image": "assets/images/tech-mulching.jpg",
+    "name": {
+      "mr": "आच्छादन तंत्रज्ञान (Mulching)",
+      "en": "Mulching",
+      "hi": "मल्चिंग (पलवार विधि)"
+    },
+    "intro": {
+      "mr": "पिकांच्या दोन ओळींमधील उघडी जमीन वाळलेला पालापाचोळा, उसाचे पाचट किंवा प्लॅस्टिक मल्चिंग पेपरने झाकण्याची प्रक्रिया म्हणजे आच्छादन.",
+      "en": "Covering bare soil between crop rows using organic residues (straw, dry leaves, sugarcane trash) or plastic mulch film to conserve moisture and suppress weeds.",
+      "hi": "फसल की कतारों के बीच की खुली मिट्टी को सूखी पत्तियों, पुआल, गन्ने की पत्तियों या प्लास्टिक मल्चिंग शीट से ढँकने की विधि।"
+    },
+    "howItWorks": {
+      "mr": "आच्छादनामुळे थेट सूर्यप्रकाश मातीवर पडत नाही; त्यामुळे पाण्याचे बाष्पीभवन घटते, तण उगवत नाही आणि मातीचे तापमान संतुलित राहते.",
+      "en": "The protective layer shields soil from direct sunlight, slows moisture evaporation, blocks weed germination, and moderates soil temperature.",
+      "hi": "यह आवरण सीधी धूप को रोकता है, जिससे नमी का वाष्पीकरण कम होता है, खरपतवार नहीं उगते और मिट्टी का तापमान संतुलित रहता है।"
+    },
+    "steps": {
+      "mr": [
+        "जमीन नांगरून व भुसभुशीत करून गरजेनुसार गादीवाफे तयार करा.",
+        "ठिबक सिंचनाच्या लॅटरल नळ्या वाफ्यावर अंथरा.",
+        "उसाचे पाचट, तूस किंवा योग्य जाडीचा मल्चिंग पेपर पसरून कडा मातीने दाबा.",
+        "रोपांच्या अंतरावर छिद्रे पाडून लागवड करा."
+      ],
+      "en": [
+        "Prepare smooth, well-tilled soil and shape raised beds if needed.",
+        "Place drip irrigation lateral lines along the beds before mulching.",
+        "Spread organic mulch (5–8 cm thick) or lay mulch film and anchor edges with soil.",
+        "Plant seedlings or seeds through spaced openings."
+      ],
+      "hi": [
+        "मिट्टी को भुरभुरा तैयार करें और आवश्यकतानुसार उठी हुई क्यारियाँ बनाएँ।",
+        "मल्चिंग से पहले क्यारियों पर ड्रिप सिंचाई की नलियाँ बिछाएँ।",
+        "जैविक पलवार (5–8 सेमी मोटी) या मल्चिंग फिल्म बिछाकर किनारों पर मिट्टी दबा दें।",
+        "उचित दूरी पर छेद बनाकर पौध या बीज लगाएँ।"
+      ]
+    },
+    "advantages": {
+      "mr": [
+        "बाष्पीभवन कमी झाल्याने जमिनीतील ओलावा अधिक काळ टिकतो.",
+        "तण नियंत्रणाचा व मजुरीचा खर्च वाचतो.",
+        "सेंद्रिय आच्छादन कुजून मातीत सेंद्रिय पदार्थ वाढतात.",
+        "मातीची धूप थांबते व फळे मातीच्या संपर्कातून खराब होत नाहीत."
+      ],
+      "en": [
+        "Retains soil moisture longer by reducing evaporation losses.",
+        "Dramatically cuts weeding effort and labor expense.",
+        "Organic mulches decompose to enrich soil carbon.",
+        "Prevents soil erosion and keeps low-growing fruits cleaner."
+      ],
+      "hi": [
+        "वाष्पीकरण घटने से मिट्टी में नमी अधिक समय तक बनी रहती है।",
+        "निराई-गुड़ाई का श्रम और खर्च काफी कम होता है।",
+        "जैविक मल्चिंग सड़कर मिट्टी में जैविक खाद का काम करती है।",
+        "मृदा क्षरण रुकता है और जमीन से लगे फल साफ रहते हैं।"
+      ]
+    },
+    "suitableFor": {
+      "mr": "भाजीपाला (टोमॅटो, मिरची, काकडी), कलिंगड, स्ट्रॉबेरी, ऊस आणि फळबागा.",
+      "en": "Vegetables (tomato, chilli, cucumber), watermelon, strawberry, sugarcane, and fruit orchards.",
+      "hi": "सब्जियाँ (टमाटर, मिर्च, खीरा), तरबूज, स्ट्रॉबेरी, गन्ना और फल बाग।"
+    }
+  },
+  {
+    "id": "intercropping",
+    "image": "assets/images/tech-intercropping.jpg",
+    "name": {
+      "mr": "आंतरपीक पद्धती (Intercropping)",
+      "en": "Intercropping",
+      "hi": "अंतरफसल प्रणाली (Intercropping)"
+    },
+    "intro": {
+      "mr": "एकाच हंगामात एकाच शेतात मुख्य पिकाबरोबर निश्चित ओळ प्रमाणात दुसरे पूरक पीक घेण्याची पद्धत म्हणजे आंतरपीक पद्धती.",
+      "en": "Growing two or more complementary crops simultaneously in the same field in definite row patterns to optimize land, sunlight, and risk resilience.",
+      "hi": "एक ही खेत और मौसम में मुख्य फसल के साथ निश्चित कतारों में दूसरी पूरक फसल उगाने की विधि, जिससे भूमि और धूप का बेहतर उपयोग होता है।"
+    },
+    "howItWorks": {
+      "mr": "मुख्य पीक व आंतरपीक यांच्या मुळांची खोली, वाढीचा काळ आणि अन्नद्रव्यांची गरज वेगवेगळी असल्याने दोन्ही पिके एकमेकांना स्पर्धा न करता वाढतात.",
+      "en": "By pairing crops with different root depths, maturity periods, and nutrient needs (like cereals with legumes), resources are shared efficiently and risk is spread.",
+      "hi": "अलग-अलग जड़ गहराई, अवधि और पोषण आवश्यकता वाली फसलों (जैसे अनाज के साथ दलहन) को साथ उगाने से संसाधनों का संतुलित उपयोग होता है।"
+    },
+    "steps": {
+      "mr": [
+        "मुख्य पिकाच्या उंचीशी व वाढीशी सुसंगत असे आंतरपीक निवडा (उदा. सोयाबीन + तूर).",
+        "निश्चित ओळ प्रमाण ठेवा (उदा. ४:२ किंवा ६:२ ओळी).",
+        "दोन्ही पिकांना पुरेसा सूर्यप्रकाश मिळेल असे अंतर राखा.",
+        "आंतरपिकाची काढणी मुख्य पिकाच्या आधी किंवा सोयीच्या वेळी करा."
+      ],
+      "en": [
+        "Select compatible pairs with different canopies and durations (e.g., Soybean + Pigeonpea).",
+        "Use a planned row ratio such as 4:2 or 6:2.",
+        "Keep adequate spacing so both crops receive enough sunlight and airflow.",
+        "Harvest the short-duration crop on time without disturbing the main crop."
+      ],
+      "hi": [
+        "समान संसाधनों के लिए प्रतिस्पर्धा न करने वाली पूरक फसल चुनें (जैसे सोयाबीन + अरहर)।",
+        "निश्चित कतार अनुपात रखें (जैसे 4:2 या 6:2)।",
+        "दोनों फसलों को पर्याप्त धूप और हवा मिले ऐसी दूरी बनाए रखें।",
+        "कम अवधि वाली फसल की समय पर कटाई करें ताकि मुख्य फसल प्रभावित न हो।"
+      ]
+    },
+    "advantages": {
+      "mr": [
+        "एखादे पीक हवामानामुळे प्रभावित झाले तरी दुसऱ्या पिकातून आधार मिळतो.",
+        "डाळवर्गीय आंतरपिकांमुळे जमिनीत नैसर्गिक नत्र स्थिरीकरण होते.",
+        "तण वाढ व कीड-रोगांचा प्रादुर्भाव कमी राहण्यास मदत होते.",
+        "जमिनीचा व पावसाच्या पाण्याचा पूर्ण क्षमतेने वापर होतो."
+      ],
+      "en": [
+        "Acts as natural risk insurance if one crop suffers weather or price loss.",
+        "Legume intercrops naturally fix nitrogen in the soil.",
+        "Suppresses weeds and helps reduce rapid pest spread.",
+        "Improves overall productivity per unit of land and rainfall."
+      ],
+      "hi": [
+        "एक फसल मौसम से प्रभावित होने पर दूसरी फसल से सुरक्षा मिलती है।",
+        "दलहनी अंतरफसलें मिट्टी में प्राकृतिक नाइट्रोजन स्थिरीकरण करती हैं।",
+        "खरपतवार और कीटों का फैलाव कम करने में सहायता मिलती है।",
+        "प्रति एकड़ भूमि और बारिश के पानी का बेहतर उपयोग होता है।"
+      ]
+    },
+    "suitableFor": {
+      "mr": "सोयाबीन + तूर, कापूस + मूग/उडीद, ऊस + कांदा/हरभरा, ज्वारी + तूर.",
+      "en": "Soybean + pigeonpea (tur), cotton + green/black gram, sugarcane + onion/chickpea, sorghum + pigeonpea.",
+      "hi": "सोयाबीन + अरहर, कपास + मूँग/उड़द, गन्ना + प्याज/चना, ज्वार + अरहर।"
+    }
+  },
+  {
+    "id": "polyhouse-farming",
+    "image": "assets/images/tech-polyhouse.jpg",
+    "name": {
+      "mr": "पॉलीहाऊस शेती (Polyhouse Farming)",
+      "en": "Polyhouse Farming",
+      "hi": "पॉलीहाउस खेती (Polyhouse Farming)"
+    },
+    "intro": {
+      "mr": "पारदर्शक अतिनील किरण प्रतिबंधक (UV-stabilized) प्लॅस्टिक आच्छादनाखाली संरक्षित वातावरणात उच्च मूल्याचा भाजीपाला व फुले यांची शेती करण्याची आधुनिक पद्धत.",
+      "en": "Protected cultivation inside structures covered with UV-stabilized polythene sheets to grow high-value vegetables and flowers under partially controlled conditions.",
+      "hi": "यूवी-स्टेबिलाइज्ड पॉलीथीन से ढँके ढाँचे के भीतर नियंत्रित वातावरण में उच्च मूल्य वाली सब्जियों और फूलों की संरक्षित खेती।"
+    },
+    "howItWorks": {
+      "mr": "पॉलीहाऊसमुळे अतिवृष्टी, गारपीट, तीव्र वारा आणि किडींपासून पिकाचे संरक्षण होते. आतमध्ये ठिबक सिंचन व फॉगर यंत्रणेद्वारे ओलावा व तापमान नियंत्रित ठेवले जाते.",
+      "en": "The structure shields crops from heavy rain, hailstorms, strong wind, and many insect pests, while drip irrigation and foggers regulate humidity and temperature.",
+      "hi": "यह ढाँचा फसलों को तेज बारिश, ओलावृष्टि, आंधी और कीटों से बचाता है, जबकि ड्रिप सिंचाई व फॉगर तापमान व नमी संतुलित रखते हैं।"
+    },
+    "steps": {
+      "mr": [
+        "पाण्याचा चांगला निचरा होणारी व सूर्यप्रकाश उपलब्ध असलेली जमीन निवडा.",
+        "तज्ज्ञांच्या सल्ल्याने व सरकारी योजनेची माहिती घेऊन रचना उभारा.",
+        "मातीचे निर्जंतुकीकरण करून गादीवाफे व ठिबक-फॉगर यंत्रणा बसवा.",
+        "मागणी व बाजारपेठेनुसार योग्य वाण निवडून व्यवस्थापन करा."
+      ],
+      "en": [
+        "Choose well-drained, flat land with good sunlight and reliable clean water.",
+        "Design and erect the structure using technical guidance (check state subsidy eligibility).",
+        "Sterilize soil, form raised beds, and fit drip and fogger irrigation lines.",
+        "Select market-aligned hybrids and maintain strict hygiene at entry points."
+      ],
+      "hi": [
+        "अच्छी जल निकासी, समतल भूमि, पर्याप्त धूप और स्वच्छ पानी स्रोत चुनें।",
+        "तकनीकी सलाह से ढाँचा तैयार करें (सरकारी अनुदान पात्रता अवश्य जाँचें)।",
+        "मिट्टी उपचारित कर उठी हुई क्यारियाँ तथा ड्रिप-फॉगर प्रणाली लगाएँ।",
+        "बाजार माँग के अनुसार किस्में चुनें और प्रवेश द्वार पर स्वच्छता रखें।"
+      ]
+    },
+    "advantages": {
+      "mr": [
+        "ऑफ-सीझन भाजीपाला व फुले उत्पादन घेता येते.",
+        "अतिवृष्टी, गारपीट व तीव्र उन्हापासून पिकाचे संरक्षण होते.",
+        "खुल्या शेतीच्या तुलनेत एकसारखा दर्जा व चांगले उत्पादन मिळते.",
+        "पाणी व खतांचा अचूक वापर करता येतो."
+      ],
+      "en": [
+        "Enables off-season production of high-value vegetables and flowers.",
+        "Protects sensitive crops from heavy rain, hailstorms, and harsh sun.",
+        "Produces uniform quality with lower exposure to external pests.",
+        "Allows precise control of water and nutrient application."
+      ],
+      "hi": [
+        "बेमौसमी उच्च मूल्य वाली सब्जियों और फूलों का उत्पादन संभव है।",
+        "ओलावृष्टि, तेज बारिश और कड़ी धूप से फसलों की सुरक्षा होती है।",
+        "खुले खेत की तुलना में एक समान गुणवत्ता वाला उत्पादन मिलता है।",
+        "पानी और पोषक तत्वों का सटीक उपयोग होता है।"
+      ]
+    },
+    "suitableFor": {
+      "mr": "रंगीत ढोबळी मिरची, इंग्रजी काकडी, चेरी टोमॅटो, जरबेरा, गुलाब आणि रोपवाटिका.",
+      "en": "Colored capsicum, seedless cucumber, cherry tomato, gerbera, rose, and seedling nurseries.",
+      "hi": "रंगीन शिमला मिर्च, बीज रहित खीरा, चेरी टमाटर, जरबेरा, गुलाब और नर्सरी।"
+    }
+  },
+  {
+    "id": "integrated-farming",
+    "image": "assets/images/tech-integrated.jpg",
+    "name": {
+      "mr": "एकात्मिक शेती पद्धती (Integrated Farming)",
+      "en": "Integrated Farming System",
+      "hi": "समन्वित कृषि प्रणाली (Integrated Farming)"
+    },
+    "intro": {
+      "mr": "केवळ एका पिकावर अवलंबून न राहता पीक उत्पादनासोबत दुग्धव्यवसाय, कुक्कुटपालन, शेळीपालन, मत्स्यपालन, मधुमक्षिका पालन व फळझाडांची सांगड घालणारी पद्धती.",
+      "en": "Combining crop cultivation with allied enterprises like dairy, poultry, goat rearing, fish farming, beekeeping, and horticulture so each unit supports the others.",
+      "hi": "केवल एक फसल पर निर्भर न रहकर खेती के साथ पशुपालन, मुर्गीपालन, बकरीपालन, मछलीपालन, मधुमक्खी पालन व बागवानी को जोड़ने वाली प्रणाली।"
+    },
+    "howItWorks": {
+      "mr": "एका घटकाचा कचरा किंवा उपउत्पादन दुसऱ्या घटकासाठी उपयुक्त इनपुट म्हणून वापरले जाते — जसे पिकांचे अवशेष गुरांचा चारा बनतात आणि शेण पिकांसाठी खत बनते.",
+      "en": "By-products from one unit serve as low-cost inputs for another—crop residues feed livestock, animal dung becomes compost/biogas for crops, and farm ponds support irrigation and fish.",
+      "hi": "एक इकाई का अवशेष दूसरी इकाई के लिए आदान बनता है—फसल अवशेष पशु चारा बनते हैं, गोबर से खाद/बायोगैस बनती है और खेत तालाब सिंचाई व मछलीपालन में काम आता है।"
+    },
+    "steps": {
+      "mr": [
+        "जमिनीचा आकार, पाण्याची उपलब्धता व बाजारपेठ लक्षात घेऊन २–३ पूरक व्यवसाय निवडा.",
+        "बांधावर फळझाडे व चारा पिकांची लागवड करा.",
+        "शेततळे व गांडूळ खत प्रकल्पासारख्या संरचनांची सांगड घाला.",
+        "वर्षातून नियमित उत्पन्न मिळेल असे पीक व व्यवसाय वेळापत्रक बनवा."
+      ],
+      "en": [
+        "Select 2–3 complementary allied activities matching land size, water, and local market.",
+        "Plant fodder grasses and fruit trees along field bunds.",
+        "Link components such as a farm pond, compost/vermicompost unit, and livestock shed.",
+        "Plan seasonal calendars for steady year-round cash flow."
+      ],
+      "hi": [
+        "भूमि, पानी और स्थानीय बाजार के अनुसार 2–3 पूरक व्यवसाय चुनें।",
+        "मेड़ों पर फलदार पेड़ और चारा फसलें लगाएँ।",
+        "खेत तालाब, कम्पोस्ट इकाई और पशुशाला को आपस में जोड़ें।",
+        "वर्षभर नियमित आय के लिए मौसमी कार्ययोजना बनाएँ।"
+      ]
+    },
+    "advantages": {
+      "mr": [
+        "एकाच पिकाच्या नुकसानीचा धोका मोठ्या प्रमाणात कमी होतो.",
+        "कुटुंबासाठी वर्षभर विविध पोषक अन्न व पूरक उत्पन्न मिळते.",
+        "शेतातील उपउत्पादनांचा पुनर्वापर होऊन खर्च घटतो.",
+        "पर्यावरणीय समतोल आणि मृदा आरोग्य सुधारते."
+      ],
+      "en": [
+        "Reduces financial risk compared to monocropping.",
+        "Generates steady year-round income and diverse household nutrition.",
+        "Recycles on-farm wastes, cutting external input expenses.",
+        "Supports ecological balance and resilient soil health."
+      ],
+      "hi": [
+        "एकल फसल की तुलना में आर्थिक जोखिम काफी कम होता है।",
+        "वर्षभर नियमित आय और परिवार के लिए विविध पोषक भोजन मिलता है।",
+        "खेत के अवशेषों के पुनर्चक्रण से बाहरी खर्च घटता है।",
+        "पर्यावरणीय संतुलन और मिट्टी का स्वास्थ्य बेहतर होता है।"
+      ]
+    },
+    "suitableFor": {
+      "mr": "लहान व मध्यम शेतकरी, कोरडवाहू भाग आणि कौटुंबिक शाश्वत शेती.",
+      "en": "Small and marginal farmers, rainfed regions, and sustainable family farms.",
+      "hi": "छोटे और सीमांत किसान, वर्षा आधारित क्षेत्र और टिकाऊ पारिवारिक खेती।"
+    }
+  }
+]

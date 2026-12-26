@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>पीक कॅलेंडर व ट्रॅकर | ShetiSutra</title>
+  <meta name="description" content="ShetiSutra पीक कॅलेंडर — लागवडीच्या तारखेवरून वाढीचे टप्पे व शेती कामांचे वैयक्तिक वेळापत्रक तयार करा.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5d1">
+  <link rel="stylesheet" href="css/pages.css?v=5d1">
+  <link rel="stylesheet" href="css/farmer-tools.css?v=5d1">
+  <link rel="stylesheet" href="css/maintenance.css?v=5d1">
+  <link rel="stylesheet" href="css/responsive.css?v=5d1">
+</head>
+<body data-page-title="title_crop_calendar">
+  <a href="#main-content" class="skip-link" data-i18n="skip_to_content">मुख्य मजकुराकडे जा</a>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-bar-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</span>
+      <span data-i18n="topbar_note">भारतीय शेतकऱ्यांसाठी बहुभाषिक कृषी ज्ञानमंच</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="ShetiSutra Home">
+        <img src="assets/icons/logo.svg" alt="ShetiSutra Logo" width="42" height="42">
+        <span class="brand-text">
+          <span class="brand-name">ShetiSutra</span>
+          <span class="brand-sub" data-i18n="brand_sub">शेतीसूत्र • कृषी माहिती पोर्टल</span>
+        </span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+          <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+          <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+          <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+          <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+          <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+          <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+          <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+          <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="mr" aria-pressed="true">मराठी</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिंदी</button>
+        </div>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menu_open_aria">☰</button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+        <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+        <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+        <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+        <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+        <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+        <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+        <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+        <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero page-hero-photo tint-blue cm-hero">
+      <img src="assets/images/crop-grapes.jpg" alt="नाशिक, महाराष्ट्रातील द्राक्ष बागेतील रांगा" class="page-hero-bg">
+      <div class="page-hero-overlay"></div>
+      <div class="container">
+        <p class="breadcrumb">
+          <a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a> /
+          <a href="crop-maintenance.html" data-i18n="cm_nav_hub">पीक व्यवस्थापन</a> /
+          <span data-i18n="cm_nav_calendar">पीक कॅलेंडर व ट्रॅकर</span>
+        </p>
+        <span class="cm-hero-chip" data-i18n="cm_cal_badge">वैयक्तिक हंगामी नियोजन</span>
+        <h1 class="page-hero-title" data-i18n="cm_cal_title">पीक कॅलेंडर आणि कामे ट्रॅकर</h1>
+        <p class="page-hero-desc" data-i18n="cm_cal_desc">पीक व लागवडीची तारीख निवडा आणि अंदाजित वाढीचे टप्पे तसेच स्वतःच्या शेती कामांची नोंद या ब्राउझरमध्ये जतन करा.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <nav class="cm-subnav" aria-label="Crop Maintenance sections">
+          <a href="crop-maintenance.html">🗂️ <span data-i18n="cm_nav_hub">पीक व्यवस्थापन</span></a>
+          <a href="crop-calendar.html" class="active">📅 <span data-i18n="cm_nav_calendar">पीक कॅलेंडर व ट्रॅकर</span></a>
+          <a href="crop-health.html">🛡️ <span data-i18n="ch_nav_hub">पीक आरोग्य</span></a>
+          <a href="farmer-tools.html">🧰 <span data-i18n="nav_farmer_tools">शेतकरी साधने</span></a>
+        </nav>
+
+        <!-- Crop + Sowing Date Generator -->
+        <div class="cm-controls-card">
+          <div class="cm-controls-grid">
+            <div class="form-group">
+              <label class="form-label" for="cmCalCrop" data-i18n="ft_label_crop">पीक</label>
+              <select id="cmCalCrop" class="form-control"></select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="cmSowingDate" data-i18n="cm_label_sowing_date">लागवड / पेरणी दिनांक</label>
+              <input type="date" id="cmSowingDate" class="form-control">
+            </div>
+            <button type="button" id="cmLoadPlanBtn" class="btn btn-gold" data-i18n="cm_btn_add_plan">+ वेळापत्रक ट्रॅकरमध्ये जोडा</button>
+          </div>
+          <p class="form-help mt-2" data-i18n="cm_timing_disclaimer">सूचना: वाढीचे टप्पे व कालावधी केवळ सामान्य मार्गदर्शनासाठी आहेत; वाण, हंगाम, जिल्हा, हवामान आणि लागवड पद्धतीनुसार प्रत्यक्ष वेळा बदलतात.</p>
+        </div>
+
+        <div id="cmCalStats" class="cm-stats-grid" aria-live="polite"></div>
+
+        <!-- Two-Column Workspace: Activity Tracker Form + Filtered List -->
+        <div class="cm-two-col mb-3">
+          <section class="panel-card">
+            <div class="panel-head" style="flex-wrap:wrap;gap:12px;">
+              <h2 class="panel-title" data-i18n="cm_sec_my_activities">माझ्या शेती कामांच्या नोंदी</h2>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;">
+                <select id="cmFilterCrop" class="form-control" aria-label="Filter by crop" style="width:auto;min-width:130px;"></select>
+                <select id="cmFilterStatus" class="form-control" aria-label="Filter by status" style="width:auto;min-width:130px;"></select>
+              </div>
+            </div>
+            <div id="cmTrackerList" class="cm-activity-list"></div>
+          </section>
+
+          <aside class="form-card">
+            <h2 class="panel-title mb-2" data-i18n="cm_sec_add_form">नवीन काम जोडा / संपादित करा</h2>
+            <div id="cmFormMsg" class="form-alert" style="display:none;" role="status"></div>
+            <form id="cmActivityForm" novalidate>
+              <div class="form-group mb-2">
+                <label class="form-label" for="cmActTitle" data-i18n="cm_label_act_title">कामाचे नाव</label>
+                <input type="text" id="cmActTitle" class="form-control" data-i18n-placeholder="cm_ph_act_title" placeholder="उदा. ठिबक फिल्टर स्वच्छता" required>
+              </div>
+              <div class="form-group mb-2">
+                <label class="form-label" for="cmActCrop" data-i18n="ft_label_crop">पीक</label>
+                <select id="cmActCrop" class="form-control"></select>
+              </div>
+              <div class="form-group mb-2">
+                <label class="form-label" for="cmActType" data-i18n="cm_label_act_type">कामाचा प्रकार</label>
+                <select id="cmActType" class="form-control"></select>
+              </div>
+              <div class="form-group mb-2">
+                <label class="form-label" for="cmActDate" data-i18n="cm_label_act_date">दिनांक</label>
+                <input type="date" id="cmActDate" class="form-control">
+              </div>
+              <div class="form-group mb-2">
+                <label class="form-label" for="cmActNotes" data-i18n="cm_label_notes">वैयक्तिक टिपा (ऐच्छिक)</label>
+                <textarea id="cmActNotes" class="form-control" rows="2" data-i18n-placeholder="cm_ph_notes" placeholder="उदा. सकाळी लवकर पूर्ण करणे..."></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" id="cmActSubmitBtn" class="btn btn-primary" data-i18n="cm_btn_add_activity">+ काम जोडा</button>
+                <button type="button" id="cmActCancelBtn" class="btn btn-outline" style="display:none;" data-i18n="ft_btn_cancel">रद्द करा</button>
+              </div>
+            </form>
+            <p class="form-help mt-2" data-i18n="cm_local_note">नोंदी केवळ या ब्राउझरमध्ये स्थानिकरीत्या साठवल्या जातात; कोणत्याही सर्व्हरवर पाठवल्या जात नाहीत.</p>
+          </aside>
+        </div>
+
+        <!-- Visual Growth-Stage Timeline -->
+        <section class="mt-4">
+          <div class="section-header" style="margin-bottom:18px;">
+            <h2 class="section-title" data-i18n="cm_sec_timeline">पिकाच्या वाढीचे टप्पे (अंदाजित तारखांसह)</h2>
+          </div>
+          <div id="cmCalTimeline" class="cm-timeline"></div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/icons/logo.svg" alt="ShetiSutra Logo" width="40" height="40">
+            <span><span class="footer-brand-name">ShetiSutra</span><span class="footer-brand-sub">शेतीसूत्र</span></span>
+          </div>
+          <p class="footer-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</p>
+          <p class="footer-desc" data-i18n="footer_desc">भारतीय शेतकऱ्यांसाठी, विशेषतः महाराष्ट्रातील शेतकऱ्यांसाठी मराठी, इंग्रजी आणि हिंदीतील माहितीपूर्ण कृषी पोर्टल.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_pages">महत्त्वाची पृष्ठे</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+            <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+            <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+            <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_more">अधिक माहिती</h3>
+          <ul class="footer-links">
+            <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+            <li><a href="crop-maintenance.html" data-i18n="cm_nav_hub">पीक व्यवस्थापन</a></li>
+            <li><a href="crop-health.html" data-i18n="ch_nav_hub">पीक आरोग्य</a></li>
+            <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_official">उपयुक्त सरकारी दुवे</h3>
+          <ul class="footer-links">
+            <li><a href="https://icar.org.in/" target="_blank" rel="noopener noreferrer">ICAR ↗</a></li>
+            <li><a href="https://mpkv.ac.in/" target="_blank" rel="noopener noreferrer">MPKV Rahuri ↗</a></li>
+            <li><a href="https://ppqs.gov.in/" target="_blank" rel="noopener noreferrer">PPQS / CIB&amp;RC ↗</a></li>
+            <li><a href="https://krishi.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer">Maharashtra Agri ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ShetiSutra</span>
+        <span data-i18n="footer_note">SYBCA शैक्षणिक प्रकल्प • HTML5, CSS3 आणि Vanilla JavaScript ने निर्मित.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="वर जा" data-i18n-aria="back_top_aria">↑</button>
+
+  <script src="js/translations.js?v=5d1"></script>
+  <script src="js/main.js?v=5d1"></script>
+  <script src="js/farmer-storage.js?v=5d1"></script>
+  <script src="js/crop-maintenance.js?v=5d1"></script>
+</body>
+</html>

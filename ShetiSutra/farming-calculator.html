@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>शेती खर्च व नफा कॅल्क्युलेटर | ShetiSutra</title>
+  <meta name="description" content="ShetiSutra शेती खर्च, अपेक्षित उत्पन्न, निव्वळ नफा/तोटा आणि ब्रेक-ईवन दर कॅल्क्युलेटर व प्रिंट अहवाल.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5d1">
+  <link rel="stylesheet" href="css/pages.css?v=5d1">
+  <link rel="stylesheet" href="css/farmer-tools.css?v=5d1">
+  <link rel="stylesheet" href="css/responsive.css?v=5d1">
+</head>
+<body data-page-title="title_farming_calculator">
+  <a href="#main-content" class="skip-link" data-i18n="skip_to_content">मुख्य मजकुराकडे जा</a>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-bar-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</span>
+      <span data-i18n="topbar_note">भारतीय शेतकऱ्यांसाठी बहुभाषिक कृषी ज्ञानमंच</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="ShetiSutra Home">
+        <img src="assets/icons/logo.svg" alt="ShetiSutra Logo" width="42" height="42">
+        <span class="brand-text">
+          <span class="brand-name">ShetiSutra</span>
+          <span class="brand-sub" data-i18n="brand_sub">शेतीसूत्र • कृषी माहिती पोर्टल</span>
+        </span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+          <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+          <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+          <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+          <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+          <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+          <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+          <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+          <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="mr" aria-pressed="true">मराठी</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिंदी</button>
+        </div>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menu_open_aria">☰</button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+        <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+        <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+        <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+        <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+        <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+        <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+        <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+        <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero page-hero-photo tint-amber">
+      <img src="assets/images/crop-pomegranate.jpg" alt="डाळिंब फळबाग" class="page-hero-bg">
+      <div class="page-hero-overlay"></div>
+      <div class="container">
+        <p class="breadcrumb">
+          <a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a> /
+          <a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a> /
+          <span data-i18n="title_farming_calculator">शेती खर्च व नफा कॅल्क्युलेटर</span>
+        </p>
+        <h1 class="page-hero-title" data-i18n="ft_calc_hero_title">शेती खर्च व नफा कॅल्क्युलेटर</h1>
+        <p class="page-hero-desc" data-i18n="ft_calc_hero_desc">खर्च नोंदवा, अपेक्षित उत्पन्न तपासा, प्रति एकर/हेक्टर नफा काढा आणि प्रिंट करण्यायोग्य अहवाल तयार करा.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="demo-mode-banner">
+          <span class="demo-mode-icon" aria-hidden="true">ℹ️</span>
+          <div>
+            <strong data-i18n="ft_demo_notice_title">डेमो मोड सूचना:</strong>
+            <span data-i18n="ft_demo_notice_body">डेमो मोड – माहिती केवळ या ब्राउझरमध्ये स्थानिकरीत्या (localStorage) साठवली जाते. हे सुरक्षित खाते नाही.</span>
+          </div>
+        </div>
+
+        <div id="calcProfileStrip" class="profile-strip"></div>
+
+        <!-- Calculator Workspace -->
+        <div class="calc-layout">
+          <!-- Left Column: Forms & Expense Entries -->
+          <div class="calc-form-col">
+            <div id="editingRecordBanner" class="notice-banner notice-info" style="display:none;margin-bottom:0;"></div>
+
+            <form id="calcForm" class="form-card" novalidate>
+              <h2 class="panel-title mb-2" data-i18n="ft_sec_crop_details">१. पीक व उत्पादन तपशील</h2>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label class="form-label" for="calcCrop">
+                    <span data-i18n="ft_label_crop">पीक</span><span class="req-star" aria-hidden="true">*</span>
+                  </label>
+                  <select id="calcCrop" class="form-control" required></select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="calcSeason" data-i18n="ft_label_season">हंगाम (ऐच्छिक)</label>
+                  <select id="calcSeason" class="form-control"></select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="calcArea">
+                    <span data-i18n="ft_label_area">शेतीचे क्षेत्र</span><span class="req-star" aria-hidden="true">*</span>
+                  </label>
+                  <input type="number" id="calcArea" class="form-control" step="any" min="0" placeholder="0">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="calcAreaUnit" data-i18n="ft_label_area_unit">क्षेत्र एकक</label>
+                  <select id="calcAreaUnit" class="form-control"></select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="calcProduction" data-i18n="ft_label_production">अपेक्षित उत्पादन</label>
+                  <input type="number" id="calcProduction" class="form-control" step="any" min="0" placeholder="0">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="calcProdUnit" data-i18n="ft_label_prod_unit">उत्पादन एकक</label>
+                  <select id="calcProdUnit" class="form-control"></select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="calcPrice" data-i18n="ft_label_price">अपेक्षित विक्री दर (₹ / एकक)</label>
+                  <input type="number" id="calcPrice" class="form-control" step="any" min="0" placeholder="0">
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="calcNotes" data-i18n="ft_label_notes">टिपा (ऐच्छिक)</label>
+                  <input type="text" id="calcNotes" class="form-control" data-i18n-placeholder="ft_ph_notes" placeholder="उदा. ठिबक सिंचन...">
+                </div>
+              </div>
+
+              <!-- Expense Management Section -->
+              <hr style="border:none;border-top:1px solid var(--color-border-light);margin:24px 0;">
+              <h2 class="panel-title mb-2" data-i18n="ft_sec_expenses">२. खर्च व्यवस्थापन (भारतीय रुपये ₹)</h2>
+
+              <div class="expense-entry-form">
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label class="form-label" for="expCategory" data-i18n="ft_label_exp_cat">खर्च वर्गवारी</label>
+                    <select id="expCategory" class="form-control"></select>
+                  </div>
+
+                  <div class="form-group">
+                    <label class="form-label" for="expAmount" data-i18n="ft_label_exp_amt">रक्कम (₹)</label>
+                    <input type="number" id="expAmount" class="form-control" step="any" min="0" placeholder="0">
+                  </div>
+
+                  <div class="form-group full">
+                    <label class="form-label" for="expDescription" data-i18n="ft_label_exp_desc">तपशील (ऐच्छिक)</label>
+                    <input type="text" id="expDescription" class="form-control" data-i18n-placeholder="ft_ph_exp_desc" placeholder="उदा. नांगरणी / युरिया पिशव्या" maxlength="100">
+                  </div>
+                </div>
+                <div class="form-actions mt-2">
+                  <button type="button" id="expAddBtn" class="btn btn-primary btn-sm" data-i18n="ft_btn_add_expense">+ खर्च जोडा</button>
+                  <button type="button" id="expCancelBtn" class="btn btn-outline btn-sm" style="display:none;" data-i18n="ft_btn_cancel">रद्द करा</button>
+                </div>
+                <div id="expFeedback" class="feedback-msg" role="status" aria-live="polite"></div>
+              </div>
+
+              <p id="expenseEmptyMsg" class="form-help mb-2" data-i18n="ft_no_expenses_yet">अजून कोणताही खर्च जोडलेला नाही. वरील फॉर्ममधून प्रत्यक्ष खर्च भरा.</p>
+              <div id="expenseTableWrap" class="table-wrap mb-2" style="display:none;">
+                <table class="expense-list-table">
+                  <thead>
+                    <tr>
+                      <th data-i18n="ft_col_category">वर्गवारी</th>
+                      <th data-i18n="ft_col_description">तपशील</th>
+                      <th data-i18n="ft_col_amount">रक्कम</th>
+                      <th data-i18n="ft_col_actions">कृती</th>
+                    </tr>
+                  </thead>
+                  <tbody id="expenseListBody"></tbody>
+                </table>
+              </div>
+
+              <!-- Main Save / Print Actions -->
+              <div class="form-actions mt-3">
+                <button type="submit" id="calcSaveBtn" class="btn btn-primary" data-i18n="ft_btn_save_record">अंदाज जतन करा</button>
+                <button type="button" id="calcPrintBtn" class="btn btn-gold" data-i18n="ft_btn_print">अहवाल प्रिंट / PDF करा</button>
+                <button type="button" id="calcNewBtn" class="btn btn-outline" data-i18n="ft_btn_start_new">नवीन सुरू करा</button>
+              </div>
+              <div id="calcSaveFeedback" class="feedback-msg" role="status" aria-live="polite"></div>
+            </form>
+
+            <!-- Recent Saved Records Inline -->
+            <div class="panel-card">
+              <div class="panel-head">
+                <h2 class="panel-title" data-i18n="ft_sec_saved_records">मागील जतन अंदाज</h2>
+                <a href="farmer-dashboard.html" class="btn btn-outline btn-sm" data-i18n="ft_btn_dashboard">डॅशबोर्ड पहा</a>
+              </div>
+              <div id="calcSavedList"></div>
+              <p class="form-help mt-2" data-i18n="ft_local_sync_note">नोंदी केवळ या ब्राउझरपुरत्या मर्यादित आहेत; त्या इतर उपकरणांवर सिंक होत नाहीत किंवा सर्व्हरवर पाठवल्या जात नाहीत.</p>
+            </div>
+          </div>
+
+          <!-- Right Column: Sticky Financial Summary -->
+          <aside class="calc-summary-col" aria-label="Financial Summary">
+            <div class="summary-card">
+              <h2 class="panel-title mb-2" data-i18n="ft_sec_summary">३. आर्थिक सारांश (थेट गणना)</h2>
+              <div id="calcSummaryPanel"></div>
+
+              <h3 style="font-size:0.95rem;font-weight:800;color:var(--color-forest);margin:16px 0 10px;" data-i18n="ft_sec_cat_breakdown">वर्गवारीनुसार खर्च विभागणी</h3>
+              <div id="calcCategoryBars"></div>
+              <p class="form-help mt-3" data-i18n="ft_editing_hint">वरील फॉर्ममध्ये पीक, क्षेत्र आणि खर्च भरून अंदाज जतन करा किंवा थेट अहवाल प्रिंट करा.</p>
+            </div>
+          </aside>
+        </div>
+
+        <!-- Print-Ready Financial Report Sheet (Shown only when printing / Save as PDF) -->
+        <section id="printReportSheet" class="print-report" aria-label="Printable Farming Estimate Report"></section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/icons/logo.svg" alt="ShetiSutra Logo" width="40" height="40">
+            <span><span class="footer-brand-name">ShetiSutra</span><span class="footer-brand-sub">शेतीसूत्र</span></span>
+          </div>
+          <p class="footer-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</p>
+          <p class="footer-desc" data-i18n="footer_desc">भारतीय शेतकऱ्यांसाठी, विशेषतः महाराष्ट्रातील शेतकऱ्यांसाठी मराठी, इंग्रजी आणि हिंदीतील माहितीपूर्ण कृषी पोर्टल.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_pages">महत्त्वाची पृष्ठे</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+            <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+            <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+            <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_more">अधिक माहिती</h3>
+          <ul class="footer-links">
+            <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+            <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+            <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+            <li><a href="crop-health.html" data-i18n="ch_nav_hub">पीक आरोग्य</a></li>
+            <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+            <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_official">उपयुक्त सरकारी दुवे</h3>
+          <ul class="footer-links">
+            <li><a href="https://pmkisan.gov.in/" target="_blank" rel="noopener noreferrer">PM-KISAN ↗</a></li>
+            <li><a href="https://pmfby.gov.in/" target="_blank" rel="noopener noreferrer">PMFBY ↗</a></li>
+            <li><a href="https://mahadbt.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer">MahaDBT ↗</a></li>
+            <li><a href="https://www.enam.gov.in/" target="_blank" rel="noopener noreferrer">e-NAM ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ShetiSutra</span>
+        <span data-i18n="footer_note">SYBCA शैक्षणिक प्रकल्प • HTML5, CSS3 आणि Vanilla JavaScript ने निर्मित.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="वर जा" data-i18n-aria="back_top_aria">↑</button>
+
+  <script src="js/translations.js?v=5d1"></script>
+  <script src="js/main.js?v=5d1"></script>
+  <script src="js/farmer-storage.js?v=5d1"></script>
+  <script src="js/calculator-core.js?v=5d1"></script>
+  <script src="js/farmer-tools.js?v=5d1"></script>
+</body>
+</html>

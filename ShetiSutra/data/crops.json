@@ -1,0 +1,407 @@
+[
+  {
+    "id": "onion",
+    "category": "vegetable",
+    "image": "assets/images/crop-onion.jpg",
+    "name": {
+      "mr": "कांदा (Onion)",
+      "en": "Onion",
+      "hi": "प्याज (Onion)"
+    },
+    "season": {
+      "mr": "खरीप, रांगडा आणि रब्बी (प्रामुख्याने रब्बी साठवणुकीसाठी उत्तम)",
+      "en": "Kharif, Late Kharif (Rangda), and Rabi (best for storage)",
+      "hi": "खरीफ, देर खरीफ (रांगडा) और रबी (भंडारण के लिए रबी उत्तम)"
+    },
+    "soil": {
+      "mr": "चांगला निचरा होणारी मध्यम काळी ते भुसभुशीत गाळाची जमीन (सामू ६.५ ते ७.५)",
+      "en": "Well-drained medium black to sandy loam soil (pH 6.5–7.5)",
+      "hi": "अच्छी जल निकासी वाली मध्यम काली से बलुई दोमट मिट्टी (pH 6.5–7.5)"
+    },
+    "cultivation": {
+      "mr": "गादीवाफ्यावर ४०–४५ दिवसांची रोपे तयार करून १५ × १० सेमी अंतरावर पुनर्लागवड करावी. चांगले कुजलेले शेणखत व संतुलित खत व्यवस्थापन आवश्यक आहे.",
+      "en": "Raise seedlings on raised beds for 40–45 days and transplant at 15 × 10 cm spacing. Apply well-decomposed farmyard manure and balanced nutrients.",
+      "hi": "उठी हुई क्यारियों में 40–45 दिनों तक पौध तैयार कर 15 × 10 सेमी की दूरी पर रोपाई करें। अच्छी तरह सड़ी गोबर खाद व संतुलित उर्वरक डालें।"
+    },
+    "irrigation": {
+      "mr": "लागवडीनंतर लगेच हलके पाणी द्यावे. त्यानंतर जमिनीच्या प्रकारानुसार ७–१० दिवसांच्या अंतराने पाणी द्यावे. ठिबक सिंचनाने पाण्याची बचत व चांगली वाढ होते.",
+      "en": "Give light irrigation immediately after transplanting, then every 7–10 days depending on soil type. Drip irrigation saves water and improves bulb uniformity.",
+      "hi": "रोपाई के तुरंत बाद हल्की सिंचाई करें, फिर मिट्टी के अनुसार 7–10 दिनों के अंतराल पर सिंचाई करें। ड्रिप सिंचाई से पानी की बचत और समान बढ़वार होती है।"
+    },
+    "harvesting": {
+      "mr": "लागवडीनंतर सुमारे १००–१३० दिवसांत पात पिवळी पडून वाकू लागल्यावर काढणी करावी. कांदे सावलीत सुकवून हवादार कांदा चाळीत साठवावेत.",
+      "en": "Harvest about 100–130 days after transplanting when tops turn yellow and fall over. Cure bulbs in shade before storing in ventilated structures (kanda chawl).",
+      "hi": "रोपाई के लगभग 100–130 दिन बाद पत्तियाँ पीली पड़कर झुकने पर खुदाई करें। भंडारण से पहले प्याज को छाया में सुखाएँ और हवादार स्थान में रखें।"
+    },
+    "region": {
+      "mr": "नाशिक, पुणे, अहिल्यानगर, सोलापूर, धुळे",
+      "en": "Nashik, Pune, Ahilyanagar, Solapur, Dhule",
+      "hi": "नासिक, पुणे, अहिल्यानगर, सोलापुर, धुले"
+    },
+    "summary": {
+      "mr": "महाराष्ट्रातील प्रमुख नगदी भाजीपाला पीक; योग्य साठवणुकीमुळे वर्षभर बाजारपेठेत मागणी राहते.",
+      "en": "A major cash vegetable crop of Maharashtra with strong year-round market demand when properly cured and stored.",
+      "hi": "महाराष्ट्र की प्रमुख नकदी सब्जी फसल; सही भंडारण से वर्षभर बाजार में माँग बनी रहती है।"
+    }
+  },
+  {
+    "id": "grapes",
+    "category": "fruit",
+    "image": "assets/images/crop-grapes.jpg",
+    "name": {
+      "mr": "द्राक्ष (Grapes)",
+      "en": "Grapes",
+      "hi": "अंगूर (Grapes)"
+    },
+    "season": {
+      "mr": "बहुवार्षिक फळबाग; ऑक्टोबर फळछाटणी व एप्रिल खरडछाटणी",
+      "en": "Perennial orchard; October fruiting pruning & April foundation pruning",
+      "hi": "बहुवर्षीय बाग; अक्टूबर फल छँटाई और अप्रैल आधार छँटाई"
+    },
+    "soil": {
+      "mr": "चांगला निचरा होणारी, खडीमिश्रित मध्यम काळी व चुनखडीमुक्त जमीन (सामू ६.५ ते ८.०)",
+      "en": "Well-drained loamy to gravelly medium black soil free from excess salinity (pH 6.5–8.0)",
+      "hi": "अच्छी जल निकासी वाली दोमट से मध्यम काली, कम क्षारीय मिट्टी (pH 6.5–8.0)"
+    },
+    "cultivation": {
+      "mr": "मांडव किंवा वाय-ट्रेलिस पद्धतीवर लागवड करतात. योग्य वेळी छाटणी, घड विरळणी आणि रोग-कीड नियंत्रणासाठी एकात्मिक व्यवस्थापन महत्त्वाचे आहे.",
+      "en": "Trained on bower (mandap) or Y-trellis systems. Timely pruning, bunch thinning, and integrated pest/disease management are essential for quality berries.",
+      "hi": "मण्डप या वाई-ट्रेलिस प्रणाली पर उगाया जाता है। समय पर छँटाई, गुच्छा विरलन और समन्वित कीट-रोग प्रबंधन गुणवत्ता के लिए आवश्यक हैं।"
+    },
+    "irrigation": {
+      "mr": "ठिबक सिंचन पद्धत सर्वोत्तम आहे. वाढीच्या टप्प्यानुसार व बाष्पीभवनानुसार नियमित पाणी व विद्राव्य खते (फर्टिगेशन) द्यावीत.",
+      "en": "Drip irrigation is standard and best suited. Schedule irrigation and water-soluble nutrients (fertigation) according to growth stage and evaporation.",
+      "hi": "ड्रिप सिंचाई सर्वोत्तम है। फसल की अवस्था और वाष्पीकरण के अनुसार पानी और घुलनशील उर्वरक (फर्टिगेशन) दें।"
+    },
+    "harvesting": {
+      "mr": "ऑक्टोबर छाटणीनंतर जातीनुसार सुमारे १२०–१५० दिवसांत द्राक्षात योग्य गोडी (टीएसएस १६–१८ ब्रिक्स) आल्यावर काढणी करावी.",
+      "en": "Harvest about 120–150 days after October pruning once berries reach desirable sweetness (16–18 °Brix TSS) depending on variety.",
+      "hi": "अक्टूबर छँटाई के लगभग 120–150 दिन बाद किस्म के अनुसार मिठास (16–18 ब्रिक्स) आने पर तुड़ाई करें।"
+    },
+    "region": {
+      "mr": "नाशिक, सांगली, सोलापूर, पुणे",
+      "en": "Nashik, Sangli, Solapur, Pune",
+      "hi": "नासिक, सांगली, सोलापुर, पुणे"
+    },
+    "summary": {
+      "mr": "निर्यातक्षम फळपीक म्हणून प्रसिद्ध; नाशिक जिल्हा भारताची द्राक्ष राजधानी म्हणून ओळखला जातो.",
+      "en": "Celebrated export-oriented fruit crop; Nashik district is widely recognized as India's grape capital.",
+      "hi": "निर्यात-योग्य प्रमुख फल फसल; नासिक जिला भारत की अंगूर राजधानी के रूप में जाना जाता है।"
+    }
+  },
+  {
+    "id": "sugarcane",
+    "category": "cash",
+    "image": "assets/images/crop-sugarcane.jpg",
+    "name": {
+      "mr": "ऊस (Sugarcane)",
+      "en": "Sugarcane",
+      "hi": "गन्ना (Sugarcane)"
+    },
+    "season": {
+      "mr": "आडसाली (जुलै–ऑगस्ट), पूर्वहंगामी (ऑक्टोबर–नोव्हेंबर), सुरू (जानेवारी–फेब्रुवारी)",
+      "en": "Adsali (July–Aug), Pre-seasonal (Oct–Nov), and Suru (Jan–Feb)",
+      "hi": "आडसाली (जुलाई–अगस्त), पूर्व-मौसमी (अक्टूबर–नवंबर) और सुरू (जनवरी–फरवरी)"
+    },
+    "soil": {
+      "mr": "खोल, कसदार, सेंद्रिय कर्बयुक्त आणि चांगला निचरा होणारी मध्यम ते भारी काळी जमीन",
+      "en": "Deep, fertile, organic-matter-rich medium to heavy black soil with good drainage",
+      "hi": "गहरी, उपजाऊ, जैविक पदार्थों से भरपूर और अच्छी जल निकासी वाली काली दोमट मिट्टी"
+    },
+    "cultivation": {
+      "mr": "पट्टा पद्धत किंवा जोडी ओळ पद्धतीने निरोगी बेणे (किंवा रोपे) वापरून लागवड करावी. पाचट आच्छादन व बाळबांधणी-मोठी बांधणी केल्यास उत्पादन सुधारते.",
+      "en": "Plant healthy setts or seedlings in paired-row or wide-row spacing. Trash mulching, interculturing, and earthing up support strong cane lodging resistance.",
+      "hi": "स्वस्थ टुकड़ों या पौधों की जोड़ी-कतार या चौड़ी-कतार विधि से बुवाई करें। पत्तियों की मल्चिंग करने और मिट्टी चढ़ाने से पैदावार बढ़ती है।"
+    },
+    "irrigation": {
+      "mr": "पाण्याचा कार्यक्षम वापर करण्यासाठी ठिबक सिंचन अत्यंत उपयुक्त ठरते; त्यामुळे पारंपरिक पाटाच्या तुलनेत पाण्याची मोठी बचत होते.",
+      "en": "Drip irrigation is highly beneficial for efficient water use, significantly saving water compared to conventional furrow flooding.",
+      "hi": "जल दक्षता के लिए ड्रिप सिंचाई अत्यंत उपयोगी है; यह पारंपरिक सिंचाई की तुलना में काफी पानी बचाती है।"
+    },
+    "harvesting": {
+      "mr": "हंगामानुसार १२–१८ महिन्यांत उसातील साखरेचे प्रमाण सर्वोच्च असताना जमिनीलगत धारदार कोयत्याने तोडणी करावी.",
+      "en": "Harvest at 12–18 months depending on planting season when sucrose content peaks, cutting stalks close to ground level.",
+      "hi": "मौसम के अनुसार 12–18 महीने में शर्करा की मात्रा अधिकतम होने पर जमीन की सतह से कटाई करें।"
+    },
+    "region": {
+      "mr": "कोल्हापूर, सांगली, सातारा, पुणे, सोलापूर, अहिल्यानगर",
+      "en": "Kolhapur, Sangli, Satara, Pune, Solapur, Ahilyanagar",
+      "hi": "कोल्हापुर, सांगली, सतारा, पुणे, सोलापुर, अहिल्यानगर"
+    },
+    "summary": {
+      "mr": "पश्चिम महाराष्ट्रातील आर्थिक कणा मानले जाणारे प्रमुख नगदी पीक; ठिबक व पाचट आच्छादनामुळे पाणी बचत शक्य.",
+      "en": "A backbone cash crop of Western Maharashtra; drip irrigation and trash mulching help cut its high water demand.",
+      "hi": "पश्चिम महाराष्ट्र की प्रमुख नकदी फसल; ड्रिप सिंचाई और मल्चिंग से पानी की बचत संभव है।"
+    }
+  },
+  {
+    "id": "cotton",
+    "category": "cash",
+    "image": "assets/images/crop-cotton.jpg",
+    "name": {
+      "mr": "कापूस (Cotton)",
+      "en": "Cotton",
+      "hi": "कपास (Cotton)"
+    },
+    "season": {
+      "mr": "खरीप (जून–जुलैमध्ये पुरेशा पावसानंतर पेरणी)",
+      "en": "Kharif (sown in June–July after sufficient monsoon rain)",
+      "hi": "खरीफ (पर्याप्त मानसून वर्षा के बाद जून–जुलाई में बुवाई)"
+    },
+    "soil": {
+      "mr": "मध्यम ते खोल काळी कसदार जमीन (रेगूर माती) कापसासाठी उत्तम मानली जाते.",
+      "en": "Medium to deep black cotton soil (regur) with good moisture retention and drainage",
+      "hi": "नमी धारण करने वाली और अच्छी जल निकासी वाली मध्यम से गहरी काली मिट्टी"
+    },
+    "cultivation": {
+      "mr": "जमिनीच्या मगदुरानुसार योग्य अंतरावर लागवड करावी. शेंडे खुडणे, आंतरमशागत आणि बोंडअळी नियंत्रणासाठी कामगंध सापळ्यांचा वापर उपयुक्त ठरतो.",
+      "en": "Maintain recommended spacing based on soil depth. Intercultivation, canopy management, and pheromone traps for bollworm monitoring help reduce losses.",
+      "hi": "मिट्टी की गहराई के अनुसार उचित दूरी पर बुवाई करें। निराई-गुड़ाई और गुलाबी सुंडी निगरानी के लिए फेरोमोन ट्रैप का उपयोग लाभकारी है।"
+    },
+    "irrigation": {
+      "mr": "कोरडवाहू क्षेत्रात पावसावर अवलंबून असले तरी पाते लागणे, फुले येणे आणि बोंडे भरण्याच्या अवस्थेत संरक्षित पाणी दिल्यास उत्पादन वाढते.",
+      "en": "Often rainfed, but protective irrigation during squaring, flowering, and boll development stages substantially stabilizes yields.",
+      "hi": "अधिकतर वर्षा आधारित, परंतु फूल आने और टिंडे बनने की अवस्था में संरक्षित सिंचाई से पैदावार बढ़ती है।"
+    },
+    "harvesting": {
+      "mr": "बोंडे पूर्णपणे फुटून कापूस कोरडा झाल्यावर सकाळच्या वेळी स्वच्छ वेचणी करावी आणि कोरड्या जागेत साठवावा.",
+      "en": "Pick cotton cleanly in dry morning hours after bolls open fully; keep lint dry and separate from dried leaves and trash.",
+      "hi": "टिंडे पूरी तरह खिलने और सूखने के बाद साफ-सुथरी चुनाई करें तथा कपास को सूखी जगह में संग्रहित करें।"
+    },
+    "region": {
+      "mr": "जळगाव, यवतमाळ, अकोला, अमरावती, वर्धा, नागपूर, छत्रपती संभाजीनगर",
+      "en": "Jalgaon, Yavatmal, Akola, Amravati, Wardha, Nagpur, Chhatrapati Sambhajinagar",
+      "hi": "जलगाँव, यवतमाल, अकोला, अमरावती, वर्धा, नागपुर, छत्रपति संभाजीनगर"
+    },
+    "summary": {
+      "mr": "विदर्भ, मराठवाडा आणि खान्देशातील प्रमुख तंतूमय नगदी पीक; एकात्मिक कीड व्यवस्थापन अत्यंत महत्त्वाचे आहे.",
+      "en": "Leading fiber cash crop across Vidarbha, Marathwada, and Khandesh; integrated pest management is vital.",
+      "hi": "विदर्भ, मराठवाड़ा और खानदेश की प्रमुख रेशेदार नकदी फसल; समन्वित कीट प्रबंधन अत्यंत आवश्यक है।"
+    }
+  },
+  {
+    "id": "soybean",
+    "category": "oilseed",
+    "image": "assets/images/crop-soybean.jpg",
+    "name": {
+      "mr": "सोयाबीन (Soybean)",
+      "en": "Soybean",
+      "hi": "सोयाबीन (Soybean)"
+    },
+    "season": {
+      "mr": "खरीप (जूनच्या शेवटच्या आठवड्यापासून जुलैच्या पहिल्या पंधरवड्यापर्यंत)",
+      "en": "Kharif (late June to mid-July after 75–100 mm rainfall)",
+      "hi": "खरीफ (75–100 मिमी वर्षा के बाद जून अंत से जुलाई मध्य तक)"
+    },
+    "soil": {
+      "mr": "चांगला निचरा होणारी मध्यम ते भारी काळी जमीन; पाणी साचून राहणारी जमीन टाळावी.",
+      "en": "Well-drained medium to heavy black soil; avoid waterlogged fields",
+      "hi": "अच्छी जल निकासी वाली मध्यम से भारी काली मिट्टी; जलभराव से बचें"
+    },
+    "cultivation": {
+      "mr": "पेरणीपूर्वी बियाण्याची उगवणशक्ती तपासून बीजप्रक्रिया (रायझोबियम व पीएसबी) करावी. बीबीएफ (रुंद वरंबा सरी) पद्धत पावसाच्या अनियमिततेत फायदेशीर ठरते.",
+      "en": "Test germination and treat seeds with Rhizobium and PSB before sowing. Broad Bed Furrow (BBF) planting helps manage both excess rain and dry spells.",
+      "hi": "बुवाई से पहले अंकुरण परीक्षण और राइजोबियम व पीएसबी से बीजोपचार करें। बीबीएफ (चौड़ी क्यारी-नाली) विधि अनियमित बारिश में उपयोगी है।"
+    },
+    "irrigation": {
+      "mr": "मुख्यतः खरीप पावसावर आधारित पीक. फुलोऱ्यात किंवा शेंगा भरताना पावसाचा ताण पडल्यास एक-दोन संरक्षित सिंचने फायदेशीर ठरतात.",
+      "en": "Primarily rainfed during Kharif. One or two protective irrigations during flowering and pod filling help prevent yield loss during dry spells.",
+      "hi": "मुख्यतः खरीफ वर्षा आधारित फसल। फूल आने या फली भरने के समय सूखे में 1–2 संरक्षित सिंचाइयाँ लाभकारी होती हैं।"
+    },
+    "harvesting": {
+      "mr": "९०–११० दिवसांत पाने पिवळी पडून शेंगा वाळल्यावर काढणी करावी. जास्त उशीर केल्यास शेंगा फुटून नुकसान होऊ शकते.",
+      "en": "Harvest in 90–110 days once leaves yellow and pods dry. Delaying harvest increases losses from pod shattering.",
+      "hi": "90–110 दिनों में पत्तियाँ पीली पड़ने और फलियाँ सूखने पर कटाई करें। देर करने से फलियाँ चटकने का नुकसान होता है।"
+    },
+    "region": {
+      "mr": "लातूर, नांदेड, बुलढाणा, अकोला, वाशिम, सांगली, सातारा",
+      "en": "Latur, Nanded, Buldhana, Akola, Washim, Sangli, Satara",
+      "hi": "लातूर, नांदेड़, बुलढाणा, अकोला, वाशिम, सांगली, सतारा"
+    },
+    "summary": {
+      "mr": "प्रथिने व तेलयुक्त महत्त्वाचे पीक; मुळांवरील गाठींद्वारे जमिनीत नत्र स्थिरीकरण करून सुपीकता वाढवते.",
+      "en": "Valuable protein and oilseed crop that fixes atmospheric nitrogen in soil, improving fertility for following crops.",
+      "hi": "प्रोटीन और तिलहन की प्रमुख फसल; जड़ों द्वारा नाइट्रोजन स्थिरीकरण कर मिट्टी की उर्वरता बढ़ाती है।"
+    }
+  },
+  {
+    "id": "wheat",
+    "category": "cereal",
+    "image": "assets/images/crop-wheat.jpg",
+    "name": {
+      "mr": "गहू (Wheat)",
+      "en": "Wheat",
+      "hi": "गेहूँ (Wheat)"
+    },
+    "season": {
+      "mr": "रब्बी (ऑक्टोबरचा शेवट ते नोव्हेंबरचा पहिला पंधरवडा)",
+      "en": "Rabi (late October to mid-November in cool season)",
+      "hi": "रबी (ठंडे मौसम में अक्टूबर अंत से नवंबर मध्य तक)"
+    },
+    "soil": {
+      "mr": "मध्यम ते भारी काळी, पाण्याचा योग्य निचरा होणारी सुपीक जमीन",
+      "en": "Medium to heavy fertile loamy or black soil with good drainage",
+      "hi": "अच्छी जल निकासी वाली मध्यम से भारी उपजाऊ दोमट या काली मिट्टी"
+    },
+    "cultivation": {
+      "mr": "सोयाबीन किंवा बाजरीनंतर जमीन चांगली तयार करून ओळीत (२२.५ सेमी अंतरावर) पेरणी करावी. सुरुवातीच्या ३०–३५ दिवसांत तण नियंत्रण महत्त्वाचे आहे.",
+      "en": "Prepare a fine seedbed and sow in lines about 22.5 cm apart. Weed control during the first 30–35 days prevents nutrient competition.",
+      "hi": "खेत अच्छी तरह तैयार कर लगभग 22.5 सेमी की कतारों में बुवाई करें। शुरुआती 30–35 दिनों में खरपतवार नियंत्रण जरूरी है।"
+    },
+    "irrigation": {
+      "mr": "संवेदनशील टप्प्यांवर (मुकुटमुळे फुटताना – २१ दिवसांनी, फुटवे, फुलोरा आणि दाणे भरताना) पाणी देणे अत्यावश्यक आहे.",
+      "en": "Irrigate at critical stages—especially crown root initiation (around 21 days after sowing), tillering, flowering, and grain filling.",
+      "hi": "संवेदनशील अवस्थाओं—विशेषकर ताज जड़ निकलने (21 दिन बाद), कल्ले फूटने, फूल आने और दाना भरने के समय—सिंचाई आवश्यक है।"
+    },
+    "harvesting": {
+      "mr": "पेरणीपासून सुमारे ११०–१२० दिवसांत दाणे कडक व पिवळसर सोनेरी झाल्यावर काढणी करून मळणी करावी.",
+      "en": "Harvest around 110–120 days after sowing when ears turn golden yellow and grains feel hard and dry.",
+      "hi": "बुवाई के लगभग 110–120 दिनों बाद बालियाँ सुनहरी पीली और दाने सख्त होने पर कटाई व गहाई करें।"
+    },
+    "region": {
+      "mr": "नाशिक, पुणे, अहिल्यानगर, जळगाव, नागपूर, कोल्हापूर",
+      "en": "Nashik, Pune, Ahilyanagar, Jalgaon, Nagpur, Kolhapur",
+      "hi": "नासिक, पुणे, अहिल्यानगर, जलगाँव, नागपुर, कोल्हापुर"
+    },
+    "summary": {
+      "mr": "देशातील मुख्य अन्नधान्य रब्बी पीक; वेळेवर पेरणी आणि थंडीचा काळ उत्पादनासाठी अत्यंत निर्णायक असतो.",
+      "en": "A staple Rabi food grain crop; timely sowing and cool winter temperatures are critical for good grain yield.",
+      "hi": "देश की प्रमुख रबी खाद्यान्न फसल; समय पर बुवाई और ठंडा मौसम अच्छी पैदावार के लिए निर्णायक हैं।"
+    }
+  },
+  {
+    "id": "rice",
+    "category": "cereal",
+    "image": "assets/images/crop-rice.jpg",
+    "name": {
+      "mr": "भात / तांदूळ (Rice)",
+      "en": "Rice (Paddy)",
+      "hi": "धान / चावल (Rice)"
+    },
+    "season": {
+      "mr": "खरीप (कोकण, मावळ व पूर्व विदर्भात प्रमुख) व काही भागात रब्बी/उन्हाळी",
+      "en": "Kharif (major in Konkan, Maval & East Vidarbha) and limited Rabi/summer",
+      "hi": "खरीफ (कोंकण, मावल व पूर्व विदर्भ में प्रमुख) और कुछ क्षेत्रों में रबी/ग्रीष्म"
+    },
+    "soil": {
+      "mr": "पाणी धरून ठेवणारी चिकणमाती किंवा गाळाची भारी जमीन भातासाठी उत्तम असते.",
+      "en": "Clayey or heavy alluvial soil capable of holding standing water well",
+      "hi": "पानी रोककर रखने में सक्षम चिकनी या भारी दोमट मिट्टी"
+    },
+    "cultivation": {
+      "mr": "पांढऱ्या मुळांची निरोगी रोपे तयार करून चारसूत्री किंवा एसआरआय (SRI) पद्धतीने पुनर्लागवड केल्यास बियाणे वाचते व फुटवे वाढतात.",
+      "en": "Transplant healthy young seedlings using methods like Four-Point (Char-Sutri) or SRI to save seed and promote vigorous tillering.",
+      "hi": "स्वस्थ पौध तैयार कर चारसूत्री या श्री (SRI) विधि से रोपाई करने से बीज की बचत होती है और अधिक कल्ले निकलते हैं।"
+    },
+    "irrigation": {
+      "mr": "वाढीच्या काळात खाचरात हलके पाणी राखावे. मात्र, पाण्याची अतिसाठवण टाळून फुटवे व पोटरीच्या अवस्थेत काळजी घ्यावी.",
+      "en": "Maintain shallow standing water during active vegetative and flowering stages; drain excess water before harvest.",
+      "hi": "बढ़वार और फूल आने की अवस्था में खेत में हल्का पानी बनाए रखें; कटाई से पहले अतिरिक्त पानी निकाल दें।"
+    },
+    "harvesting": {
+      "mr": "लोंब्या ८०–८५% पक्व होऊन सोनेरी दिसू लागल्यावर काढणी करून उन्हात वाळवून मळणी करावी.",
+      "en": "Harvest when 80–85% of panicles turn golden brown; dry sheaves properly before threshing and storage.",
+      "hi": "80–85% बालियाँ सुनहरी भूरी होने पर कटाई करें; गहाई और भंडारण से पहले अच्छी तरह सुखाएँ।"
+    },
+    "region": {
+      "mr": "रायगड, रत्नागिरी, ठाणे, पालघर, भंडारा, गोंदिया, गडचिरोली, कोल्हापूर",
+      "en": "Raigad, Ratnagiri, Thane, Palghar, Bhandara, Gondia, Gadchiroli, Kolhapur",
+      "hi": "रायगढ़, रत्नागिरी, ठाणे, पालघर, भंडारा, गोंदिया, गढ़चिरौली, कोल्हापुर"
+    },
+    "summary": {
+      "mr": "कोकण व पूर्व विदर्भातील प्रमुख अन्नधान्य पीक; पारंपरिक व स्थानिक वाणांचे संवर्धनही महत्त्वाचे.",
+      "en": "Major food staple of Konkan and Eastern Vidarbha; conserving indigenous local rice varieties builds climate resilience.",
+      "hi": "कोंकण और पूर्वी विदर्भ का मुख्य खाद्यान्न; देसी किस्मों का संरक्षण जलवायु अनुकूलन में सहायक है।"
+    }
+  },
+  {
+    "id": "pomegranate",
+    "category": "fruit",
+    "image": "assets/images/crop-pomegranate.jpg",
+    "name": {
+      "mr": "डाळिंब (Pomegranate)",
+      "en": "Pomegranate",
+      "hi": "अनार (Pomegranate)"
+    },
+    "season": {
+      "mr": "मृग बहार (जून–जुलै), हस्त बहार (सप्टेंबर–ऑक्टोबर), आंबिया बहार (जानेवारी–फेब्रुवारी)",
+      "en": "Three bahars: Mrig (June–July), Hasta (Sep–Oct), and Ambia (Jan–Feb)",
+      "hi": "तीन बहार: मृग (जून–जुलाई), हस्त (सितंबर–अक्टूबर) और आंबिया (जनवरी–फरवरी)"
+    },
+    "soil": {
+      "mr": "हलकी ते मध्यम, चांगला निचरा होणारी, थोडी चुनखडीयुक्त जमीनही डाळिंबास मानवते.",
+      "en": "Light to medium well-drained soil; tolerates mild alkalinity better than many fruit crops",
+      "hi": "हल्की से मध्यम, अच्छी जल निकासी वाली मिट्टी; थोड़ी क्षारीय भूमि भी सहन करता है"
+    },
+    "cultivation": {
+      "mr": "निरोगी कलमे/गुटीकलमे वापरून शिफारस केलेल्या अंतरावर लागवड करावी. बागेची स्वच्छता व तेलकट डाग रोग टाळण्यासाठी नियमित निरीक्षण गरजेचे आहे.",
+      "en": "Plant disease-free air-layered saplings at recommended spacing. Maintain orchard sanitation and monitor regularly against bacterial blight.",
+      "hi": "रोगमुक्त कलमों से उचित दूरी पर बाग लगाएँ। बाग की स्वच्छता रखें और जीवाणु झुलसा रोग की नियमित निगरानी करें।"
+    },
+    "irrigation": {
+      "mr": "कमी पाण्यात येणारे फळपीक; ठिबक सिंचनाने झाडाच्या वयानुसार व बहारानुसार मोजके पाणी द्यावे.",
+      "en": "Well suited to water-scarce regions; drip irrigation delivers measured water according to tree age and bahar stage.",
+      "hi": "कम पानी में होने वाली फल फसल; ड्रिप सिंचाई से पेड़ की उम्र और बहार के अनुसार संतुलित पानी दें।"
+    },
+    "harvesting": {
+      "mr": "फुले येऊन गेल्यानंतर सुमारे १५०–१८० दिवसांत फळांना आकर्षक रंग आल्यावर आणि ठोठावल्यावर धातूसारखा आवाज आल्यावर काढणी करावी.",
+      "en": "Harvest about 150–180 days after flowering when skin attains rich color and tapping produces a distinct metallic sound.",
+      "hi": "फूल आने के लगभग 150–180 दिन बाद रंग निखरने और हल्का थपथपाने पर धात्विक आवाज आने पर तुड़ाई करें।"
+    },
+    "region": {
+      "mr": "सोलापूर, नाशिक, सांगली, अहिल्यानगर, सातारा, पुणे",
+      "en": "Solapur, Nashik, Sangli, Ahilyanagar, Satara, Pune",
+      "hi": "सोलापुर, नासिक, सांगली, अहिल्यानगर, सतारा, पुणे"
+    },
+    "summary": {
+      "mr": "कमी पावसाच्या प्रदेशातील शेतकऱ्यांसाठी वरदान ठरणारे फळपीक; भारतात महाराष्ट्राचा वाटा मोठा.",
+      "en": "A resilient fruit crop for low-rainfall zones; Maharashtra is India's leading pomegranate-producing state.",
+      "hi": "कम वर्षा वाले क्षेत्रों के लिए उपयुक्त फल फसल; भारत के अनार उत्पादन में महाराष्ट्र अग्रणी है।"
+    }
+  },
+  {
+    "id": "turmeric",
+    "category": "spice",
+    "image": "assets/images/crop-turmeric.jpg",
+    "name": {
+      "mr": "हळद (Turmeric)",
+      "en": "Turmeric",
+      "hi": "हल्दी (Turmeric)"
+    },
+    "season": {
+      "mr": "खरीप (मे अखेर ते जून पहिला आठवडा)",
+      "en": "Kharif (planted late May to early June)",
+      "hi": "खरीफ (मई अंत से जून शुरुआत तक बुवाई)"
+    },
+    "soil": {
+      "mr": "भुसभुशीत, सेंद्रिय पदार्थयुक्त, पाण्याचा उत्तम निचरा होणारी मध्यम काळी किंवा लालसर जमीन",
+      "en": "Friable, organic-matter-rich, well-drained medium black or red loamy soil",
+      "hi": "भुरभुरी, जैविक पदार्थों से भरपूर, उत्तम जल निकासी वाली दोमट या काली मिट्टी"
+    },
+    "cultivation": {
+      "mr": "गादीवाफ्यावर निरोगी बेण्याची (कंदांची) लागवड करून उगवण झाल्यावर भर देणे व आच्छादन करणे फायदेशीर ठरते.",
+      "en": "Plant disease-free rhizomes on raised beds; earthing up and mulching with dry leaves retain moisture and improve rhizome growth.",
+      "hi": "उठी हुई क्यारियों में स्वस्थ कंद लगाएँ; मिट्टी चढ़ाने और सूखी पत्तियों की मल्चिंग से नमी बनी रहती है और कंद बढ़ते हैं।"
+    },
+    "irrigation": {
+      "mr": "जमिनीत सतत योग्य ओलावा आवश्यक; ठिबक सिंचन पद्धतीमुळे पाणी आणि मजुरी दोन्हीची बचत होते.",
+      "en": "Consistent soil moisture is needed; drip irrigation helps maintain ideal moisture while saving water and labor.",
+      "hi": "मिट्टी में निरंतर उचित नमी आवश्यक है; ड्रिप सिंचाई से पानी और श्रम दोनों की बचत होती है।"
+    },
+    "harvesting": {
+      "mr": "लागवडीनंतर ८–९ महिन्यांत पाने पिवळी पडून वाळू लागल्यावर कंद काढून स्वच्छ करावेत, शिजवून उन्हात वाळवावेत.",
+      "en": "Harvest 8–9 months after planting once leaves dry down. Clean rhizomes, boil/steam, and sun-dry before polishing.",
+      "hi": "रोपाई के 8–9 महीने बाद पत्तियाँ सूखने पर कंद निकालें; साफ कर उबालें और धूप में अच्छी तरह सुखाएँ।"
+    },
+    "region": {
+      "mr": "सांगली, सातारा, हिंगोली, नांदेड, वाशिम, कोल्हापूर",
+      "en": "Sangli, Satara, Hingoli, Nanded, Washim, Kolhapur",
+      "hi": "सांगली, सतारा, हिंगोली, नांदेड़, वाशिम, कोल्हापुर"
+    },
+    "summary": {
+      "mr": "औषधी व मसाल्याचे महत्त्वाचे पीक; सांगलीची हळद देशभरात गुणवत्ता व रंगासाठी प्रसिद्ध आहे.",
+      "en": "Important spice and medicinal crop; Sangli turmeric is renowned nationwide for quality and vibrant color.",
+      "hi": "प्रमुख मसाला व औषधीय फसल; सांगली की हल्दी अपनी गुणवत्ता और रंग के लिए देशभर में प्रसिद्ध है।"
+    }
+  }
+]

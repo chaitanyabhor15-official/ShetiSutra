@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>हवामान आणि बाजारभाव | ShetiSutra</title>
+  <meta name="description" content="नमुना डेमो हवामान व बाजारभाव डॅशबोर्ड आणि अधिकृत IMD, Agmarknet व e-NAM सरकारी स्रोत — ShetiSutra.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5d1">
+  <link rel="stylesheet" href="css/pages.css?v=5d1">
+  <link rel="stylesheet" href="css/responsive.css?v=5d1">
+</head>
+<body data-page-title="title_weather_market">
+  <a href="#main-content" class="skip-link" data-i18n="skip_to_content">मुख्य मजकुराकडे जा</a>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-bar-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</span>
+      <span data-i18n="topbar_note">भारतीय शेतकऱ्यांसाठी बहुभाषिक कृषी ज्ञानमंच</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="ShetiSutra Home">
+        <img src="assets/icons/logo.svg" alt="ShetiSutra Logo" width="42" height="42">
+        <span class="brand-text">
+          <span class="brand-name">ShetiSutra</span>
+          <span class="brand-sub" data-i18n="brand_sub">शेतीसूत्र • कृषी माहिती पोर्टल</span>
+        </span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+          <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+          <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+          <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+          <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+          <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+          <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+          <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+          <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="mr" aria-pressed="true">मराठी</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिंदी</button>
+        </div>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menu_open_aria">☰</button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+        <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+        <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+        <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+        <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+        <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+        <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+          <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+        <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero page-hero-photo tint-blue">
+      <img src="assets/images/crop-wheat.jpg" alt="सूर्यप्रकाशात बहरलेले गव्हाचे शेत" class="page-hero-bg">
+      <div class="page-hero-overlay"></div>
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a> / <span data-i18n="nav_weather_market">हवामान व बाजार</span></p>
+        <h1 class="page-hero-title" data-i18n="wm_hero_title">हवामान आणि बाजारभाव</h1>
+        <p class="page-hero-desc" data-i18n="wm_hero_desc">शेतकऱ्यांसाठी हवामान व कृषी बाजार समिती (APMC) दरांची माहिती मांडणारे स्पष्ट डिझाइन. अधिकृत थेट (Live) डेटासाठी खालील शासकीय पोर्टल वापरा.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Clear Sample/Demo Data Transparency Banner -->
+        <div class="notice-banner">
+          <div style="margin-bottom:8px;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">
+            <span class="demo-pill">⚠️ <span data-i18n="wm_demo_badge">नमुना / डेमो डेटा (थेट माहिती नाही)</span></span>
+            <span><strong data-i18n="wm_last_updated_label">नमुना डेटा अद्यतन दिनांक:</strong> 23-12-2026</span>
+          </div>
+          <strong data-i18n="wm_disclaimer_title">महत्त्वाची पारदर्शकता सूचना:</strong>
+          <span data-i18n="wm_disclaimer_body">या पोर्टलमध्ये कोणताही सशुल्क किंवा गुप्त API वापरलेला नाही. म्हणूनच खाली दाखवलेले तापमान आणि बाजारभाव हे केवळ इंटरफेस दाखवण्यासाठी वापरलेला नमुना (SAMPLE/DEMO) डेटा आहे. हे प्रत्यक्ष किंवा आजचे थेट दर नाहीत. खऱ्या व अद्ययावत माहितीसाठी IMD, Agmarknet किंवा e-NAM च्या अधिकृत वेबसाइट पहा.</span>
+        </div>
+
+        <!-- Sample Weather Grid -->
+        <div class="section-header" style="margin-bottom:20px;">
+          <h2 class="section-title" data-i18n="wm_weather_title">विभागीय हवामान माहिती (नमुना)</h2>
+        </div>
+        <div id="demoWeatherGrid" class="grid grid-4 mb-3"></div>
+
+        <!-- Sample Market Table -->
+        <div class="section-header mt-4" style="margin-bottom:18px;">
+          <h2 class="section-title" data-i18n="wm_market_title">कृषी बाजारभाव तक्ता (नमुना / प्रति क्विंटल)</h2>
+        </div>
+
+        <div class="filter-bar">
+          <div class="search-input-wrap">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input type="search" id="marketSearch" data-i18n-placeholder="wm_search_ph" placeholder="पीक किंवा बाजार समिती शोधा..." aria-label="Search market prices">
+          </div>
+          <span class="demo-pill" data-i18n="wm_demo_badge">नमुना / डेमो डेटा</span>
+        </div>
+
+        <p class="table-scroll-hint" data-i18n="wm_scroll_hint">सर्व दर पाहण्यासाठी तक्ता उजवीकडे सरकवा →</p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th data-i18n="wm_col_crop">पीक</th>
+                <th data-i18n="wm_col_market">बाजार समिती</th>
+                <th data-i18n="wm_col_variety">प्रकार / जात</th>
+                <th data-i18n="wm_col_min">किमान दर</th>
+                <th data-i18n="wm_col_modal">सर्वसाधारण दर</th>
+                <th data-i18n="wm_col_max">कमाल दर</th>
+              </tr>
+            </thead>
+            <tbody id="demoMarketBody"></tbody>
+          </table>
+        </div>
+
+        <!-- Official Live Data Sources -->
+        <div class="section-header mt-4" style="margin-bottom:20px;">
+          <h2 class="section-title" data-i18n="wm_official_title">खऱ्या थेट (Live) माहितीसाठी अधिकृत सरकारी स्रोत</h2>
+        </div>
+        <div class="grid grid-4">
+          <article class="resource-card">
+            <span class="badge">mausam.imd.gov.in</span>
+            <h3>IMD Weather</h3>
+            <p data-i18n="wm_src_imd_d">भारताचे अधिकृत हवामान खाते — जिल्हावार हवामान अंदाज व कृषी सल्ला.</p>
+            <a class="btn btn-primary btn-sm" href="https://mausam.imd.gov.in/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_open_link">पोर्टल उघडा</span> ↗</a>
+          </article>
+          <article class="resource-card">
+            <span class="badge">agmarknet.gov.in</span>
+            <h3>Agmarknet</h3>
+            <p data-i18n="wm_src_agm_d">देशातील कृषी उत्पन्न बाजार समित्यांचे (APMC) अधिकृत दैनंदिन बाजारभाव.</p>
+            <a class="btn btn-primary btn-sm" href="https://agmarknet.gov.in/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_open_link">पोर्टल उघडा</span> ↗</a>
+          </article>
+          <article class="resource-card">
+            <span class="badge">enam.gov.in</span>
+            <h3>e-NAM</h3>
+            <p data-i18n="wm_src_enam_d">राष्ट्रीय कृषी बाजार — ऑनलाइन लिलाव व बाजार दर पाहण्यासाठी.</p>
+            <a class="btn btn-primary btn-sm" href="https://www.enam.gov.in/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_open_link">पोर्टल उघडा</span> ↗</a>
+          </article>
+          <article class="resource-card">
+            <span class="badge">imdagrimet.gov.in</span>
+            <h3>IMD Agrimet</h3>
+            <p data-i18n="wm_src_meghdoot_d">हवामानावर आधारित कृषी सल्ला व स्थानिक अंदाज.</p>
+            <a class="btn btn-primary btn-sm" href="https://imdagrimet.gov.in/" target="_blank" rel="noopener noreferrer"><span data-i18n="btn_open_link">पोर्टल उघडा</span> ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/icons/logo.svg" alt="ShetiSutra Logo" width="40" height="40">
+            <span><span class="footer-brand-name">ShetiSutra</span><span class="footer-brand-sub">शेतीसूत्र</span></span>
+          </div>
+          <p class="footer-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</p>
+          <p class="footer-desc" data-i18n="footer_desc">भारतीय शेतकऱ्यांसाठी, विशेषतः महाराष्ट्रातील शेतकऱ्यांसाठी मराठी, इंग्रजी आणि हिंदीतील माहितीपूर्ण कृषी पोर्टल.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_pages">महत्त्वाची पृष्ठे</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+            <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+            <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+            <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_more">अधिक माहिती</h3>
+          <ul class="footer-links">
+            <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+            <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+            <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+          <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+            <li><a href="crop-health.html" data-i18n="ch_nav_hub">पीक आरोग्य</a></li>
+            <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_official">उपयुक्त सरकारी दुवे</h3>
+          <ul class="footer-links">
+            <li><a href="https://pmkisan.gov.in/" target="_blank" rel="noopener noreferrer">PM-KISAN ↗</a></li>
+            <li><a href="https://pmfby.gov.in/" target="_blank" rel="noopener noreferrer">PMFBY ↗</a></li>
+            <li><a href="https://mahadbt.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer">MahaDBT ↗</a></li>
+            <li><a href="https://www.enam.gov.in/" target="_blank" rel="noopener noreferrer">e-NAM ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ShetiSutra</span>
+        <span data-i18n="footer_note">SYBCA शैक्षणिक प्रकल्प • HTML5, CSS3 आणि Vanilla JavaScript ने निर्मित.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="वर जा" data-i18n-aria="back_top_aria">↑</button>
+
+  <script src="js/translations.js?v=5d1"></script>
+  <script src="js/main.js?v=5d1"></script>
+  <script src="js/search.js?v=5d1"></script>
+  <script src="js/crops.js?v=5d1"></script>
+</body>
+</html>

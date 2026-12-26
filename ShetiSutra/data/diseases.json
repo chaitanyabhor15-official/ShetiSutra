@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "onion-purple-blotch",
+    "cropId": "onion",
+    "cropName": { "mr": "कांदा (Onion)", "en": "Onion", "hi": "प्याज (Onion)" },
+    "name": { "mr": "जांभळा करपा (Purple Blotch)", "en": "Purple Blotch", "hi": "बैंगनी धब्बा रोग (Purple Blotch)" },
+    "scientificName": "Alternaria porri",
+    "type": "fungal",
+    "affectedPlantParts": ["leaves", "stem"],
+    "symptomTags": ["purple_lesions", "yellow_halo", "tip_drying", "concentric_rings"],
+    "summary": {
+      "mr": "कांद्याच्या पानांवर व दांड्यावर जांभळसर-तपकिरी डाग पडून पाने वाळणारा बुरशीजन्य रोग.",
+      "en": "A common fungal disease causing sunken purplish-brown spots with concentric rings on onion leaves and seed stalks.",
+      "hi": "प्याज की पत्तियों और तनों पर बैंगनी-भूरे धब्बे व झुलसा पैदा करने वाला प्रमुख फफूँद रोग।"
+    },
+    "symptoms": {
+      "mr": ["पानांवर सुरुवातीला लहान पाणथळ पांढरट ठिपके दिसतात.", "ठिपके वाढून मध्यभागी जांभळसर-तपकिरी व वर्तुळाकार कडांचे बनतात.", "डागांभोवती पिवळसर कडा दिसते व पाने टोकाकडून वाळू लागतात."],
+      "en": ["Small water-soaked whitish specks appear first on older leaves.", "Spots enlarge into oval brown-to-purplish lesions with concentric rings.", "Yellow halos surround lesions and leaf tips wither prematurely."],
+      "hi": ["पुरानी पत्तियों पर पहले छोटे पानी-भीगे सफेद धब्बे दिखाई देते हैं।", "धब्बे बढ़कर बैंगनी-भूरे व गोल छल्लेदार हो जाते हैं।", "धब्बों के चारों ओर पीला घेरा बनता है और पत्तियाँ सिरे से सूखती हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "उच्च आर्द्रता (८०%–९०% पेक्षा अधिक), उबदार तापमान, सततचे धुके किंवा हलका पाऊस आणि शेतात पाण्याचा निचरा नसणे.",
+      "en": "High relative humidity, warm weather, prolonged dew/rain, and poorly drained fields.",
+      "hi": "अधिक नमी (आर्द्रता), गर्म मौसम, लगातार ओस या हल्की बारिश और खेत में जलभराव।"
+    },
+    "preventionMethods": {
+      "mr": "निरोगी बियाणे व रोपे वापरा, २–३ वर्षे गैर-कांदा पिकांची फेरपालट करा आणि पाण्याचा चांगला निचरा ठेवा.",
+      "en": "Use healthy seed/transplants, practice 2–3 year rotation with non-Allium crops, and maintain proper drainage.",
+      "hi": "स्वस्थ बीज व पौध चुनें, 2–3 वर्ष का फसल चक्र अपनाएँ और उचित जल निकासी रखें।"
+    },
+    "culturalManagement": {
+      "mr": "गादीवाफ्यावर लागवड करा, योग्य अंतर ठेवून हवा खेळती राखा आणि जास्त नत्र खत टाळा.",
+      "en": "Transplant on raised beds, keep recommended spacing for airflow, and avoid excessive nitrogen fertilizer.",
+      "hi": "उठी क्यारियों में रोपाई करें, उचित दूरी रखें और अधिक नाइट्रोजन खाद से बचें।"
+    },
+    "mechanicalManagement": {
+      "mr": "सुरुवातीला जास्त प्रादुर्भावित व वाळलेली पाने काढून शेताबाहेर नष्ट करा.",
+      "en": "Remove and destroy heavily blighted foliage and post-harvest onion debris away from the field.",
+      "hi": "शुरुआती अवस्था में अत्यधिक संक्रमित पत्तियाँ व फसल अवशेष हटाकर नष्ट करें।"
+    },
+    "biologicalManagement": {
+      "mr": "मृदा व रोप आरोग्यासाठी तज्ज्ञांच्या सल्ल्याने प्रमाणित ट्रायकोडर्मासारखे जैविक घटक वापरा.",
+      "en": "Use quality-certified bio-agents such as Trichoderma spp. under local expert guidance to support crop health.",
+      "hi": "कृषि विशेषज्ञ की सलाह से प्रमाणित ट्राइकोडर्मा जैसे जैविक घटकों का उपयोग करें।"
+    },
+    "integratedManagement": {
+      "mr": "निरोगी रोपे + पीक फेरपालट + ठिबक सिंचन + नियमित पाहणी यांचा एकत्रित वापर करा.",
+      "en": "Combine healthy seedlings, crop rotation, drip irrigation to keep leaves drier, and weekly field scouting.",
+      "hi": "स्वस्थ पौध, फसल चक्र, ड्रिप सिंचाई और साप्ताहिक खेत निगरानी का समन्वित उपयोग करें।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "वेळेवर काळजी न घेतल्यास पानांचा हरितद्रव्य भाग कमी होऊन कांद्याचा आकार लहान राहतो.",
+      "en": "Unchecked infection reduces active leaf area, leading to smaller bulbs and storage losses.",
+      "hi": "समय पर प्रबंधन न होने पर पत्तियाँ जल्दी सूखती हैं और कंद का आकार छोटा रह जाता है।"
+    },
+    "sourceName": "ICAR-DOGR & MPKV Rahuri",
+    "sourceUrl": "https://icar.org.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "onion-thrips",
+    "cropId": "onion",
+    "cropName": { "mr": "कांदा (Onion)", "en": "Onion", "hi": "प्याज (Onion)" },
+    "name": { "mr": "फुलकिडे (Onion Thrips)", "en": "Onion Thrips", "hi": "थ्रिप्स कीट (Onion Thrips)" },
+    "scientificName": "Thrips tabaci",
+    "type": "insect_pest",
+    "affectedPlantParts": ["leaves"],
+    "symptomTags": ["silvery_blotches", "leaf_curling", "tip_drying", "stunted_growth"],
+    "summary": {
+      "mr": "पानांचा पृष्ठभाग खरवडून रस शोषणारी सूक्ष्म कीड; विषाणूजन्य रोगांचा प्रसारही करते.",
+      "en": "Tiny sap-sucking insects that cause silvery streaks on leaves and can transmit Iris Yellow Spot Virus.",
+      "hi": "पत्तियों को खुरचकर रस चूसने वाला सूक्ष्म कीट, जो विषाणु रोग भी फैला सकता है।"
+    },
+    "symptoms": {
+      "mr": ["पानांवर चंदेरी-पांढरे चट्टे किंवा रेषा दिसतात.", "पाने वाकडी होऊन टोकाकडून सुकतात.", "पानांच्या बेचक्यात पिवळसर सूक्ष्म किडी आढळतात."],
+      "en": ["Silvery-white blotches and streaks appear along leaf surfaces.", "Leaves curl, twist, and dry back from the tips.", "Minute yellowish adults and nymphs hide deep inside leaf sheaths."],
+      "hi": ["पत्तियों पर चाँदी जैसे सफेद धब्बे व धारियाँ दिखती हैं।", "पत्तियाँ मुड़ जाती हैं और सिरे से सूखती हैं।", "पत्तियों के भीतर सूक्ष्म पीले कीट छिपे रहते हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "कोरडे व उबदार हवामान आणि दीर्घकाळ पाऊस न पडणे.",
+      "en": "Warm, dry weather and extended periods without rainfall.",
+      "hi": "गर्म व शुष्क मौसम और लंबे समय तक बारिश न होना।"
+    },
+    "preventionMethods": {
+      "mr": "बांधावरील तण स्वच्छ ठेवा, शेतात संतुलित पाणी व पोषण व्यवस्थापन राखा आणि नियमित निरीक्षण करा.",
+      "en": "Remove alternate weed hosts around field bunds, maintain crop vigor, and scout leaf sheaths regularly.",
+      "hi": "मेड़ों के खरपतवार हटाएँ, संतुलित पोषण दें और नियमित निगरानी करें।"
+    },
+    "culturalManagement": {
+      "mr": "कांद्याभोवती मक्याच्या १–२ सापळा ओळी (border crop) घेतल्यास किडींचा प्रवेश कमी होतो.",
+      "en": "Planting barrier rows of maize or sorghum around onion plots helps reduce incoming thrips movement.",
+      "hi": "खेत के चारों ओर मक्का या ज्वार की अवरोधक कतारें लगाने से थ्रिप्स का प्रवेश घटता है।"
+    },
+    "mechanicalManagement": {
+      "mr": "निरीक्षणासाठी व नियंत्रणासाठी निळे चिकट सापळे (blue sticky traps) वापरा.",
+      "en": "Install blue sticky traps at canopy height to monitor and trap adult thrips.",
+      "hi": "थ्रिप्स की निगरानी और नियंत्रण के लिए नीले चिपचिपे ट्रैप (ब्लू स्टिकी ट्रैप) लगाएँ।"
+    },
+    "biologicalManagement": {
+      "mr": "शेतातील मित्रकीटकांचे (लेडीबर्ड बीटल, लेसविंग) संरक्षण करा.",
+      "en": "Conserve natural predators such as ladybird beetles and green lacewings by avoiding unnecessary sprays.",
+      "hi": "अनावश्यक छिड़काव से बचकर लेडीबर्ड बीटल और लेसविंग जैसे मित्र कीटों को बचाएँ।"
+    },
+    "integratedManagement": {
+      "mr": "तण नियंत्रण + मक्याच्या सीमा ओळी + निळे चिकट सापळे + मित्रकीटक संवर्धन एकत्र करा.",
+      "en": "Integrate weed sanitation, barrier crops, blue sticky traps, and predator conservation; act only when needed.",
+      "hi": "खरपतवार नियंत्रण, अवरोधक फसल, नीले ट्रैप और मित्र कीट संरक्षण को एक साथ अपनाएँ।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "तीव्र प्रादुर्भावात पात पिवळी पडून कांद्याचे वजन व टिकाऊपणा घटतो.",
+      "en": "Severe infestations stunt plant growth and substantially reduce marketable bulb size.",
+      "hi": "अधिक प्रकोप होने पर पौधे बौने रह जाते हैं और कंद की उपज घटती है।"
+    },
+    "sourceName": "ICAR-DOGR & PPQS",
+    "sourceUrl": "https://ppqs.gov.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "grapes-downy-mildew",
+    "cropId": "grapes",
+    "cropName": { "mr": "द्राक्ष (Grapes)", "en": "Grapes", "hi": "अंगूर (Grapes)" },
+    "name": { "mr": "केवडा रोग (Downy Mildew)", "en": "Downy Mildew", "hi": "डाउनी मिल्ड्यू (केवड़ा रोग)" },
+    "scientificName": "Plasmopara viticola",
+    "type": "fungal",
+    "affectedPlantParts": ["leaves", "flowers", "fruits"],
+    "symptomTags": ["oil_spots", "white_downy_growth", "berry_rot", "leaf_drop"],
+    "summary": {
+      "mr": "द्राक्ष बागेत पावसाळी व दमट हवामानात पाने, फुले व घडांवर झपाट्याने पसरणारा गंभीर रोग.",
+      "en": "A destructive oomycete disease producing oil-spot lesions and white downy growth under humid rainy conditions.",
+      "hi": "नम और वर्षा वाले मौसम में अंगूर की पत्तियों, फूलों व गुच्छों को नुकसान पहुँचाने वाला प्रमुख रोग।"
+    },
+    "symptoms": {
+      "mr": ["पानांच्या वरच्या बाजूला तेलकट पिवळसर डाग (oil spots) दिसतात.", "पानांच्या खालच्या बाजूला पांढरी बुरशीसारखी वाढ दिसते.", "फुलोरा व कोवळे मणी काळे पडून गळू शकतात."],
+      "en": ["Translucent yellowish 'oil spots' appear on the upper leaf surface.", "White cottony/downy fungal growth forms beneath the spots.", "Blossoms and young berries shrivel, brown, and drop off."],
+      "hi": ["पत्तियों की ऊपरी सतह पर तेल जैसे पीले धब्बे दिखाई देते हैं।", "धब्बों के नीचे सफेद रुई जैसी फफूँद की परत दिखती है।", "फूल और कच्चे दाने मुरझाकर झड़ सकते हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "थंडसर तापमान, उच्च आर्द्रता, पानांवर जास्त काळ ओलावा आणि ढगाळ-पावसाळी हवामान.",
+      "en": "Cool-to-moderate temperatures, high humidity, persistent leaf wetness, and cloudy rainy weather.",
+      "hi": "ठंडा-मध्यम तापमान, उच्च नमी, पत्तियों पर लंबे समय तक पानी और बादल-बारिश वाला मौसम।"
+    },
+    "preventionMethods": {
+      "mr": "बागेत पाण्याचा चांगला निचरा ठेवा आणि वेळेवर छाटणी व कॅनॉपी व्यवस्थापनाने हवा खेळती ठेवा.",
+      "en": "Ensure good vineyard drainage and manage canopy density to speed up drying after rain or dew.",
+      "hi": "बाग में जल निकासी अच्छी रखें और छँटाई द्वारा हवा व धूप का प्रवाह बनाए रखें।"
+    },
+    "culturalManagement": {
+      "mr": "अनावश्यक पाने व तळालगतचे कोंब काढा आणि संतुलित खत व्यवस्थापन ठेवा.",
+      "en": "Remove excessive inner shoots/basal leaves and avoid lush growth from over-application of nitrogen.",
+      "hi": "अतिरिक्त निचली पत्तियाँ व कोमल कल्ले हटाएँ और संतुलित उर्वरक दें।"
+    },
+    "mechanicalManagement": {
+      "mr": "रोगाग्रस्त पाने, काड्या व घड काळजीपूर्वक काढून बागेबाहेर नष्ट करा.",
+      "en": "Prune out and safely dispose of severely infected leaves, shoots, and dropped debris.",
+      "hi": "संक्रमित पत्तियों, टहनियों और गिरे अवशेषों को बाग से दूर हटाकर नष्ट करें।"
+    },
+    "biologicalManagement": {
+      "mr": "हंगामी सल्ल्यानुसार प्रमाणित जैविक उत्पादने केवळ एकात्मिक योजनेचा भाग म्हणून वापरा.",
+      "en": "Follow regional university guidance on integrating approved biological agents as preventive support.",
+      "hi": "विश्वविद्यालय की सलाह अनुसार रोकथाम हेतु स्वीकृत जैविक उपायों को समन्वित योजना में शामिल करें।"
+    },
+    "integratedManagement": {
+      "mr": "कॅनॉपी व्यवस्थापन + हवामान आधारित सल्ला (MPKV/NRCG) + वेळेवर बागेची पाहणी यांचा एकत्र वापर करा.",
+      "en": "Combine canopy aeration, weather-based advisories (MPKV/ICAR-NRCG), sanitation, and timely monitoring.",
+      "hi": "हवादार छँटाई, मौसम-आधारित सलाह, स्वच्छता और नियमित निरीक्षण को एक साथ अपनाएँ।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "फुलोरा अवस्थेत प्रादुर्भाव झाल्यास द्राक्ष घड व उत्पादनाचे मोठे नुकसान होऊ शकते.",
+      "en": "Infection during flowering or berry set can cause severe cluster loss.",
+      "hi": "फूल आने या दाने बनते समय प्रकोप होने पर भारी फसल नुकसान हो सकता है।"
+    },
+    "sourceName": "MPKV Rahuri & ICAR-NRCG",
+    "sourceUrl": "https://mpkv.ac.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "grapes-powdery-mildew",
+    "cropId": "grapes",
+    "cropName": { "mr": "द्राक्ष (Grapes)", "en": "Grapes", "hi": "अंगूर (Grapes)" },
+    "name": { "mr": "भुरी रोग (Powdery Mildew)", "en": "Powdery Mildew", "hi": "चूर्णिल फफूँद (Powdery Mildew)" },
+    "scientificName": "Erysiphe necator",
+    "type": "fungal",
+    "affectedPlantParts": ["leaves", "stem", "flowers", "fruits"],
+    "symptomTags": ["white_powder", "leaf_curling", "fruit_cracking"],
+    "summary": {
+      "mr": "पाने, कोवळ्या काड्या आणि मण्यांवर राखाडी-पांढरी भुकटी पसरवणारा बुरशीजन्य रोग.",
+      "en": "Fungal disease producing dusty white-grey powdery growth on leaves, shoots, and berries, causing cracking.",
+      "hi": "पत्तियों, टहनियों और दानों पर सफेद-धूसर पाउडर जैसी परत जमाने वाला फफूँद रोग।"
+    },
+    "symptoms": {
+      "mr": ["पानांच्या दोन्ही बाजूंवर पांढरट-राखाडी भुकटीसारखे डाग दिसतात.", "कोवळ्या मण्यांवर राखाडी आवरण येऊन मणी फुटू शकतात.", "पाने वाकडी होऊन वाढ खुंटते."],
+      "en": ["Dusty white-grey powdery patches appear on both leaf surfaces and shoots.", "Infected young berries develop russeting and split open.", "Young leaves distort and curl upward."],
+      "hi": ["पत्तियों और टहनियों पर सफेद-धूसर पाउडर जैसे धब्बे बनते हैं।", "संक्रमित दाने बदरंग होकर फट सकते हैं।", "कोमल पत्तियाँ मुड़कर सिकुड़ जाती हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "उबदार, ढगाळ परंतु कोरडे हवामान आणि सावलीयुक्त दाट कॅनॉपी.",
+      "en": "Warm, shaded, moderately humid weather without heavy wash-off rain.",
+      "hi": "गर्म, छायादार और मध्यम नमी वाला शुष्क मौसम।"
+    },
+    "preventionMethods": {
+      "mr": "वेलींमध्ये योग्य सूर्यप्रकाश आणि वायुविजन राखा; नियमित निरीक्षण करा.",
+      "en": "Maintain open canopies with good sunlight penetration and inspect shaded clusters frequently.",
+      "hi": "बेलों के बीच धूप और हवा का प्रवाह बनाए रखें और छायादार गुच्छों की जाँच करें।"
+    },
+    "culturalManagement": {
+      "mr": "घड विरळणी व अनावश्यक शेंडे छाटणी वेळेवर करा.",
+      "en": "Practice timely leaf pulling around clusters and balanced shoot thinning.",
+      "hi": "समय पर छँटाई व गुच्छों के आसपास से अतिरिक्त पत्तियाँ हटाएँ।"
+    },
+    "mechanicalManagement": {
+      "mr": "अत्यधिक प्रादुर्भावित काड्या व घड छाटून स्वच्छता राखा.",
+      "en": "Remove and dispose of heavily infected shoots and mummified clusters during pruning.",
+      "hi": "अत्यधिक प्रभावित टहनियाँ और गुच्छे छँटाई के समय हटाएँ।"
+    },
+    "biologicalManagement": {
+      "mr": "अधिकृत विद्यापीठ सल्ल्यानुसार एकात्मिक जैविक पर्याय तपासा.",
+      "en": "Use approved biological support products strictly per university/extension advisories.",
+      "hi": "कृषि विश्वविद्यालय के सुझाव अनुसार ही स्वीकृत जैविक उत्पादों का उपयोग करें।"
+    },
+    "integratedManagement": {
+      "mr": "सूर्यप्रकाश व्यवस्थापन + नियमित पाहणी + प्रतिरोध व्यवस्थापन यांसह एकात्मिक दृष्टिकोन ठेवा.",
+      "en": "Integrate canopy openness, regular scouting, weather tracking, and resistance-management principles.",
+      "hi": "खुली छँटाई, नियमित निगरानी और प्रतिरोध प्रबंधन को मिलाकर अपनाएँ।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "मणी फुटल्याने द्राक्षाचा दर्जा व बाजारमूल्य घटते.",
+      "en": "Berry cracking invites secondary rots and lowers export/market quality.",
+      "hi": "दानों के फटने से गुणवत्ता व बाजार मूल्य गिर जाता है।"
+    },
+    "sourceName": "MPKV Rahuri & ICAR-NRCG",
+    "sourceUrl": "https://mpkv.ac.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "sugarcane-red-rot",
+    "cropId": "sugarcane",
+    "cropName": { "mr": "ऊस (Sugarcane)", "en": "Sugarcane", "hi": "गन्ना (Sugarcane)" },
+    "name": { "mr": "लाल कुज (Red Rot)", "en": "Red Rot", "hi": "लाल सड़न रोग (Red Rot)" },
+    "scientificName": "Colletotrichum falcatum",
+    "type": "fungal",
+    "affectedPlantParts": ["stem", "leaves"],
+    "symptomTags": ["red_stem_interior", "yellow_leaves", "wilting", "white_cross_bands"],
+    "summary": {
+      "mr": "उसाच्या आतील गाभ्याला लाल रंग आणून पीक वाळवणारा अत्यंत घातक बुरशीजन्य रोग.",
+      "en": "A serious fungal disease turning internal cane stalks reddish with white cross bands and sour odor.",
+      "hi": "गन्ने के भीतरी भाग को लाल व सड़ाकर फसल सुखाने वाला गंभीर फफूँद रोग।"
+    },
+    "symptoms": {
+      "mr": ["वरची पाने पिवळी पडून कडांपासून वाळू लागतात.", "कांडे उभे चिरल्यास आत लालसर कुज व आडवे पांढरे पट्टे दिसतात.", "आतील भागातून आंबूस वास येतो."],
+      "en": ["Upper crown leaves turn yellow and dry along margins before wilting.", "Split stalks show reddened internal tissue interrupted by white transverse bands.", "Infected cane tissue emits a characteristic sour alcoholic smell."],
+      "hi": ["ऊपरी पत्तियाँ पीली पड़कर किनारों से सूखने लगती हैं।", "तना चीरने पर भीतर लाल रंग व सफेद आड़ी पट्टियाँ दिखती हैं।", "भीतरी ऊतक से खट्टी गंध आती है।"]
+    },
+    "favourableConditions": {
+      "mr": "रोगाग्रस्त बेणे वापरणे, पाणी साचणे, जास्त आर्द्रता आणि सतत एकाच शेतात ऊस घेणे.",
+      "en": "Infected seed setts, waterlogged soils, high humidity, and continuous sugarcane monocropping.",
+      "hi": "संक्रमित बीज, जलभराव, अधिक नमी और लगातार एक ही खेत में गन्ना लेना।"
+    },
+    "preventionMethods": {
+      "mr": "केवळ निरोगी व प्रमाणित बेणे वापरा; प्रादुर्भावित शेतातील खोडवा (ratoon) घेणे टाळा.",
+      "en": "Always plant disease-free certified setts and avoid keeping ratoons from infected fields.",
+      "hi": "केवल स्वस्थ व प्रमाणित बीज उपयोग करें और प्रभावित खेत की पेड़ी न रखें।"
+    },
+    "culturalManagement": {
+      "mr": "पाण्याचा निचरा सुधारा व २–३ वर्षे इतर पिकांशी फेरपालट करा.",
+      "en": "Improve field drainage and rotate with non-host crops for 2–3 years in affected plots.",
+      "hi": "जल निकासी सुधारें और 2–3 वर्ष तक अन्य फसलों का चक्र अपनाएँ।"
+    },
+    "mechanicalManagement": {
+      "mr": "रोगाग्रस्त बेटे संपूर्ण मुळांसह उपटून नष्ट करा.",
+      "en": "Uproot and destroy entire diseased clumps carefully to limit spread.",
+      "hi": "रोगग्रस्त थानों को जड़ सहित उखाड़कर नष्ट करें।"
+    },
+    "biologicalManagement": {
+      "mr": "मृदा आरोग्यासाठी तज्ज्ञांच्या मार्गदर्शनाने ट्रायकोडर्मा आधारित जैविक उपायांचा अभ्यास करा.",
+      "en": "Follow ICAR/university recommendations for using certified Trichoderma formulations for soil health.",
+      "hi": "विशेषज्ञ की सलाह से मिट्टी स्वास्थ्य हेतु प्रमाणित ट्राइकोडर्मा का प्रयोग करें।"
+    },
+    "integratedManagement": {
+      "mr": "प्रतिरोधक वाण + निरोगी बेणे + निचरा + पीक फेरपालट + रोगाग्रस्त बेटे नष्ट करणे.",
+      "en": "Combine resistant varieties, clean seed setts, good drainage, rotation, and prompt roguing.",
+      "hi": "प्रतिरोधी किस्में, स्वस्थ बीज, जल निकासी, फसल चक्र और रोगग्रस्त पौधे हटाना।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "लाल कुजमुळे उसाचे वजन व साखर उतारा मोठ्या प्रमाणावर घटतो.",
+      "en": "Severe red rot causes heavy stalk mortality and reduced sucrose recovery.",
+      "hi": "गंभीर लाल सड़न से भारी उपज हानि और शर्करा की मात्रा में गिरावट होती है।"
+    },
+    "sourceName": "ICAR & PPQS",
+    "sourceUrl": "https://ppqs.gov.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "sugarcane-early-shoot-borer",
+    "cropId": "sugarcane",
+    "cropName": { "mr": "ऊस (Sugarcane)", "en": "Sugarcane", "hi": "गन्ना (Sugarcane)" },
+    "name": { "mr": "खोडकीड (Early Shoot Borer)", "en": "Early Shoot Borer", "hi": "अगेती तना छेदक (Early Shoot Borer)" },
+    "scientificName": "Chilo infuscatellus",
+    "type": "insect_pest",
+    "affectedPlantParts": ["stem", "leaves"],
+    "symptomTags": ["dead_heart", "bore_holes", "wilting"],
+    "summary": {
+      "mr": "उसाच्या सुरुवातीच्या वाढीच्या टप्प्यात कोवळ्या खोडात शिरून 'डेड हार्ट' करणारी कीड.",
+      "en": "Larvae bore into young sugarcane shoots causing wilting and easily pulled 'dead hearts'.",
+      "hi": "कोमल गन्ने के तने में छेद कर 'डेड हार्ट' बनाने वाला प्रमुख कीट।"
+    },
+    "symptoms": {
+      "mr": ["मधला पोंगा सुकून 'डेड हार्ट' तयार होतो व सहज ओढून निघतो.", "खोडावर लहान छिद्रे व भुसा दिसतो.", "सुकलेल्या पोंग्याला घाण वास येऊ शकतो."],
+      "en": ["Central leaf whorl dries into a 'dead heart' that pulls out easily.", "Small entry holes appear near the base of young shoots.", "Pulled dead hearts may emit a foul odor."],
+      "hi": ["बीच की गोभ सूखकर 'डेड हार्ट' बनती है जो आसानी से खिंच जाती है।", "तने के निचले भाग पर छोटे छेद दिखते हैं।", "सूखी गोभ से दुर्गंध आ सकती है।"]
+    },
+    "favourableConditions": {
+      "mr": "उष्ण व कोरडे हवामान आणि लागवडीनंतरचे पहिले १–३ महिने पाण्याचा ताण.",
+      "en": "Hot, dry weather and moisture stress during the first 1–3 months after planting.",
+      "hi": "गर्म-शुष्क मौसम और बुवाई के शुरुआती 1–3 महीनों में पानी की कमी।"
+    },
+    "preventionMethods": {
+      "mr": "वेळेवर लागवड, योग्य ओलावा आणि पाचट आच्छादनामुळे किडीचा प्रादुर्भाव कमी राहतो.",
+      "en": "Timely planting, maintaining adequate moisture, and trash mulching discourage egg laying.",
+      "hi": "समय पर बुवाई, पर्याप्त नमी और पत्तियों की मल्चिंग से प्रकोप घटता है।"
+    },
+    "culturalManagement": {
+      "mr": "हलकी बाळबांधणी (earthing up) आणि नियमित हलके सिंचन करा.",
+      "en": "Light earthing up of young shoots and timely irrigation reduce pest severity.",
+      "hi": "हल्की मिट्टी चढ़ाने और समय पर सिंचाई करने से कीट नियंत्रण में मदद मिलती है।"
+    },
+    "mechanicalManagement": {
+      "mr": "सुकलेले 'डेड हार्ट' धारदार चाकूने किंवा जमिनीलगत काढून नष्ट करा.",
+      "en": "Remove and destroy dead hearts early and collect visible egg masses.",
+      "hi": "सूखे 'डेड हार्ट' काटकर नष्ट करें और दिखाई देने वाले अंड समूह हटाएँ।"
+    },
+    "biologicalManagement": {
+      "mr": "तज्ज्ञांच्या सल्ल्याने ट्रायकोग्रामासारख्या परोपजीवी मित्रांचे संवर्धन व वापर करा.",
+      "en": "Use egg parasitoids like Trichogramma chilonis per university/ICAR recommendations.",
+      "hi": "विशेषज्ञ की सलाह से ट्राइकोग्रामा जैसे अंड परजीवी का उपयोग करें।"
+    },
+    "integratedManagement": {
+      "mr": "पाचट आच्छादन + बाळबांधणी + डेड हार्ट काढणे + जैविक नियंत्रण यांचा समन्वय राखा.",
+      "en": "Combine trash mulching, earthing up, dead-heart removal, and biological control agents.",
+      "hi": "मल्चिंग, मिट्टी चढ़ाना, डेड हार्ट हटाना और जैविक नियंत्रण का समन्वित उपयोग करें।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "अधिक फुटव्यांचे नुकसान झाल्यास उसाची संख्या व एकूण उत्पादन घटते.",
+      "en": "Heavy attack reduces effective cane population and final yield.",
+      "hi": "अधिक नुकसान होने पर गन्नों की संख्या और उपज कम हो जाती है।"
+    },
+    "sourceName": "ICAR & MPKV Rahuri",
+    "sourceUrl": "https://icar.org.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "cotton-pink-bollworm",
+    "cropId": "cotton",
+    "cropName": { "mr": "कापूस (Cotton)", "en": "Cotton", "hi": "कपास (Cotton)" },
+    "name": { "mr": "गुलाबी बोंडअळी (Pink Bollworm)", "en": "Pink Bollworm", "hi": "गुलाबी सुंडी (Pink Bollworm)" },
+    "scientificName": "Pectinophora gossypiella",
+    "type": "insect_pest",
+    "affectedPlantParts": ["flowers", "fruits", "seeds"],
+    "symptomTags": ["rosette_flowers", "damaged_bolls", "bore_holes"],
+    "summary": {
+      "mr": "कापसाच्या फुलांमध्ये व बोंडांमध्ये शिरून रुई व सरकीचे नुकसान करणारी प्रमुख कीड.",
+      "en": "Major cotton pest whose pink larvae feed inside flowers and bolls, destroying lint and seeds.",
+      "hi": "कपास के फूलों और टिंडों में घुसकर रेशा व बीज नष्ट करने वाला प्रमुख कीट।"
+    },
+    "symptoms": {
+      "mr": ["फुलांच्या पाकळ्या एकत्र चिकटून 'गुलाबासारखी' (rosette) दिसतात.", "हिरव्या बोंडात आतील बाजूने अळी खाताना आढळते व छिद्र दिसते.", "रुईचा रंग खराब होतो व बोंडे अर्धवट उघडतात."],
+      "en": ["Flower petals stick together forming characteristic 'rosette' flowers.", "Green bolls contain pinkish larvae feeding inside seeds with tiny exit holes.", "Lint is stained and bolls open poorly."],
+      "hi": ["फूलों की पंखुड़ियाँ जुड़कर 'रोजेट' जैसी दिखती हैं।", "हरे टिंडों के अंदर गुलाबी इल्लियाँ बीज खाती हुई मिलती हैं।", "रेशा दागदार हो जाता है और टिंडे ठीक से नहीं खिलते।"]
+    },
+    "favourableConditions": {
+      "mr": "हंगाम लांबवणे (फरदड), शेतात जुन्या पऱ्हाट्या ठेवणे आणि जिनिंग मिलजवळील साठवणूक.",
+      "en": "Extending crop duration (ratoon/long picking), leaving stalks in fields, and uncleaned storage sites.",
+      "hi": "फसल अवधि बढ़ाना, खेत में पुरानी टहनियाँ छोड़ना और अवशेष प्रबंधन न करना।"
+    },
+    "preventionMethods": {
+      "mr": "वेळेवर पीक संपवून पऱ्हाट्यांची योग्य विल्हेवाट लावा; फेरपालट करा.",
+      "en": "Terminate crop on time, avoid extending cotton into off-season, and destroy leftover stalks promptly.",
+      "hi": "समय पर फसल समाप्त करें और पुराने तनों का तुरंत निपटान करें।"
+    },
+    "culturalManagement": {
+      "mr": "लवकर येणारे वाण निवडा व एकाच गावात समकालीन पेरणी करा.",
+      "en": "Prefer short-to-medium duration varieties and follow community-wide synchronized sowing.",
+      "hi": "कम अवधि वाली किस्में चुनें और पूरे क्षेत्र में एक समय पर बुवाई करें।"
+    },
+    "mechanicalManagement": {
+      "mr": "निरीक्षणासाठी कामगंध सापळे (pheromone traps) लावा आणि गुलाबफुले/गळलेली बोंडे गोळा करून नष्ट करा.",
+      "en": "Install pheromone traps for monitoring; collect and destroy rosette flowers and fallen squares/bolls.",
+      "hi": "निगरानी हेतु फेरोमोन ट्रैप लगाएँ और रोजेट फूल व गिरे टिंडे नष्ट करें।"
+    },
+    "biologicalManagement": {
+      "mr": "मित्रकीटकांचे संरक्षण करा आणि तज्ज्ञांच्या सल्ल्याने प्रमाणित जैविक उत्पादने वापरा.",
+      "en": "Conserve natural enemies and use verified biological/botanical options per extension advice.",
+      "hi": "मित्र कीट बचाएँ और विशेषज्ञ सलाह से प्रमाणित जैविक उपाय अपनाएँ।"
+    },
+    "integratedManagement": {
+      "mr": "वेळेवर पेरणी + कामगंध सापळे + वेळेवर पीक समाप्ती + स्वच्छता हे मुख्य आधारस्तंभ आहेत.",
+      "en": "Combine timely sowing, pheromone-trap monitoring, rosette-flower destruction, and timely crop termination.",
+      "hi": "समय पर बुवाई, फेरोमोन ट्रैप, रोजेट फूल नष्ट करना और समय पर फसल समाप्ति अपनाएँ।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "आतील भागातून खात असल्यामुळे लक्षणे उशिरा दिसतात व उत्पादन गुणवत्ता मोठ्या प्रमाणावर घटते.",
+      "en": "Hidden internal feeding causes serious lint loss and grade reduction if unmonitored.",
+      "hi": "भीतर छिपकर नुकसान करने के कारण समय पर निगरानी न होने पर भारी हानि होती है।"
+    },
+    "sourceName": "PPQS & ICAR-CICR",
+    "sourceUrl": "https://ppqs.gov.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "cotton-leaf-curl",
+    "cropId": "cotton",
+    "cropName": { "mr": "कापूस (Cotton)", "en": "Cotton", "hi": "कपास (Cotton)" },
+    "name": { "mr": "पर्णमुरगळ / पर्णगुच्छ विषाणू (Cotton Leaf Curl)", "en": "Cotton Leaf Curl Disease", "hi": "पत्ता मरोड़ रोग (Cotton Leaf Curl)" },
+    "scientificName": "Cotton leaf curl Multan virus",
+    "type": "viral",
+    "affectedPlantParts": ["leaves", "whole_plant"],
+    "symptomTags": ["leaf_curling", "vein_thickening", "stunted_growth"],
+    "summary": {
+      "mr": "पांढऱ्या माशीद्वारे (Bemisia tabaci) पसरणारा विषाणूजन्य रोग ज्यामुळे पाने वरच्या दिशेने मुरगळतात.",
+      "en": "A viral disease transmitted by whitefly causing upward leaf curling, vein thickening, and stunted plants.",
+      "hi": "सफेद मक्खी द्वारा फैलने वाला विषाणु रोग, जिससे पत्तियाँ मुड़ती हैं और पौधे बौने रहते हैं।"
+    },
+    "symptoms": {
+      "mr": ["पानांच्या शिरा जाड होतात व पाने वरच्या बाजूला वाटीसारखी मुरगळतात.", "झाडाची वाढ खुंटते व पानांखाली लहान पर्णसदृश वाढ (enation) दिसू शकते.", "बोंडांची संख्या कमी होते."],
+      "en": ["Leaf veins thicken and leaves curl upward like shallow cups.", "Plants remain stunted; small leaf-like outgrowths (enations) may appear underneath.", "Boll formation declines noticeably."],
+      "hi": ["पत्तियों की शिराएँ मोटी हो जाती हैं और पत्तियाँ ऊपर की ओर कटोरी जैसी मुड़ जाती हैं।", "पौधों की बढ़वार रुक जाती है और टिंडे कम बनते हैं।", "पत्ती की निचली सतह पर छोटे उभार दिख सकते हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "पांढऱ्या माशीची जास्त संख्या, उष्ण-दमट हवामान आणि शेताजवळील तणांची वाढ.",
+      "en": "High whitefly populations, warm humid conditions, and abundant weed hosts.",
+      "hi": "सफेद मक्खी की अधिक संख्या, गर्म-नम मौसम और खेत के आसपास खरपतवार।"
+    },
+    "preventionMethods": {
+      "mr": "रोगप्रतिकारक वाण निवडा, वेळेवर पेरणी करा आणि शेताभोवतीची तणे स्वच्छ ठेवा.",
+      "en": "Grow tolerant varieties, sow on time, and clear alternate weed hosts near fields.",
+      "hi": "सहनशील किस्में बोएँ, समय पर बुवाई करें और आसपास के खरपतवार हटाएँ।"
+    },
+    "culturalManagement": {
+      "mr": "नत्र खतांचा अतिरेक टाळा; झाडांना संतुलित अन्नद्रव्ये द्या.",
+      "en": "Avoid excessive nitrogen which attracts whiteflies; maintain balanced nutrition.",
+      "hi": "अधिक नाइट्रोजन खाद से बचें क्योंकि यह सफेद मक्खी को आकर्षित करती है।"
+    },
+    "mechanicalManagement": {
+      "mr": "पांढऱ्या माशीच्या निरीक्षणासाठी पिवळे चिकट सापळे लावा व सुरुवातीची रोगट झाडे उपटून टाका.",
+      "en": "Use yellow sticky traps for whitefly monitoring and rogue out early infected plants.",
+      "hi": "सफेद मक्खी के लिए पीले चिपचिपे ट्रैप लगाएँ और शुरुआती रोगग्रस्त पौधे हटाएँ।"
+    },
+    "biologicalManagement": {
+      "mr": "नैसर्गिक मित्रकीटकांचे (लेडीबर्ड, लेसविंग) संरक्षण करा.",
+      "en": "Preserve beneficial predators of whitefly by avoiding broad-spectrum unnecessary sprays.",
+      "hi": "अनावश्यक छिड़काव न कर सफेद मक्खी के प्राकृतिक शत्रुओं की रक्षा करें।"
+    },
+    "integratedManagement": {
+      "mr": "विषाणूजन्य रोगावर थेट औषध नाही — म्हणून सहनशील वाण + पांढऱ्या माशीचे नियंत्रण + स्वच्छता महत्त्वाचे आहेत.",
+      "en": "Since viral diseases have no direct cure, rely on tolerant varieties, vector (whitefly) monitoring, and sanitation.",
+      "hi": "विषाणु रोग का सीधा इलाज नहीं होता — इसलिए सहनशील किस्में, सफेद मक्खी नियंत्रण और स्वच्छता ही मुख्य उपाय हैं।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "सुरुवातीच्या अवस्थेत लागण झाल्यास उत्पादनात मोठी घट होऊ शकते.",
+      "en": "Early-stage infection stunts plant canopy and significantly lowers boll yield.",
+      "hi": "शुरुआती अवस्था में संक्रमण से भारी उपज हानि हो सकती है।"
+    },
+    "sourceName": "PPQS & ICAR-CICR",
+    "sourceUrl": "https://ppqs.gov.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "soybean-yellow-mosaic",
+    "cropId": "soybean",
+    "cropName": { "mr": "सोयाबीन (Soybean)", "en": "Soybean", "hi": "सोयाबीन (Soybean)" },
+    "name": { "mr": "पिवळा मोझॅक रोग (Yellow Mosaic)", "en": "Yellow Mosaic Disease", "hi": "पीला मोजेक रोग (Yellow Mosaic)" },
+    "scientificName": "Mungbean yellow mosaic India virus",
+    "type": "viral",
+    "affectedPlantParts": ["leaves", "whole_plant"],
+    "symptomTags": ["yellow_mosaic", "stunted_growth", "yellow_leaves"],
+    "summary": {
+      "mr": "पांढऱ्या माशीद्वारे पसरणारा विषाणूजन्य रोग; पानांवर पिवळे-हिरवे ठिपके व खुंटलेली वाढ दिसते.",
+      "en": "Whitefly-transmitted viral disease producing bright yellow-green mosaic mottling and fewer pods.",
+      "hi": "सफेद मक्खी से फैलने वाला विषाणु रोग, जिससे पत्तियों पर पीले-हरे चकत्ते दिखते हैं।"
+    },
+    "symptoms": {
+      "mr": ["कोवळ्या पानांवर पिवळे आणि हिरवे मिश्र डाग (मोजॅक) दिसतात.", "पुढे संपूर्ण पान पिवळे पडू शकते.", "झाडाची वाढ खुंटते व शेंगा कमी लागतात."],
+      "en": ["Alternating bright yellow and green mottling appears on young leaves.", "Severely affected leaves may turn completely yellow and brittle.", "Plants stay stunted with fewer, poorly filled pods."],
+      "hi": ["नई पत्तियों पर चमकदार पीले व हरे धब्बे (मोजेक) दिखते हैं।", "गंभीर अवस्था में पूरी पत्ती पीली पड़ जाती है।", "पौधे छोटे रह जाते हैं और फलियाँ कम लगती हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "उष्ण-दमट हवामान, पांढऱ्या माशीचा वाढता प्रादुर्भाव आणि तणयुक्त बांध.",
+      "en": "Warm humid conditions, rising whitefly populations, and weedy field borders.",
+      "hi": "गर्म-नम मौसम, सफेद मक्खी का प्रकोप और खरपतवार युक्त मेड़ें।"
+    },
+    "preventionMethods": {
+      "mr": "रोगप्रतिकारक सोयाबीन वाणांची निवड करा व निरोगी बियाणे वापरा.",
+      "en": "Choose resistant/tolerant soybean varieties recommended for your region and clean seed.",
+      "hi": "क्षेत्र के लिए अनुशंसित सहनशील सोयाबीन किस्मों का चयन करें।"
+    },
+    "culturalManagement": {
+      "mr": "वेळेवर पेरणी करा आणि बांधावरील तणांचे नियंत्रण राखा.",
+      "en": "Sow on schedule and keep borders free of alternate host weeds.",
+      "hi": "समय पर बुवाई करें और मेड़ों को खरपतवार मुक्त रखें।"
+    },
+    "mechanicalManagement": {
+      "mr": "सुरुवातीची रोगट झाडे त्वरित उपटून नष्ट करा आणि निरीक्षणासाठी पिवळे चिकट सापळे लावा.",
+      "en": "Rogue out infected plants immediately and place yellow sticky traps for whitefly scouting.",
+      "hi": "शुरुआती रोगग्रस्त पौधे उखाड़कर नष्ट करें और पीले चिपचिपे ट्रैप लगाएँ।"
+    },
+    "biologicalManagement": {
+      "mr": "मित्रकीटकांचे संरक्षण करा.",
+      "en": "Conserve natural predators that help suppress whitefly buildup.",
+      "hi": "सफेद मक्खी को नियंत्रित करने वाले मित्र कीटों का संरक्षण करें।"
+    },
+    "integratedManagement": {
+      "mr": "रोगप्रतिकारक वाण + त्वरित रोगट झाडे काढणे + पांढऱ्या माशीचे निरीक्षण + स्वच्छता.",
+      "en": "Combine tolerant cultivars, prompt roguing, whitefly monitoring traps, and weed sanitation.",
+      "hi": "सहनशील किस्म, रोगग्रस्त पौधों को हटाना, ट्रैप निगरानी और स्वच्छता अपनाएँ।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "विषाणूजन्य असल्याने पिकाच्या पोषकतेची कमतरता किंवा पिवळ्या पानांपासून वेगळे ओळखण्यासाठी तज्ज्ञांचा सल्ला घ्या.",
+      "en": "Since yellowing can mimic nutrient deficiency, confirm visually with a local expert before acting.",
+      "hi": "पीलापन पोषक तत्वों की कमी जैसा भी दिख सकता है; अतः विशेषज्ञ से पुष्टि करें।"
+    },
+    "sourceName": "PPQS & ICAR",
+    "sourceUrl": "https://ppqs.gov.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "soybean-girdle-beetle",
+    "cropId": "soybean",
+    "cropName": { "mr": "सोयाबीन (Soybean)", "en": "Soybean", "hi": "सोयाबीन (Soybean)" },
+    "name": { "mr": "चक्रीभुंगा (Girdle Beetle)", "en": "Soybean Girdle Beetle", "hi": "गर्डल बीटल (चक्र भृंग)" },
+    "scientificName": "Obereopsis brevis",
+    "type": "insect_pest",
+    "affectedPlantParts": ["stem", "leaves"],
+    "symptomTags": ["girdled_stem", "wilting", "yellow_leaves"],
+    "summary": {
+      "mr": "देठावर किंवा खोडावर दोन समांतर रिंग (चक्र) तयार करून वरील भाग वाळवणारी कीड.",
+      "en": "Beetle whose larvae tunnel inside petioles/stems after adults cut two parallel rings, drying upper shoots.",
+      "hi": "तने या डंठल पर दो समांतर छल्ले बनाकर ऊपरी हिस्से को सुखाने वाला कीट।"
+    },
+    "symptoms": {
+      "mr": ["देठावर किंवा खोडावर दोन समांतर कापलेल्या रिंग (girdles) दिसतात.", "रिंगच्या वरची पाने पिवळी पडून कोमेजतात व वाळतात.", "देठ किंवा खोड चिरल्यास आत पिवळसर अळी आढळते."],
+      "en": ["Two parallel chewed rings encircle petioles or stems.", "Leaves above the girdle droop, yellow, and dry up.", "Splitting damaged stems reveals a creamy-yellow larva tunneling inside."],
+      "hi": ["डंठल या तने पर दो समांतर कटे छल्ले दिखते हैं।", "छल्ले के ऊपर की पत्तियाँ मुरझाकर पीली व सूखी हो जाती हैं।", "तना चीरने पर भीतर पीली इल्ली मिलती है।"]
+    },
+    "favourableConditions": {
+      "mr": "उशिराची पेरणी, जास्त आर्द्रता व पावसातील ओलसर काळ.",
+      "en": "Delayed sowing and humid rainy periods favoring adult emergence.",
+      "hi": "देर से बुवाई और अधिक नमी वाला वर्षा मौसम।"
+    },
+    "preventionMethods": {
+      "mr": "वेळेवर पेरणी करा व खोल नांगरट करून कोष नष्ट करा.",
+      "en": "Adopt timely sowing and deep summer ploughing to expose hibernating stages.",
+      "hi": "समय पर बुवाई और गर्मी में गहरी जुताई करें।"
+    },
+    "culturalManagement": {
+      "mr": "पीक फेरपालट आणि संतुलित अंतर राखा.",
+      "en": "Practice crop rotation and avoid overcrowding plants.",
+      "hi": "फसल चक्र अपनाएँ और उचित दूरी रखें।"
+    },
+    "mechanicalManagement": {
+      "mr": "प्रादुर्भावित कोमेजलेले देठ व शेंडे सुरुवातीलाच काढून नष्ट करा.",
+      "en": "Hand-pick and destroy freshly girdled twigs/petioles before larvae move into main stems.",
+      "hi": "प्रभावित व मुरझाई टहनियों को तुरंत तोड़कर नष्ट करें।"
+    },
+    "biologicalManagement": {
+      "mr": "मित्रकीटकांचे व पक्ष्यांचे संवर्धन करा.",
+      "en": "Support natural predators and birds through reduced unnecessary chemical use.",
+      "hi": "अनावश्यक छिड़काव से बचकर प्राकृतिक शत्रुओं व पक्षियों का संरक्षण करें।"
+    },
+    "integratedManagement": {
+      "mr": "उन्हाळी नांगरट + वेळेवर पेरणी + प्रभावित देठ काढणे + नियमित पाहणी.",
+      "en": "Integrate summer ploughing, timely sowing, manual twig removal, and weekly field scouting.",
+      "hi": "गहरी जुताई, समय पर बुवाई, प्रभावित डंठल हटाना और साप्ताहिक निगरानी।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "खोडावर प्रादुर्भाव झाल्यास संपूर्ण झाड कमकुवत होऊन शेंगांची संख्या घटते.",
+      "en": "Main-stem girdling breaks plant flow and reduces pod set.",
+      "hi": "मुख्य तने के कटने से पौधा कमजोर हो जाता है और फलियों की संख्या घटती है।"
+    },
+    "sourceName": "ICAR & MPKV Rahuri",
+    "sourceUrl": "https://icar.org.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "wheat-yellow-rust",
+    "cropId": "wheat",
+    "cropName": { "mr": "गहू (Wheat)", "en": "Wheat", "hi": "गेहूँ (Wheat)" },
+    "name": { "mr": "पिवळा / पट्टेरी तांबेरा (Yellow Rust)", "en": "Yellow (Stripe) Rust", "hi": "पीला रतुआ (Yellow Rust)" },
+    "scientificName": "Puccinia striiformis f. sp. tritici",
+    "type": "fungal",
+    "affectedPlantParts": ["leaves"],
+    "symptomTags": ["yellow_stripes", "yellow_powder", "leaf_drying"],
+    "summary": {
+      "mr": "थंड हवामानात गव्हाच्या पानांवर पिवळ्या भुकटीच्या समांतर रेषा तयार करणारा बुरशीजन्य रोग.",
+      "en": "A cool-weather fungal disease forming yellow powdery pustule stripes along wheat leaves.",
+      "hi": "ठंडे मौसम में गेहूँ की पत्तियों पर पीले पाउडर जैसी समांतर धारियाँ बनाने वाला फफूँद रोग।"
+    },
+    "symptoms": {
+      "mr": ["पानांवर पिवळ्या रंगाच्या फोडांच्या (pustules) सरळ समांतर रेषा दिसतात.", "हाताने स्पर्श केल्यास बोटांना पिवळी भुकटी लागते.", "पाने अकाली वाळून दाणे बारीक राहतात."],
+      "en": ["Long stripes of bright yellow pustules appear parallel to leaf veins.", "Rubbing infected leaves leaves yellow powdery dust on fingers.", "Leaves dry early, resulting in shriveled grains."],
+      "hi": ["पत्तियों पर नसों के समांतर चमकीली पीली धारियाँ दिखाई देती हैं।", "छूने पर उंगलियों पर पीला पाउडर लग जाता है।", "पत्तियाँ सूख जाती हैं और दाने सिकुड़ते हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "थंड व दमट हवामान, सकाळचे धुके व वारंवार होणारा हलका पाऊस.",
+      "en": "Cool, moist weather, morning dew/fog, and frequent light showers.",
+      "hi": "ठंडा व नम मौसम, सुबह का कोहरा और हल्की बारिश।"
+    },
+    "preventionMethods": {
+      "mr": "आपल्या विभागासाठी शिफारस केलेले तांबेरा-प्रतिकारक वाणच निवडा.",
+      "en": "Grow rust-resistant wheat varieties recommended by ICAR/state agricultural universities.",
+      "hi": "आईसीएआर/कृषि विश्वविद्यालय द्वारा अनुशंसित प्रतिरोधी किस्में ही बोएँ।"
+    },
+    "culturalManagement": {
+      "mr": "वेळेवर पेरणी करा आणि जास्त नत्र खत टाळा.",
+      "en": "Maintain recommended sowing windows and balanced fertilizer nutrition.",
+      "hi": "समय पर बुवाई करें और संतुलित उर्वरक उपयोग करें।"
+    },
+    "mechanicalManagement": {
+      "mr": "सुरुवातीचे छोटे डाग दिसताच शेताचे नियमित सर्वेक्षण करा.",
+      "en": "Scout early foci (hotspots) weekly so localized spread is caught promptly.",
+      "hi": "शुरुआती धब्बों की पहचान के लिए साप्ताहिक खेत सर्वेक्षण करें।"
+    },
+    "biologicalManagement": {
+      "mr": "पर्यावरणपूरक तांबेरा व्यवस्थापनात प्रतिकारक वाणांचा वापर हा सर्वात प्रभावी उपाय आहे.",
+      "en": "Genetic resistance in recommended varieties remains the strongest eco-friendly defense.",
+      "hi": "रोग-प्रतिरोधी किस्मों का उपयोग ही सबसे प्रभावी पर्यावरण-अनुकूल बचाव है।"
+    },
+    "integratedManagement": {
+      "mr": "प्रतिकारक वाण + वेळेवर पेरणी + साप्ताहिक पाहणी + अधिकृत कृषी सल्ला.",
+      "en": "Pair resistant cultivars, timely sowing, weekly scouting, and official extension alerts.",
+      "hi": "प्रतिरोधी किस्म, समय पर बुवाई, साप्ताहिक निगरानी और आधिकारिक सलाह अपनाएँ।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "संवेदनशील वाणांवर हवामान अनुकूल असल्यास हा रोग वेगाने पसरून मोठे नुकसान करू शकतो.",
+      "en": "Can spread rapidly on susceptible varieties during cool humid spells.",
+      "hi": "संवेदनशील किस्मों पर अनुकूल मौसम में तेजी से फैलकर भारी नुकसान कर सकता है।"
+    },
+    "sourceName": "PPQS & ICAR-IIWBR",
+    "sourceUrl": "https://ppqs.gov.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "wheat-loose-smut",
+    "cropId": "wheat",
+    "cropName": { "mr": "गहू (Wheat)", "en": "Wheat", "hi": "गेहूँ (Wheat)" },
+    "name": { "mr": "मोकळा काजळी / कानी रोग (Loose Smut)", "en": "Loose Smut", "hi": "लूज स्मट / कंडुआ रोग (Loose Smut)" },
+    "scientificName": "Ustilago tritici",
+    "type": "fungal",
+    "affectedPlantParts": ["flowers", "seeds"],
+    "symptomTags": ["black_powdery_heads", "seed_damage"],
+    "summary": {
+      "mr": "गव्हाच्या लोंबीत दाण्यांऐवजी काळी भुकटी तयार करणारा बीजजन्य बुरशीजन्य रोग.",
+      "en": "Seed-borne fungal disease replacing entire wheat grain heads with dark powdery spore masses.",
+      "hi": "बीज-जनित फफूँद रोग, जिसमें बालियों में दानों की जगह काला पाउडर बन जाता है।"
+    },
+    "symptoms": {
+      "mr": ["लोंबी बाहेर येताना दाण्यांऐवजी काळी भुकटी दिसते.", "वाऱ्याने काळी भुकटी उडून फक्त लोंबीचा मधला दांडा उरतो.", "लक्षणे प्रामुख्याने लोंबी फुटताना दिसतात."],
+      "en": ["Entire earheads emerge filled with loose black powdery spores instead of grains.", "Spores blow away in wind leaving only a bare central rachis.", "Visible primarily at heading stage."],
+      "hi": ["बालियाँ निकलते समय दानों की जगह काला चूर्ण भरा दिखता है।", "हवा से चूर्ण उड़ने के बाद केवल खाली डंठल बच जाता है।", "लक्षण मुख्य रूप से बाली निकलते समय दिखते हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "रोगाग्रस्त बियाण्याचा वापर आणि फुलोरा अवस्थेतील सौम्य-दमट हवामान.",
+      "en": "Planting internally infected seed and cool, humid flowering conditions.",
+      "hi": "संक्रमित बीज का उपयोग और फूल आते समय ठंडा-नम मौसम।"
+    },
+    "preventionMethods": {
+      "mr": "नेहमी प्रमाणित व रोगमुक्त बियाणे वापरा.",
+      "en": "Always source certified disease-free seed from trusted agencies.",
+      "hi": "हमेशा विश्वसनीय संस्था से प्रमाणित रोगमुक्त बीज ही खरीदें।"
+    },
+    "culturalManagement": {
+      "mr": "संशयित शेतातून पुढील हंगामासाठी बियाणे ठेवू नका.",
+      "en": "Never save seed for next season from fields where loose smut appeared.",
+      "hi": "जिस खेत में रोग दिखा हो, उससे अगले सीजन का बीज न बचाएँ।"
+    },
+    "mechanicalManagement": {
+      "mr": "काजळी लागलेल्या लोंब्या ओल्या कापडाने/पिशवीने झाकून काढून नष्ट करा म्हणजे बीजाणू इतर लोंब्यांवर उडणार नाहीत.",
+      "en": "Carefully cover smutted heads with a bag before cutting and disposing to stop wind spread.",
+      "hi": "संक्रमित बालियों को सावधानी से थैली से ढँककर काटें और नष्ट करें ताकि चूर्ण न फैले।"
+    },
+    "biologicalManagement": {
+      "mr": "प्रमुख प्रतिबंधात्मक उपाय म्हणून प्रमाणित रोगमुक्त बियाण्यावर भर द्या.",
+      "en": "Clean certified seed and resistant varieties are the cornerstone eco-friendly controls.",
+      "hi": "प्रमाणित स्वच्छ बीज और प्रतिरोधी किस्में ही मुख्य पर्यावरण-अनुकूल बचाव हैं।"
+    },
+    "integratedManagement": {
+      "mr": "प्रमाणित बियाणे + प्रतिकारक वाण + लोंब्या काढून नष्ट करणे.",
+      "en": "Combine certified seed, resistant cultivars, and careful roguing of smutted heads.",
+      "hi": "प्रमाणित बीज, प्रतिरोधी किस्म और संक्रमित बालियों का सुरक्षित निपटान अपनाएँ।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "प्रत्येक बाधित लोंबीतील सर्व दाण्यांचे पूर्ण नुकसान होते.",
+      "en": "Each infected earhead loses all grain formation.",
+      "hi": "हर संक्रमित बाली में दाने पूरी तरह नष्ट हो जाते हैं।"
+    },
+    "sourceName": "ICAR-IIWBR",
+    "sourceUrl": "https://icar.org.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "rice-blast",
+    "cropId": "rice",
+    "cropName": { "mr": "भात / तांदूळ (Rice)", "en": "Rice (Paddy)", "hi": "धान / चावल (Rice)" },
+    "name": { "mr": "करपा रोग (Rice Blast)", "en": "Rice Blast", "hi": "धान का झोंका रोग (Rice Blast)" },
+    "scientificName": "Magnaporthe oryzae",
+    "type": "fungal",
+    "affectedPlantParts": ["leaves", "stem", "seeds"],
+    "symptomTags": ["spindle_spots", "neck_rot", "leaf_drying"],
+    "summary": {
+      "mr": "पानांवर डोळ्यासारखे / भाल्यासारखे (spindle) डाग आणि लोंबीच्या देठावर कुज आणणारा प्रमुख भात रोग.",
+      "en": "Major rice fungal disease creating spindle-shaped leaf spots and destructive neck blast on panicles.",
+      "hi": "पत्तियों पर आँख या नाव के आकार के धब्बे और बाली की गर्दन सड़ने वाला प्रमुख धान रोग।"
+    },
+    "symptoms": {
+      "mr": ["पानांवर मध्यभागी राखाडी व कडांना तपकिरी भाल्यासारखे (spindle) डाग दिसतात.", "लोंबीच्या देठावर काळा-तपकिरी डाग पडून लोंबी मोडते किंवा दाणे पोचट राहतात.", "जास्त लागणीत पीक जळाल्यासारखे दिसते."],
+      "en": ["Spindle- or diamond-shaped spots with grey centers and brown margins appear on leaves.", "Panicle neck lesions turn dark, causing empty grains or snapped panicles.", "Severe patches appear scorched."],
+      "hi": ["पत्तियों पर धूसर केंद्र और भूरे किनारे वाले नाव के आकार के धब्बे बनते हैं।", "बाली के निचले हिस्से पर काला धब्बा पड़ जाता है और दाने खाली रह जाते हैं।", "अधिक प्रकोप में खेत झुलसा हुआ दिखता है।"]
+    },
+    "favourableConditions": {
+      "mr": "अतिरिक्त नत्र खत, दीर्घकाळ धुके/ओलसर हवामान आणि थंड रात्री.",
+      "en": "Excess nitrogen fertilizer, cool nights, prolonged leaf wetness, and cloudy humid weather.",
+      "hi": "अधिक नाइट्रोजन खाद, ठंडी रातें, लगातार ओस और नम-बादल वाला मौसम।"
+    },
+    "preventionMethods": {
+      "mr": "रोगप्रतिकारक वाण निवडा व नत्र खते टप्प्याटप्प्याने संतुलित प्रमाणात द्या.",
+      "en": "Choose resistant varieties and split nitrogen applications into balanced doses.",
+      "hi": "प्रतिरोधी किस्में चुनें और नाइट्रोजन खाद संतुलित व किस्तों में दें।"
+    },
+    "culturalManagement": {
+      "mr": "योग्य अंतर (उदा. चारसूत्री/SRI) ठेवून हवा खेळती राखा आणि अनावश्यक पाणी साठवू नका.",
+      "en": "Maintain proper plant spacing for airflow and avoid long drought stress alternating with heavy flooding.",
+      "hi": "उचित दूरी (जैसे श्री विधि) रखें और संतुलित जल प्रबंधन अपनाएँ।"
+    },
+    "mechanicalManagement": {
+      "mr": "कापणीनंतर रोगग्रस्त पेंढा व तणे योग्य प्रकारे नष्ट करा.",
+      "en": "Remove weed hosts on bunds and manage infected stubble safely after harvest.",
+      "hi": "मेड़ों के खरपतवार और संक्रमित फसल अवशेष हटाएँ।"
+    },
+    "biologicalManagement": {
+      "mr": "मृदा व रोप व्यवस्थापनासाठी तज्ज्ञांच्या सल्ल्याने प्रमाणित जैविक उत्पादने वापरा.",
+      "en": "Follow ICAR/university guidance when applying certified biological support agents.",
+      "hi": "विशेषज्ञ की सलाह से प्रमाणित जैविक घटकों का प्रयोग करें।"
+    },
+    "integratedManagement": {
+      "mr": "प्रतिकारक वाण + संतुलित नत्र + योग्य अंतर + नियमित निरीक्षण.",
+      "en": "Combine resistant varieties, balanced nitrogen, airy spacing, and field scouting at panicle emergence.",
+      "hi": "प्रतिरोधी किस्म, संतुलित उर्वरक, उचित दूरी और बाली निकलते समय निगरानी।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "गळ करपा (neck blast) अवस्थेत दाणे न भरल्यास उत्पादनात मोठी घट होऊ शकते.",
+      "en": "Neck blast infection causes direct grain loss if left unmanaged.",
+      "hi": "गर्दन झोंका (नेक ब्लास्ट) से दाने खाली रहकर भारी हानि हो सकती है।"
+    },
+    "sourceName": "ICAR & PPQS",
+    "sourceUrl": "https://icar.org.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "rice-yellow-stem-borer",
+    "cropId": "rice",
+    "cropName": { "mr": "भात / तांदूळ (Rice)", "en": "Rice (Paddy)", "hi": "धान / चावल (Rice)" },
+    "name": { "mr": "पिवळी खोडकीड (Yellow Stem Borer)", "en": "Yellow Stem Borer", "hi": "पीला तना छेदक (Yellow Stem Borer)" },
+    "scientificName": "Scirpophaga incertulas",
+    "type": "insect_pest",
+    "affectedPlantParts": ["stem", "flowers", "seeds"],
+    "symptomTags": ["dead_heart", "white_earheads", "bore_holes"],
+    "summary": {
+      "mr": "वाढीच्या अवस्थेत 'डेड हार्ट' आणि फुलोऱ्यात पांढऱ्या पोचट लोंब्या ('व्हाईट इअर') निर्माण करणारी कीड.",
+      "en": "A major rice borer causing 'dead hearts' during vegetative growth and empty 'white earheads' at flowering.",
+      "hi": "बढ़वार में 'डेड हार्ट' और बाली अवस्था में सफेद खाली बालियाँ ('व्हाइट इयर') बनाने वाला कीट।"
+    },
+    "symptoms": {
+      "mr": ["फुटव्यांच्या अवस्थेत मधला पोंगा सुकून 'डेड हार्ट' दिसतो.", "लोंबीच्या अवस्थेत संपूर्ण लोंबी पांढरी व पोचट ('white ear') होते.", "खोडावर लहान छिद्र दिसते."],
+      "en": ["Central shoot dries into a 'dead heart' during tillering.", "Panicles turn white and chaffy ('white ear') with empty grains at flowering.", "Tiny entry holes appear on the stem base."],
+      "hi": ["कल्ले निकलते समय बीच की पत्ती सूखकर 'डेड हार्ट' बनती है।", "बाली आने पर पूरी बाली सफेद और खाली ('व्हाइट इयर') दिखती है।", "तने पर छोटे छेद मिलते हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "उष्ण-दमट हवामान, अतिरिक्त नत्र आणि शेतात उरलेले जुने खुंट.",
+      "en": "Warm humid weather, high nitrogen use, and leftover rice stubble between seasons.",
+      "hi": "गर्म-नम मौसम, अधिक नाइट्रोजन और खेत में पुराने ठूँठ।"
+    },
+    "preventionMethods": {
+      "mr": "कापणीनंतर नांगरट करून खुंट नष्ट करा व वेळेवर पुनर्लागवड करा.",
+      "en": "Destroy stubble after harvest and avoid staggered late transplanting.",
+      "hi": "कटाई के बाद ठूँठ नष्ट करें और समय पर रोपाई करें।"
+    },
+    "culturalManagement": {
+      "mr": "रोपे पुनर्लागवडीपूर्वी टोकाकडील पाने किंचित खुडल्यास त्यावरील अंडी कमी होतात (तज्ज्ञांच्या सल्ल्याने).",
+      "en": "Clipping seedling tips prior to transplanting removes many egg masses.",
+      "hi": "रोपाई से पहले पौध के ऊपरी सिरे काटने से अंड समूह कम हो जाते हैं।"
+    },
+    "mechanicalManagement": {
+      "mr": "निरीक्षणासाठी कामगंध सापळे व प्रकाश सापळे वापरा; अंडपुंज गोळा करून नष्ट करा.",
+      "en": "Use pheromone traps or light traps for monitoring and remove visible egg masses.",
+      "hi": "निगरानी के लिए फेरोमोन/प्रकाश ट्रैप लगाएँ और अंड समूह नष्ट करें।"
+    },
+    "biologicalManagement": {
+      "mr": "अंड परोपजीवी (Trichogramma) व शेतातील मित्रकीटकांचे संरक्षण करा.",
+      "en": "Conserve natural predators and use approved Trichogramma releases per local guidance.",
+      "hi": "मित्र कीट बचाएँ और विशेषज्ञ सलाह से ट्राइकोग्रामा का प्रयोग करें।"
+    },
+    "integratedManagement": {
+      "mr": "खुंट व्यवस्थापन + रोपांची टोके खुडणे + कामगंध सापळे + मित्रकीटक संरक्षण.",
+      "en": "Combine stubble sanitation, seedling-tip clipping, pheromone monitoring, and biological control.",
+      "hi": "ठूँठ निपटान, सिरा कटाई, फेरोमोन ट्रैप और जैविक नियंत्रण का समन्वित उपयोग करें।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "पांढऱ्या लोंब्यांमुळे थेट दाण्याच्या उत्पादनात घट होते.",
+      "en": "White earheads directly translate to unfilled, lost rice grains.",
+      "hi": "सफेद बालियों से सीधे धान उत्पादन में कमी आती है।"
+    },
+    "sourceName": "PPQS & ICAR",
+    "sourceUrl": "https://ppqs.gov.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "pomegranate-bacterial-blight",
+    "cropId": "pomegranate",
+    "cropName": { "mr": "डाळिंब (Pomegranate)", "en": "Pomegranate", "hi": "अनार (Pomegranate)" },
+    "name": { "mr": "तेलकट डाग रोग (Bacterial Blight)", "en": "Bacterial Blight (Oil Spot)", "hi": "जीवाणु झुलसा / तेलिया धब्बा (Bacterial Blight)" },
+    "scientificName": "Xanthomonas axonopodis pv. punicae",
+    "type": "bacterial",
+    "affectedPlantParts": ["leaves", "stem", "flowers", "fruits"],
+    "symptomTags": ["oil_spots", "fruit_cracking", "leaf_drop"],
+    "summary": {
+      "mr": "पाने, फांद्या आणि फळांवर पाणथळ तेलकट डाग व भेगा पाडणारा डाळिंबातील अत्यंत महत्त्वाचा जिवाणूजन्य रोग.",
+      "en": "A destructive bacterial disease causing dark water-soaked 'oil spots' and L- or Y-shaped fruit cracks.",
+      "hi": "अनार की पत्तियों, टहनियों व फलों पर तेलिया धब्बे और दरारें पैदा करने वाला गंभीर जीवाणु रोग।"
+    },
+    "symptoms": {
+      "mr": ["पानांवर व फळांवर पाणथळ, गडद तपकिरी-काळे तेलकट डाग दिसतात.", "फळांवरील डाग वाढून 'L' किंवा 'Y' आकाराच्या भेगा पडतात.", "फांद्यांवर गाठी/जखमा होऊन त्या तुटतात."],
+      "en": ["Dark water-soaked 'oil-spot' lesions appear on leaves, stems, and fruits.", "Fruit spots enlarge and split open in characteristic L- or Y-shaped cracks.", "Stem lesions form dark cankers that can girdle twigs."],
+      "hi": ["पत्तियों, तनों और फलों पर पानी-भीगे काले तेलिया धब्बे दिखते हैं।", "फलों पर धब्बे बढ़कर 'L' या 'Y' आकार की दरारों में फटते हैं।", "टहनियों पर गहरे घाव बनते हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "उच्च आर्द्रता, वारंवार येणारा पाऊस, जोराचा वारा आणि रोगट कलमांचा वापर.",
+      "en": "High humidity, rain splashes, strong wind, and planting infected nursery saplings.",
+      "hi": "उच्च नमी, बारिश की छींटें, तेज हवा और संक्रमित कलमों की रोपाई।"
+    },
+    "preventionMethods": {
+      "mr": "केवळ प्रमाणित रोगमुक्त कलमांचीच लागवड करा आणि छाटणीची साधने निर्जंतुक ठेवा.",
+      "en": "Plant strictly disease-free certified saplings and disinfect pruning tools between trees.",
+      "hi": "केवल प्रमाणित रोगमुक्त कलमें लगाएँ और छँटाई के औजार स्वच्छ व कीटाणुरहित रखें।"
+    },
+    "culturalManagement": {
+      "mr": "बागेला योग्य विश्रांती देऊन मृगऐवजी अनुकूल हस्त/आंबिया बहार नियोजन तज्ज्ञांच्या सल्ल्याने करा.",
+      "en": "Follow ICAR-NRCP advice on selecting less rain-exposed bahar timing and maintaining orchard sanitation.",
+      "hi": "आईसीएआर-एनआरसीपी की सलाह अनुसार उपयुक्त बहार चुनें और बाग स्वच्छ रखें।"
+    },
+    "mechanicalManagement": {
+      "mr": "रोगट पाने, फळे व काड्या गोळा करून बागेबाहेर नष्ट करा (कंपोस्ट करू नका).",
+      "en": "Collect and safely destroy fallen infected leaves, fruits, and pruned twigs outside the orchard.",
+      "hi": "गिरे हुए रोगग्रस्त पत्तों, फलों और कटी टहनियों को बाग से बाहर नष्ट करें।"
+    },
+    "biologicalManagement": {
+      "mr": "झाडाची रोगप्रतिकारक शक्ती व मातीचे आरोग्य सुधारण्यासाठी संतुलित सेंद्रिय व्यवस्थापन ठेवा.",
+      "en": "Support plant resilience with balanced organic matter and recommended orchard hygiene.",
+      "hi": "पौधों की सहनशक्ति बढ़ाने के लिए संतुलित जैविक पोषण और स्वच्छता रखें।"
+    },
+    "integratedManagement": {
+      "mr": "रोगमुक्त कलमे + औजार निर्जंतुकीकरण + बाग स्वच्छता + हवामान व अधिकृत विद्यापीठ सल्ला.",
+      "en": "Combine clean planting material, tool sanitation, orchard cleanup, and ICAR-NRCP/MPKV advisories.",
+      "hi": "रोगमुक्त कलमें, औजार स्वच्छता, बाग सफाई और आधिकारिक विश्वविद्यालय सलाह अपनाएँ।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "हा रोग अत्यंत वेगाने पसरू शकतो; संशयास्पद लक्षणे दिसताच तात्काळ कृषी तज्ज्ञांचा सल्ला घ्या.",
+      "en": "Can spread rapidly across orchards during rains; seek expert verification immediately.",
+      "hi": "बारिश में तेजी से फैल सकता है; लक्षण दिखते ही विशेषज्ञ से सलाह लें।"
+    },
+    "sourceName": "ICAR-NRCP & MPKV Rahuri",
+    "sourceUrl": "https://icar.org.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "pomegranate-fruit-borer",
+    "cropId": "pomegranate",
+    "cropName": { "mr": "डाळिंब (Pomegranate)", "en": "Pomegranate", "hi": "अनार (Pomegranate)" },
+    "name": { "mr": "फळ पोखरणारी अळी (Fruit Borer / Anar Butterfly)", "en": "Pomegranate Fruit Borer", "hi": "अनार की तितली / फल छेदक (Fruit Borer)" },
+    "scientificName": "Deudorix epijarbas",
+    "type": "insect_pest",
+    "affectedPlantParts": ["flowers", "fruits"],
+    "symptomTags": ["bore_holes", "fruit_rot", "damaged_bolls"],
+    "summary": {
+      "mr": "फळाला छिद्र पाडून आतले दाणे खाणारी व दुय्यम बुरशीजन्य सड निर्माण करणारी कीड.",
+      "en": "Butterfly whose larvae bore into developing fruits, causing rotting and premature fruit drop.",
+      "hi": "फल में छेद कर दाने खाने वाला और सड़न पैदा करने वाला प्रमुख कीट।"
+    },
+    "symptoms": {
+      "mr": ["फळांवर गोलाकार छिद्र व त्यातून बाहेर येणारी विष्ठा/कुजलेला भाग दिसतो.", "फळे आतून कुजतात व घाण वास येतो.", "बाधित फळे अकाली गळून पडतात."],
+      "en": ["Round entry holes with dark excreta appear on developing fruits.", "Secondary microbes rot the interior pulp and arils.", "Infested fruits drop prematurely."],
+      "hi": ["फलों पर गोल छेद और बाहर निकला मल/सड़ा भाग दिखता है।", "भीतर से फल सड़ने लगता है और दुर्गंध आती है।", "प्रभावित फल समय से पहले गिर जाते हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "फुले व कोवळ्या फळांची अवस्था आणि बागेत गळलेली खराब फळे ठेवणे.",
+      "en": "Flowering/fruit-set stages and leaving dropped damaged fruits uncollected.",
+      "hi": "फूल और कच्चे फल बनने की अवस्था तथा गिरे खराब फलों की सफाई न करना।"
+    },
+    "preventionMethods": {
+      "mr": "बागेची नियमित स्वच्छता राखा व गळलेली फळे तात्काळ नष्ट करा.",
+      "en": "Maintain clean orchard floors and collect all dropped fruits regularly.",
+      "hi": "बाग साफ रखें और गिरे हुए सभी फलों को नियमित हटाकर नष्ट करें।"
+    },
+    "culturalManagement": {
+      "mr": "शेताजवळ अतिरिक्त पर्यायी फळझाडे असल्यास त्यावरही लक्ष ठेवा.",
+      "en": "Monitor neighboring alternate host plants and fruiting schedules.",
+      "hi": "आसपास के अन्य मेजबान पौधों पर भी नजर रखें।"
+    },
+    "mechanicalManagement": {
+      "mr": "कोवळ्या फळांना स्वच्छ कागद किंवा पॉली/बटर पेपर पिशवीचे आवरण (fruit bagging) घालणे अत्यंत प्रभावी ठरते.",
+      "en": "Bagging young fruits with breathable paper bags physically blocks egg laying.",
+      "hi": "कच्चे फलों को हवादार कागज की थैलियों (बैगिंग) से ढँकना अत्यंत प्रभावी है।"
+    },
+    "biologicalManagement": {
+      "mr": "मित्रकीटकांचे संवर्धन करा व तज्ज्ञांच्या सल्ल्याने जैविक पर्याय वापरा.",
+      "en": "Conserve natural predators and check university recommendations for biological agents.",
+      "hi": "प्राकृतिक शत्रुओं का संरक्षण करें और विश्वविद्यालय सलाह से जैविक उपाय अपनाएँ।"
+    },
+    "integratedManagement": {
+      "mr": "फळ बॅगिंग + गळलेली फळे नष्ट करणे + नियमित पाहणी.",
+      "en": "Combine fruit bagging, strict orchard sanitation, and weekly scouting.",
+      "hi": "फल बैगिंग, गिरे फलों की सफाई और साप्ताहिक निगरानी अपनाएँ।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "फळाला छिद्र पडताच ते बाजारात विक्रीयोग्य राहत नाही.",
+      "en": "Bored fruits lose marketability and invite secondary rot.",
+      "hi": "छेद हुए फल बाजार योग्य नहीं रहते और सड़ जाते हैं।"
+    },
+    "sourceName": "MPKV Rahuri & ICAR-NRCP",
+    "sourceUrl": "https://mpkv.ac.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "turmeric-rhizome-rot",
+    "cropId": "turmeric",
+    "cropName": { "mr": "हळद (Turmeric)", "en": "Turmeric", "hi": "हल्दी (Turmeric)" },
+    "name": { "mr": "कंदकुज रोग (Rhizome Rot)", "en": "Rhizome Rot / Foot Rot", "hi": "कंद सड़न रोग (Rhizome Rot)" },
+    "scientificName": "Pythium aphanidermatum",
+    "type": "fungal",
+    "affectedPlantParts": ["roots", "stem", "leaves"],
+    "symptomTags": ["rhizome_decay", "yellow_leaves", "wilting", "collar_softening"],
+    "summary": {
+      "mr": "पाणी साचलेल्या जमिनीत हळदीचे कंद मऊ पडून कुजवणारा अत्यंत गंभीर मृदाजन्य रोग.",
+      "en": "A soil-borne disease softening collars and decaying underground rhizomes in poorly drained soils.",
+      "hi": "जलभराव वाली मिट्टी में हल्दी के कंदों को मुलायम बनाकर सड़ाने वाला गंभीर रोग।"
+    },
+    "symptoms": {
+      "mr": ["खालच्या पानांच्या कडा पिवळ्या पडतात व झाड कोमेजते.", "जमिनीलगतचा बुंधा मऊ व गडद तपकिरी होतो.", "कंद बाहेर काढल्यास ते कुजलेले व दुर्गंधीयुक्त आढळतात."],
+      "en": ["Lower leaf margins turn yellow and plants gradually collapse.", "Collar region near soil softens and turns dark brown.", "Underground rhizomes turn soft, watery, and foul-smelling."],
+      "hi": ["निचली पत्तियों के किनारे पीले पड़ते हैं और पौधा मुरझाता है।", "जमीन के पास तना मुलायम व गहरा भूरा हो जाता है।", "कंद सड़कर मुलायम व दुर्गंधयुक्त हो जाते हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "पाण्याचा निचरा नसलेली जमीन, मुसळधार पाऊस आणि रोगग्रस्त बेणे (कंद).",
+      "en": "Waterlogging, heavy continuous rain, and planting infected rhizome seed.",
+      "hi": "खराब जल निकासी, भारी बारिश और संक्रमित कंदों की बुवाई।"
+    },
+    "preventionMethods": {
+      "mr": "निरोगी बेणे निवडा व गादीवाफ्यावर लागवड करून उत्तम निचरा राखा.",
+      "en": "Use disease-free seed rhizomes and plant strictly on raised beds with drainage channels.",
+      "hi": "रोगमुक्त कंद चुनें और अच्छी निकासी वाली उठी क्यारियों में रोपाई करें।"
+    },
+    "culturalManagement": {
+      "mr": "पीक फेरपालट करा आणि सावलीत पाणी साचणार नाही याची काळजी घ्या.",
+      "en": "Practice crop rotation and drain excess monsoon water promptly.",
+      "hi": "फसल चक्र अपनाएँ और अतिरिक्त वर्षा जल तुरंत निकालें।"
+    },
+    "mechanicalManagement": {
+      "mr": "रोगाग्रस्त झाडे व कुजलेले कंद संपूर्ण काढून शेताबाहेर नष्ट करा.",
+      "en": "Carefully uproot and remove rotten clumps away from healthy beds.",
+      "hi": "सड़े हुए पौधों व कंदों को स्वस्थ खेत से दूर हटाकर नष्ट करें।"
+    },
+    "biologicalManagement": {
+      "mr": "शेणखतासोबत तज्ज्ञांच्या सल्ल्याने प्रमाणित ट्रायकोडर्मा वापरल्याने मृदा आरोग्य सुधारते.",
+      "en": "Applying certified Trichoderma spp. with decomposed compost supports soil health under expert advice.",
+      "hi": "सड़ी गोबर खाद के साथ विशेषज्ञ सलाह से प्रमाणित ट्राइकोडर्मा उपयोग करें।"
+    },
+    "integratedManagement": {
+      "mr": "गादीवाफा + निचरा + निरोगी बेणे + ट्रायकोडर्मा + रोगग्रस्त बेटे नष्ट करणे.",
+      "en": "Combine raised beds, drainage, clean rhizomes, organic bio-support, and prompt roguing.",
+      "hi": "उठी क्यारियाँ, जल निकासी, स्वस्थ कंद, जैविक सहायता और रोगग्रस्त पौधे हटाना।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "लवकर लक्ष न दिल्यास कुज बाजूच्या निरोगी कंदांपर्यंत वेगाने पसरते.",
+      "en": "If drainage is uncorrected, rot spreads swiftly across adjacent beds.",
+      "hi": "निकासी न सुधारने पर सड़न तेजी से आसपास के कंदों में फैलती है।"
+    },
+    "sourceName": "ICAR & MPKV Rahuri",
+    "sourceUrl": "https://icar.org.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  },
+  {
+    "id": "turmeric-leaf-spot",
+    "cropId": "turmeric",
+    "cropName": { "mr": "हळद (Turmeric)", "en": "Turmeric", "hi": "हल्दी (Turmeric)" },
+    "name": { "mr": "पानांवरील ठिपका रोग (Leaf Spot)", "en": "Turmeric Leaf Spot", "hi": "पत्ती धब्बा रोग (Leaf Spot)" },
+    "scientificName": "Taphrina maculans",
+    "type": "fungal",
+    "affectedPlantParts": ["leaves"],
+    "symptomTags": ["brown_leaf_spots", "yellow_halo", "leaf_drying"],
+    "summary": {
+      "mr": "हळदीच्या पानांवर अनेक लहान तपकिरी व पिवळसर ठिपके येऊन पाने जळाल्यासारखी दिसणारा रोग.",
+      "en": "Fungal disease producing numerous small brown spots with yellow halos across turmeric leaves.",
+      "hi": "हल्दी की पत्तियों पर कई छोटे भूरे-पीले धब्बे पैदा करने वाला फफूँद रोग।"
+    },
+    "symptoms": {
+      "mr": ["पानांच्या दोन्ही बाजूंवर लहान गोलसर तपकिरी ठिपके दिसतात.", "ठिपक्यांभोवती पिवळी कडा तयार होते व अनेक ठिपके एकत्र येतात.", "अधिक प्रादुर्भावात पाने लालसर-तपकिरी होऊन वाळतात."],
+      "en": ["Small oval-to-oblong brown spots appear on both leaf surfaces.", "Yellow halos surround spots which later coalesce into dry patches.", "Leaves turn reddish-brown and wither early."],
+      "hi": ["पत्तियों की दोनों सतहों पर छोटे गोल भूरे धब्बे बनते हैं।", "धब्बों के आसपास पीला घेरा बनता है और बाद में वे आपस में मिल जाते हैं।", "पत्तियाँ सूखकर झुलसी दिखती हैं।"]
+    },
+    "favourableConditions": {
+      "mr": "ऑगस्ट–ऑक्टोबरमधील उच्च आर्द्रता व पावसाळी वातावरण.",
+      "en": "High humidity and frequent rainfall during August–October.",
+      "hi": "अगस्त–अक्टूबर के दौरान उच्च आर्द्रता और लगातार वर्षा।"
+    },
+    "preventionMethods": {
+      "mr": "सूर्यप्रकाश व हवा खेळती राहण्यासाठी योग्य लागवड अंतर ठेवा आणि रोगमुक्त क्षेत्रातून बेणे निवडा.",
+      "en": "Maintain adequate spacing for airflow and plant healthy seed rhizomes.",
+      "hi": "हवा प्रवाह हेतु उचित दूरी रखें और स्वस्थ कंदों की रोपाई करें।"
+    },
+    "culturalManagement": {
+      "mr": "शेतात पाण्याचा निचरा सुधारा व संतुलित सेंद्रिय पोषण राखा.",
+      "en": "Improve drainage and apply balanced organic nutrients to avoid weak foliage.",
+      "hi": "जल निकासी सुधारें और संतुलित जैविक पोषण दें।"
+    },
+    "mechanicalManagement": {
+      "mr": "सुरुवातीला जास्त डाग पडलेली पाने काढून नष्ट करा.",
+      "en": "Remove and destroy heavily spotted older leaves and post-harvest foliage.",
+      "hi": "अत्यधिक धब्बे वाली पुरानी पत्तियों और अवशेषों को हटाएँ।"
+    },
+    "biologicalManagement": {
+      "mr": "तज्ज्ञांच्या सल्ल्याने प्रमाणित जैविक उत्पादने एकात्मिक योजनेत समाविष्ट करा.",
+      "en": "Follow regional university guidance on integrating approved biological support options.",
+      "hi": "कृषि विश्वविद्यालय सलाह अनुसार ही स्वीकृत जैविक उपाय अपनाएँ।"
+    },
+    "integratedManagement": {
+      "mr": "योग्य अंतर + निचरा + स्वच्छता + नियमित पाहणी यांचा एकत्र वापर करा.",
+      "en": "Combine airy spacing, good drainage, leaf sanitation, and periodic monitoring.",
+      "hi": "उचित दूरी, जल निकासी, स्वच्छता और नियमित निरीक्षण अपनाएँ।"
+    },
+    "chemicalManagementReference": {
+      "mr": "कोणतेही पीक संरक्षण औषध वापरण्यापूर्वी नवीनतम मान्यताप्राप्त लेबल (CIB&RC/PPQS) व पात्र कृषी अधिकाऱ्याचा सल्ला घ्या.",
+      "en": "Consult the latest approved pesticide label (CIB&RC/PPQS) and a qualified agricultural officer before using any plant-protection product.",
+      "hi": "किसी भी पौध-संरक्षण उत्पाद के उपयोग से पहले नवीनतम स्वीकृत लेबल (CIB&RC/PPQS) और योग्य कृषि अधिकारी से सलाह लें।"
+    },
+    "severityInformation": {
+      "mr": "पाने लवकर वाळल्यास कंदांचा आकार व गुणवत्ता कमी राहते.",
+      "en": "Early drying of leaves limits rhizome bulking and final yield.",
+      "hi": "पत्तियाँ जल्दी सूखने से कंद का आकार व उपज कम हो जाती है।"
+    },
+    "sourceName": "ICAR & MPKV Rahuri",
+    "sourceUrl": "https://mpkv.ac.in/",
+    "reviewedDate": "2026-12-24",
+    "contentStatus": "verified_educational"
+  }
+]

@@ -1,0 +1,461 @@
+/* =========================================================
+   ShetiSutra (शेतीसूत्र) - Crop Health & Protection CSS
+   Uses Premium Light Nature design system tokens:
+     Cloud White  : #FAFCFA
+     Soft Sage    : #DCE9DF
+     Fresh Leaf   : #6F9878
+     Forest Slate : #385747
+     Warm Cream   : #F3EBDD
+     Golden Wheat : #D9B66F
+     Soft Charcoal: #35413A
+   ========================================================= */
+
+/* --- Safety Warning & Advisory Banners --- */
+.safety-banner {
+  background: var(--color-danger-bg);
+  border: 1px solid #E5B2B2;
+  border-left: 5px solid #A12D2D;
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  color: #5C1919;
+  font-size: 0.93rem;
+  line-height: 1.65;
+  margin-bottom: 26px;
+}
+
+.safety-banner h3,
+.safety-banner strong {
+  color: #461212;
+}
+
+.safety-list {
+  margin-top: 10px;
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+}
+
+.advisory-banner {
+  background: var(--color-leaf-soft);
+  border: 1px solid #BBD2A7;
+  border-left: 5px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  color: var(--color-primary-dark);
+  font-size: 0.93rem;
+  line-height: 1.65;
+  margin-bottom: 24px;
+}
+
+/* --- Disease / Pest Type Badges --- */
+.type-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.type-badge.fungal {
+  background: #F4EFE0;
+  color: #6E4E0B;
+  border: 1px solid #DEC884;
+}
+
+.type-badge.bacterial {
+  background: #FCEEEE;
+  color: #8A2424;
+  border: 1px solid #E6B5B5;
+}
+
+.type-badge.viral {
+  background: #FBF4DF;
+  color: #7D5206;
+  border: 1px solid #E7C975;
+}
+
+.type-badge.insect_pest {
+  background: var(--color-sage);
+  color: var(--color-forest-deep);
+  border: 1px solid var(--color-sage-border);
+}
+
+/* --- Disease Guide Cards --- */
+.disease-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-top: 4px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+  transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+}
+
+.disease-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: #B9CEA9;
+}
+
+.disease-card.insect_pest {
+  border-top-color: var(--color-leaf);
+}
+
+.disease-card.bacterial {
+  border-top-color: #A12D2D;
+}
+
+.disease-card.viral {
+  border-top-color: var(--color-gold-dark);
+}
+
+.disease-card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.disease-card-title {
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  line-height: 1.35;
+}
+
+.scientific-name {
+  font-style: italic;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+}
+
+.disease-card-text {
+  font-size: 0.91rem;
+  color: var(--color-text-muted);
+  line-height: 1.62;
+  flex: 1;
+}
+
+.disease-card-parts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.part-chip {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  background: var(--color-cream);
+  color: var(--color-text);
+  border: 1px solid var(--color-border-light);
+}
+
+/* --- Disease Guide Filter Toolbar --- */
+.ch-filter-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.ch-filter-bar {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  margin-bottom: 22px;
+  box-shadow: var(--shadow-xs);
+}
+
+/* --- Disease Detail Page Layout --- */
+.detail-hero-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-top: 5px solid var(--color-primary);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 24px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+  align-items: center;
+}
+
+.detail-placeholder-img {
+  width: 100%;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-light);
+  background: var(--color-cream);
+}
+
+.detail-stage-label {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  margin-bottom: 8px;
+  background: var(--color-leaf-soft);
+  color: var(--color-primary-dark);
+}
+
+.detail-stage-label.severe {
+  background: var(--color-gold-soft);
+  color: #6B4B06;
+}
+
+.detail-stage-label.expert {
+  background: var(--color-danger-bg);
+  color: var(--color-danger-text);
+}
+
+.detail-section-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.detail-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-xs);
+}
+
+.detail-panel h2 {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: 10px;
+}
+
+.detail-panel ul {
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+  font-size: 0.93rem;
+}
+
+.detail-panel p {
+  font-size: 0.94rem;
+  line-height: 1.65;
+  color: var(--color-text);
+}
+
+.detail-panel.safety-panel {
+  background: var(--color-gold-soft);
+  border-color: #E2C56C;
+  border-left: 5px solid var(--color-gold-dark);
+}
+
+.detail-source-bar {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  padding: 18px 22px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 0.89rem;
+  color: var(--color-text-muted);
+}
+
+/* --- IPM 4-Pillar Grid --- */
+.ipm-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-top: 4px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-xs);
+}
+
+.ipm-card.mech { border-top-color: var(--color-leaf); }
+.ipm-card.bio { border-top-color: #3B7A4A; }
+.ipm-card.chem { border-top-color: var(--color-gold-dark); }
+
+.ipm-card h3 {
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--color-primary-dark);
+  margin-bottom: 10px;
+}
+
+.ipm-card ul {
+  padding-left: 19px;
+  display: grid;
+  gap: 6px;
+  font-size: 0.91rem;
+  color: var(--color-text);
+}
+
+/* --- Guided Field Observation Tool --- */
+.symptom-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.symptom-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 14px;
+  background: var(--color-cream);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: background var(--transition), border-color var(--transition);
+}
+
+.symptom-check:hover {
+  background: var(--color-leaf-soft);
+  border-color: var(--color-leaf);
+}
+
+.symptom-check input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 2px;
+  accent-color: var(--color-primary);
+  flex-shrink: 0;
+}
+
+.symptom-check.checked {
+  background: var(--color-leaf-soft);
+  border-color: var(--color-primary);
+}
+
+.match-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-left: 5px solid var(--color-leaf);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 18px;
+}
+
+.match-card-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.match-score-pill {
+  background: var(--color-gold-soft);
+  color: #6B4B06;
+  border: 1px solid #E2C56C;
+  padding: 4px 12px;
+  border-radius: var(--radius-pill);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.match-list-group {
+  display: grid;
+  gap: 10px;
+  margin: 12px 0;
+}
+
+.match-tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.tag-match {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-leaf-soft);
+  color: var(--color-primary-dark);
+  border: 1px solid #BBD2A7;
+}
+
+.tag-unknown {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background: var(--color-cream);
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+}
+
+/* Quick sub-navigation pills on Crop Health pages */
+.ch-subnav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.ch-subnav a {
+  padding: 8px 15px;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-primary-dark);
+}
+
+.ch-subnav a:hover,
+.ch-subnav a.active {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+  color: #FFFFFF;
+}
+
+/* Responsive Breakpoints */
+@media (min-width: 640px) {
+  .ch-filter-grid {
+    grid-template-columns: 1.5fr 1fr 1fr;
+  }
+
+  .symptom-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detail-section-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .detail-panel.full {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 860px) {
+  .detail-hero-card {
+    grid-template-columns: 280px 1fr;
+  }
+
+  .symptom-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

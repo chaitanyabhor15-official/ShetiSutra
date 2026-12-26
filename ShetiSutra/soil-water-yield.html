@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>मृदा आरोग्य, पाणी व उत्पन्न कॅल्क्युलेटर | ShetiSutra</title>
+  <meta name="description" content="ShetiSutra — माती परीक्षण विश्लेषण, सिंचन पाण्याची गरज आणि पीक उत्पादन व नफा अंदाज कॅल्क्युलेटर.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5d1">
+  <link rel="stylesheet" href="css/pages.css?v=5d1">
+  <link rel="stylesheet" href="css/farmer-tools.css?v=5d1">
+  <link rel="stylesheet" href="css/soil-water.css?v=5d1">
+  <link rel="stylesheet" href="css/responsive.css?v=5d1">
+</head>
+<body data-page-title="title_soil_water_yield">
+  <a href="#main-content" class="skip-link" data-i18n="skip_to_content">मुख्य मजकुराकडे जा</a>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-bar-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</span>
+      <span data-i18n="topbar_note">भारतीय शेतकऱ्यांसाठी बहुभाषिक कृषी ज्ञानमंच</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="ShetiSutra Home">
+        <img src="assets/icons/logo.svg" alt="ShetiSutra Logo" width="42" height="42">
+        <span class="brand-text">
+          <span class="brand-name">ShetiSutra</span>
+          <span class="brand-sub" data-i18n="brand_sub">शेतीसूत्र • कृषी माहिती पोर्टल</span>
+        </span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+          <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+          <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+          <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+          <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+          <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+          <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+          <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+          <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="mr" aria-pressed="true">मराठी</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिंदी</button>
+        </div>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menu_open_aria">☰</button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+        <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+        <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+        <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+        <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+        <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+        <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+        <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+        <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero page-hero-photo tint-teal">
+      <img src="assets/images/hero-farm.jpg" alt="पुणे, महाराष्ट्रातील हिरवीगार शेतजमीन व निसर्ग" class="page-hero-bg">
+      <div class="page-hero-overlay"></div>
+      <div class="container">
+        <p class="breadcrumb">
+          <a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a> /
+          <a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a> /
+          <span data-i18n="sw_nav_title">मृदा, पाणी व उत्पन्न</span>
+        </p>
+        <h1 class="page-hero-title" data-i18n="sw_hero_title">मृदा आरोग्य, पाण्याची गरज व उत्पन्न अंदाज</h1>
+        <p class="page-hero-desc" data-i18n="sw_hero_desc">माती परीक्षण विश्लेषण, सिंचन पाण्याचा पारदर्शक हिशेब आणि अपेक्षित उत्पादन व नफ्याचा त्वरित अंदाज — मराठी, हिंदी व इंग्रजीमध्ये.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Cross-Stage Farmer Ecosystem Nav (5B / 5C / 5D) -->
+        <nav class="sw-stage-nav" aria-label="Farmer Assistance Modules">
+          <a href="farmer-tools.html">🧰 <span data-i18n="nav_farmer_tools">शेतकरी साधने</span></a>
+          <a href="crop-health.html">🛡️ <span data-i18n="ch_nav_hub">पीक आरोग्य</span></a>
+          <a href="crop-maintenance.html">📅 <span data-i18n="cm_nav_hub">पीक व्यवस्थापन</span></a>
+          <a href="soil-water-yield.html" class="active">🧪 <span data-i18n="sw_nav_title">मृदा, पाणी व उत्पन्न</span></a>
+        </nav>
+
+        <!-- 3 Visually Distinct Tool Jump Cards -->
+        <div class="sw-tool-switcher">
+          <a href="#soilSection" class="sw-switch-btn soil">
+            <span class="sw-switch-icon" aria-hidden="true">🧪</span>
+            <span>
+              <span class="sw-switch-title" data-i18n="sw_soil_title">१. मृदा आरोग्य विश्लेषक</span>
+              <span class="sw-switch-sub" data-i18n="sw_soil_short">pH, N-P-K, सेंद्रिय कर्ब व EC</span>
+            </span>
+          </a>
+          <a href="#waterSection" class="sw-switch-btn water">
+            <span class="sw-switch-icon" aria-hidden="true">💧</span>
+            <span>
+              <span class="sw-switch-title" data-i18n="sw_water_title">२. पाण्याची गरज कॅल्क्युलेटर</span>
+              <span class="sw-switch-sub" data-i18n="sw_water_short">ठिबक, तुषार व पाट सिंचन तुलना</span>
+            </span>
+          </a>
+          <a href="#yieldSection" class="sw-switch-btn yield">
+            <span class="sw-switch-icon" aria-hidden="true">🌾</span>
+            <span>
+              <span class="sw-switch-title" data-i18n="sw_yield_title">३. पीक उत्पादन व नफा अंदाज</span>
+              <span class="sw-switch-sub" data-i18n="sw_yield_short">उत्पन्न, खर्च व ब्रेक-इव्हन दर</span>
+            </span>
+          </a>
+        </div>
+
+        <!-- =================================================
+             TOOL 1: SOIL HEALTH ANALYZER (Terracotta Theme)
+             ================================================= -->
+        <section id="soilSection" class="sw-module soil">
+          <div class="sw-module-banner">
+            <img src="assets/images/story-soil.jpg" alt="शेतजमीन व सुपीक माती" loading="lazy">
+            <div class="sw-module-overlay"></div>
+            <div class="sw-module-banner-content">
+              <span class="sw-module-tag" data-i18n="sw_soil_tag">Soil Health Card संदर्भ</span>
+              <h2 data-i18n="sw_soil_title">१. मृदा आरोग्य विश्लेषक</h2>
+              <p data-i18n="sw_soil_desc">प्रयोगशाळेतील माती परीक्षण अहवालातील मूल्ये भरा व ICAR मानकांनुसार सोपे विश्लेषण पहा.</p>
+            </div>
+          </div>
+          <div class="sw-module-body">
+            <div class="sw-workspace">
+              <div class="sw-input-box">
+                <form id="swSoilForm" novalidate>
+                  <div class="sw-form-grid">
+                    <div class="form-group">
+                      <label class="form-label" for="swSoilType" data-i18n="sw_lbl_soil_type">मातीचा प्रकार</label>
+                      <select id="swSoilType" class="form-control"></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swSoilDate" data-i18n="sw_lbl_test_date">परीक्षण दिनांक</label>
+                      <input type="date" id="swSoilDate" class="form-control">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swSoilPH" data-i18n="sw_param_ph">सामू (pH)</label>
+                      <input type="number" id="swSoilPH" class="form-control" step="0.1" min="0" max="14" placeholder="उदा. 7.1">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swSoilOC" data-i18n="sw_param_oc">सेंद्रिय कर्ब (OC %)</label>
+                      <input type="number" id="swSoilOC" class="form-control" step="0.01" min="0" placeholder="उदा. 0.55">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swSoilEC" data-i18n="sw_param_ec">विद्युत वाहकता (EC dS/m)</label>
+                      <input type="number" id="swSoilEC" class="form-control" step="0.01" min="0" placeholder="उदा. 0.45">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swSoilN" data-i18n="sw_param_n">उपलब्ध नत्र (N kg/ha)</label>
+                      <input type="number" id="swSoilN" class="form-control" step="1" min="0" placeholder="उदा. 260">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swSoilP" data-i18n="sw_param_p">उपलब्ध स्फुरद (P kg/ha)</label>
+                      <input type="number" id="swSoilP" class="form-control" step="0.1" min="0" placeholder="उदा. 18">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swSoilK" data-i18n="sw_param_k">उपलब्ध पालाश (K kg/ha)</label>
+                      <input type="number" id="swSoilK" class="form-control" step="1" min="0" placeholder="उदा. 240">
+                    </div>
+                  </div>
+                  <div class="form-actions mt-2">
+                    <button type="submit" class="btn btn-primary btn-sm" data-i18n="sw_btn_save_soil">माती नोंद जतन करा</button>
+                    <button type="reset" class="btn btn-outline btn-sm" data-i18n="btn_reset_filters">फिल्टर साफ करा</button>
+                  </div>
+                </form>
+                <div class="mt-3">
+                  <h3 style="font-size:0.9rem;font-weight:800;color:var(--color-forest-deep);" data-i18n="sw_saved_soil_t">जतन केलेल्या माती नोंदी</h3>
+                  <div id="swSoilSavedList" class="sw-saved-list"></div>
+                </div>
+              </div>
+              <div id="swSoilResult" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================================================
+             TOOL 2: SMART WATER REQUIREMENT CALCULATOR (Sky Blue)
+             ================================================= -->
+        <section id="waterSection" class="sw-module water">
+          <div class="sw-module-banner">
+            <img src="assets/images/tech-drip.jpg" alt="ठिबक सिंचन प्रणाली" loading="lazy">
+            <div class="sw-module-overlay"></div>
+            <div class="sw-module-banner-content">
+              <span class="sw-module-tag" data-i18n="sw_water_tag">FAO-56 / ICAR संदर्भ</span>
+              <h2 data-i18n="sw_water_title">२. पाण्याची गरज कॅल्क्युलेटर</h2>
+              <p data-i18n="sw_water_desc">पीक, क्षेत्र, मातीचा प्रकार आणि सिंचन पद्धतीनुसार दैनंदिन व साप्ताहिक अंदाजित पाण्याची गरज पहा.</p>
+            </div>
+          </div>
+          <div class="sw-module-body">
+            <div class="sw-workspace">
+              <div class="sw-input-box">
+                <form id="swWaterForm" novalidate>
+                  <div class="sw-form-grid">
+                    <div class="form-group">
+                      <label class="form-label" for="swWaterCrop" data-i18n="ft_label_crop">पीक</label>
+                      <select id="swWaterCrop" class="form-control"></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swWaterSoil" data-i18n="sw_lbl_soil_type">मातीचा प्रकार</label>
+                      <select id="swWaterSoil" class="form-control"></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swWaterArea" data-i18n="ft_label_area">शेतीचे क्षेत्र</label>
+                      <input type="number" id="swWaterArea" class="form-control" step="0.1" min="0.1" value="1">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swWaterUnit" data-i18n="ft_label_area_unit">क्षेत्र एकक</label>
+                      <select id="swWaterUnit" class="form-control"></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swWaterMethod" data-i18n="sw_lbl_method">सिंचन पद्धत</label>
+                      <select id="swWaterMethod" class="form-control"></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swWaterStage" data-i18n="sw_lbl_stage">पिकाची अवस्था</label>
+                      <select id="swWaterStage" class="form-control"></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swWaterRain" data-i18n="sw_lbl_rain">अपेक्षित पाऊस (mm/दिवस)</label>
+                      <input type="number" id="swWaterRain" class="form-control" step="0.5" min="0" value="0">
+                    </div>
+                  </div>
+                </form>
+              </div>
+              <div id="swWaterResult" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================================================
+             TOOL 3: YIELD & PROFIT ESTIMATOR (Amber/Green Theme)
+             ================================================= -->
+        <section id="yieldSection" class="sw-module yield">
+          <div class="sw-module-banner">
+            <img src="assets/images/crop-wheat.jpg" alt="बहरलेले गव्हाचे शेत व उत्पादन" loading="lazy">
+            <div class="sw-module-overlay"></div>
+            <div class="sw-module-banner-content">
+              <span class="sw-module-tag" data-i18n="sw_yield_tag">अंदाजित आर्थिक नियोजन</span>
+              <h2 data-i18n="sw_yield_title">३. पीक उत्पादन व नफा अंदाज</h2>
+              <p data-i18n="sw_yield_desc">तुमचे अपेक्षित उत्पादन, बाजारभाव आणि खर्च भरून निव्वळ नफा व ब्रेक-इव्हन दर त्वरित पहा.</p>
+            </div>
+          </div>
+          <div class="sw-module-body">
+            <div class="sw-workspace">
+              <div class="sw-input-box">
+                <form id="swYieldForm" novalidate>
+                  <div class="sw-form-grid">
+                    <div class="form-group">
+                      <label class="form-label" for="swYieldCrop" data-i18n="ft_label_crop">पीक</label>
+                      <select id="swYieldCrop" class="form-control"></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swYieldArea" data-i18n="ft_label_area">शेतीचे क्षेत्र</label>
+                      <input type="number" id="swYieldArea" class="form-control" step="0.1" min="0.1" value="1">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swYieldUnit" data-i18n="ft_label_area_unit">क्षेत्र एकक</label>
+                      <select id="swYieldUnit" class="form-control"></select>
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swYieldPerUnit" data-i18n="sw_lbl_yield_unit">अपेक्षित उत्पादन (क्विंटल/एकक)</label>
+                      <input type="number" id="swYieldPerUnit" class="form-control" step="0.5" min="0" value="0">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swYieldPrice" data-i18n="sw_lbl_price_q">अपेक्षित बाजारभाव (₹/क्विंटल)</label>
+                      <input type="number" id="swYieldPrice" class="form-control" step="10" min="0" value="0">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swExpSeeds" data-i18n="ft_cat_seeds">बियाणे व रोपे</label>
+                      <input type="number" id="swExpSeeds" class="form-control" step="10" min="0" value="0">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swExpFert" data-i18n="ft_cat_fertilizers">खते</label>
+                      <input type="number" id="swExpFert" class="form-control" step="10" min="0" value="0">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swExpPest" data-i18n="ft_cat_protection">पीक संरक्षण व कीटकनाशके</label>
+                      <input type="number" id="swExpPest" class="form-control" step="10" min="0" value="0">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swExpIrr" data-i18n="ft_cat_irrigation">सिंचन व वीज</label>
+                      <input type="number" id="swExpIrr" class="form-control" step="10" min="0" value="0">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swExpLabour" data-i18n="ft_cat_labour">मजुरी</label>
+                      <input type="number" id="swExpLabour" class="form-control" step="10" min="0" value="0">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swExpTrans" data-i18n="ft_cat_transport">वाहतूक</label>
+                      <input type="number" id="swExpTrans" class="form-control" step="10" min="0" value="0">
+                    </div>
+                    <div class="form-group">
+                      <label class="form-label" for="swExpOther" data-i18n="ft_cat_other">इतर खर्च</label>
+                      <input type="number" id="swExpOther" class="form-control" step="10" min="0" value="0">
+                    </div>
+                  </div>
+                  <div class="form-actions mt-2">
+                    <button type="submit" class="btn btn-gold btn-sm" data-i18n="sw_btn_save_yield">उत्पादन अंदाज जतन करा</button>
+                    <a href="farming-calculator.html" class="btn btn-outline btn-sm" data-i18n="sw_link_full_calc">तपशीलवार कॅल्क्युलेटर →</a>
+                  </div>
+                </form>
+                <div class="mt-3">
+                  <h3 style="font-size:0.9rem;font-weight:800;color:var(--color-forest-deep);" data-i18n="sw_saved_yield_t">जतन केलेले उत्पादन अंदाज</h3>
+                  <div id="swYieldSavedList" class="sw-saved-list"></div>
+                </div>
+              </div>
+              <div id="swYieldResult" aria-live="polite"></div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/icons/logo.svg" alt="ShetiSutra Logo" width="40" height="40">
+            <span><span class="footer-brand-name">ShetiSutra</span><span class="footer-brand-sub">शेतीसूत्र</span></span>
+          </div>
+          <p class="footer-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</p>
+          <p class="footer-desc" data-i18n="footer_desc">भारतीय शेतकऱ्यांसाठी, विशेषतः महाराष्ट्रातील शेतकऱ्यांसाठी मराठी, इंग्रजी आणि हिंदीतील माहितीपूर्ण कृषी पोर्टल.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_pages">महत्त्वाची पृष्ठे</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+            <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+            <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+            <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_more">अधिक माहिती</h3>
+          <ul class="footer-links">
+            <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+            <li><a href="crop-maintenance.html" data-i18n="cm_nav_hub">पीक व्यवस्थापन</a></li>
+            <li><a href="crop-health.html" data-i18n="ch_nav_hub">पीक आरोग्य</a></li>
+            <li><a href="soil-water-yield.html" data-i18n="sw_nav_title">मृदा, पाणी व उत्पन्न</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_official">उपयुक्त सरकारी दुवे</h3>
+          <ul class="footer-links">
+            <li><a href="https://soilhealth.dac.gov.in/" target="_blank" rel="noopener noreferrer">Soil Health Card ↗</a></li>
+            <li><a href="https://icar.org.in/" target="_blank" rel="noopener noreferrer">ICAR ↗</a></li>
+            <li><a href="https://mpkv.ac.in/" target="_blank" rel="noopener noreferrer">MPKV Rahuri ↗</a></li>
+            <li><a href="https://www.enam.gov.in/" target="_blank" rel="noopener noreferrer">e-NAM ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ShetiSutra</span>
+        <span data-i18n="footer_note">SYBCA शैक्षणिक प्रकल्प • HTML5, CSS3 आणि Vanilla JavaScript ने निर्मित.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="वर जा" data-i18n-aria="back_top_aria">↑</button>
+
+  <script src="js/translations.js?v=5d1"></script>
+  <script src="js/main.js?v=5d1"></script>
+  <script src="js/soil-water-core.js?v=5d2"></script>
+  <script src="js/soil-water-ui.js?v=5d1"></script>
+</body>
+</html>

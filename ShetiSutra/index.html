@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>मुख्यपृष्ठ | ShetiSutra</title>
+  <meta name="description" content="ShetiSutra — शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध. भारतीय आणि महाराष्ट्रातील शेतकऱ्यांसाठी मराठी, इंग्रजी आणि हिंदीतील कृषी माहिती पोर्टल.">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5d1">
+  <link rel="stylesheet" href="css/pages.css?v=5d1">
+  <link rel="stylesheet" href="css/responsive.css?v=5d1">
+</head>
+<body data-page-title="title_home">
+  <a href="#main-content" class="skip-link" data-i18n="skip_to_content">मुख्य मजकुराकडे जा</a>
+
+  <!-- Top tagline strip -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <span class="top-bar-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</span>
+      <span data-i18n="topbar_note">भारतीय शेतकऱ्यांसाठी बहुभाषिक कृषी ज्ञानमंच</span>
+    </div>
+  </div>
+
+  <!-- Shared Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="ShetiSutra Home">
+        <img src="assets/icons/logo.svg" alt="ShetiSutra Logo" width="42" height="42">
+        <span class="brand-text">
+          <span class="brand-name">ShetiSutra</span>
+          <span class="brand-sub" data-i18n="brand_sub">शेतीसूत्र • कृषी माहिती पोर्टल</span>
+        </span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+          <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+          <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+          <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+          <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+          <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+          <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+          <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+          <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" aria-label="Language selector">
+          <button type="button" class="lang-btn active" data-lang="mr" aria-pressed="true">मराठी</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi" aria-pressed="false">हिंदी</button>
+        </div>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileNav" data-i18n-aria="menu_open_aria">☰</button>
+      </div>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation">
+      <ul>
+        <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+        <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+        <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+        <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+        <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+        <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+        <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+          <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+        <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero">
+      <img src="assets/images/hero-farm.jpg" alt="पुणे, महाराष्ट्रातील हिरवीगार शेतजमीन" class="hero-bg">
+      <div class="hero-overlay"></div>
+      <div class="container">
+        <div class="hero-content">
+          <span class="hero-badge" data-i18n="hero_badge">महाराष्ट्र व भारतीय शेतकऱ्यांसाठी</span>
+          <h1 class="hero-title"><span data-i18n="hero_title">ShetiSutra</span> <span class="hero-title-dev">शेतीसूत्र</span></h1>
+          <p class="hero-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</p>
+          <p class="hero-text" data-i18n="hero_text">पीक लागवड, आधुनिक शाश्वत शेती तंत्रज्ञान, प्रमाणित शेतकरी यशोगाथा, अधिकृत सरकारी योजना आणि कृषी संसाधने — सर्व माहिती एकाच सोप्या, विश्वासार्ह आणि बहुभाषिक पोर्टलवर.</p>
+          <div class="hero-actions">
+            <a href="crops.html" class="btn btn-gold" data-i18n="btn_explore_crops">पीक मार्गदर्शक पहा</a>
+            <a href="schemes.html" class="btn btn-outline-light" data-i18n="btn_view_schemes">सरकारी योजना पहा</a>
+          </div>
+          <div class="hero-trust-row">
+            <span data-i18n="hero_trust_1">मराठी, हिंदी आणि इंग्रजी</span>
+            <span data-i18n="hero_trust_2">प्रमाणित सरकारी स्रोत</span>
+            <span data-i18n="hero_trust_3">मोबाईलसाठी अनुकूल डिझाइन</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Introduction Section -->
+    <section class="section">
+      <div class="container">
+        <div class="intro-box">
+          <div>
+            <span class="section-eyebrow" data-i18n="intro_eyebrow">ShetiSutra बद्दल</span>
+            <h2 class="section-title" data-i18n="intro_title">शेतकऱ्यांसाठी सोपी, अचूक आणि विश्वासार्ह माहिती</h2>
+            <p class="section-subtitle" data-i18n="intro_desc">ShetiSutra हा भारतीय शेतकऱ्यांसाठी, विशेषतः महाराष्ट्रातील शेतकरी बांधवांसाठी तयार केलेला आधुनिक कृषी माहिती मंच आहे. येथे मराठी, हिंदी आणि इंग्रजी या तीनही भाषांमध्ये पीक नियोजन, जलसंधारण, सेंद्रिय शेती आणि सरकारी योजनांची अधिकृत माहिती सोप्या भाषेत दिली आहे.</p>
+          </div>
+          <div class="intro-highlights">
+            <div class="highlight-stat">
+              <strong>9</strong>
+              <span data-i18n="stat_crops">प्रमुख पिके</span>
+            </div>
+            <div class="highlight-stat">
+              <strong>7</strong>
+              <span data-i18n="stat_techniques">शेती तंत्रे</span>
+            </div>
+            <div class="highlight-stat">
+              <strong>8</strong>
+              <span data-i18n="stat_schemes">अधिकृत योजना</span>
+            </div>
+            <div class="highlight-stat">
+              <strong>3</strong>
+              <span data-i18n="stat_langs">समर्थित भाषा</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Navigation Cards -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow" data-i18n="quick_eyebrow">झटपट प्रवेश</span>
+          <h2 class="section-title" data-i18n="quick_title">तुम्हाला कोणती माहिती हवी आहे?</h2>
+        </div>
+        <div class="grid grid-3">
+          <a href="crops.html" class="quick-card">
+            <span class="quick-icon" aria-hidden="true">🌾</span>
+            <h3 data-i18n="quick_crops_t">पीक मार्गदर्शक</h3>
+            <p data-i18n="quick_crops_d">कांदा, द्राक्ष, ऊस, कापूस, सोयाबीन, गहू व भात लागवड माहिती.</p>
+            <span class="quick-arrow" data-i18n="btn_read_more">अधिक वाचा →</span>
+          </a>
+          <a href="techniques.html" class="quick-card">
+            <span class="quick-icon" aria-hidden="true">💧</span>
+            <h3 data-i18n="quick_tech_t">शेती तंत्रज्ञान</h3>
+            <p data-i18n="quick_tech_d">ठिबक सिंचन, सेंद्रिय शेती, गांडूळखत, मल्चिंग व पॉलीहाऊस.</p>
+            <span class="quick-arrow" data-i18n="btn_read_more">अधिक वाचा →</span>
+          </a>
+          <a href="stories.html" class="quick-card">
+            <span class="quick-icon" aria-hidden="true">🏆</span>
+            <h3 data-i18n="quick_stories_t">शेतकरी यशोगाथा</h3>
+            <p data-i18n="quick_stories_d">पद्मश्री सन्मानित व प्रमाणित भारतीय शेतकऱ्यांचे खरे अनुभव.</p>
+            <span class="quick-arrow" data-i18n="btn_read_more">अधिक वाचा →</span>
+          </a>
+          <a href="schemes.html" class="quick-card">
+            <span class="quick-icon" aria-hidden="true">🏛️</span>
+            <h3 data-i18n="quick_schemes_t">सरकारी योजना</h3>
+            <p data-i18n="quick_schemes_d">PM-KISAN, पीक विमा, PM-KUSUM, PMKSY आणि PoCRA.</p>
+            <span class="quick-arrow" data-i18n="btn_read_more">अधिक वाचा →</span>
+          </a>
+          <a href="weather-market.html" class="quick-card">
+            <span class="quick-icon" aria-hidden="true">🌦️</span>
+            <h3 data-i18n="quick_wm_t">हवामान व बाजारभाव</h3>
+            <p data-i18n="quick_wm_d">नमुना डेमो माहिती व अधिकृत IMD / Agmarknet / e-NAM दुवे.</p>
+            <span class="quick-arrow" data-i18n="btn_read_more">अधिक वाचा →</span>
+          </a>
+          <a href="resources.html" class="quick-card">
+            <span class="quick-icon" aria-hidden="true">📚</span>
+            <h3 data-i18n="quick_res_t">कृषी संसाधने</h3>
+            <p data-i18n="quick_res_d">कृषी विद्यापीठे, शासकीय संकेतस्थळे आणि शैक्षणिक मार्गदर्शिका.</p>
+            <span class="quick-arrow" data-i18n="btn_read_more">अधिक वाचा →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Crops -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="home_crops_eyebrow">निवडक पिके</span>
+          <h2 class="section-title" data-i18n="home_crops_title">महाराष्ट्रातील प्रमुख पिके</h2>
+          <p class="section-subtitle" data-i18n="home_crops_sub">हंगाम, जमीन, सिंचन आणि काढणीच्या उपयुक्त मार्गदर्शनासह प्रमुख पिकांची ओळख.</p>
+        </div>
+        <div id="homeFeaturedCrops" class="grid grid-3"></div>
+        <div class="text-center mt-4">
+          <a href="crops.html" class="btn btn-primary" data-i18n="btn_all_crops">सर्व पिके पहा</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photographic Divider: Maharashtra Vineyard Horizon -->
+    <div class="photo-divider" aria-hidden="true">
+      <img src="assets/images/crop-grapes.jpg" alt="नाशिक, महाराष्ट्रातील द्राक्ष बाग आणि हिरव्यागार रांगा" class="photo-divider-bg" loading="lazy">
+      <div class="photo-divider-overlay"></div>
+      <div class="container">
+        <div class="photo-divider-card blue-accent">
+          <span class="section-eyebrow" data-i18n="home_tech_eyebrow">आधुनिक पद्धती</span>
+          <p data-i18n="home_tech_sub">पाण्याची बचत, मातीचे आरोग्य आणि शाश्वत उत्पादनासाठी उपयुक्त तंत्रे.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Farming Techniques -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="home_tech_eyebrow">आधुनिक पद्धती</span>
+          <h2 class="section-title" data-i18n="home_tech_title">उपयुक्त शेती तंत्रज्ञान</h2>
+          <p class="section-subtitle" data-i18n="home_tech_sub">पाण्याची बचत, मातीचे आरोग्य आणि शाश्वत उत्पादनासाठी उपयुक्त तंत्रे.</p>
+        </div>
+        <div id="homeFeaturedTechniques" class="grid grid-3"></div>
+        <div class="text-center mt-4">
+          <a href="techniques.html" class="btn btn-outline" data-i18n="btn_all_techniques">सर्व तंत्रे पहा</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photographic Divider: Indian Paddy Fields Landscape -->
+    <div class="photo-divider" aria-hidden="true">
+      <img src="assets/images/story-natural.jpg" alt="भारतीय भातशेती आणि शेतकरी" class="photo-divider-bg" loading="lazy">
+      <div class="photo-divider-overlay"></div>
+      <div class="container">
+        <div class="photo-divider-card terra-accent">
+          <span class="section-eyebrow" data-i18n="home_stories_eyebrow">खरे अनुभव</span>
+          <p data-i18n="home_stories_sub">अधिकृत पुरस्कार व विश्वासार्ह स्रोतांनी प्रमाणित केलेल्या खऱ्या कथा.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Farmer Stories -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="home_stories_eyebrow">खरे अनुभव</span>
+          <h2 class="section-title" data-i18n="home_stories_title">प्रेरणादायी शेतकरी यशोगाथा</h2>
+          <p class="section-subtitle" data-i18n="home_stories_sub">अधिकृत पुरस्कार व विश्वासार्ह स्रोतांनी प्रमाणित केलेल्या खऱ्या कथा.</p>
+        </div>
+        <div id="homeFeaturedStories" class="grid grid-2"></div>
+        <div class="text-center mt-4">
+          <a href="stories.html" class="btn btn-outline" data-i18n="btn_all_stories">सर्व यशोगाथा पहा</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Government Schemes Highlights -->
+    <section class="section section-cream">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" data-i18n="home_schemes_eyebrow">शेतकरी कल्याण</span>
+          <h2 class="section-title" data-i18n="home_schemes_title">प्रमुख सरकारी योजना</h2>
+          <p class="section-subtitle" data-i18n="home_schemes_sub">अधिकृत केंद्र व महाराष्ट्र राज्य योजनांची पात्रता व पोर्टल दुवे.</p>
+        </div>
+        <div id="homeFeaturedSchemes" class="grid grid-3"></div>
+        <div class="text-center mt-4">
+          <a href="schemes.html" class="btn btn-primary" data-i18n="btn_all_schemes">सर्व योजना पहा</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agriculture Information Highlights + CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-eyebrow" data-i18n="home_info_eyebrow">कृषी माहिती ठळक मुद्दे</span>
+          <h2 class="section-title" data-i18n="home_info_title">योग्य नियोजनासाठी महत्त्वाच्या बाबी</h2>
+        </div>
+        <div class="grid grid-3 mb-3">
+          <article class="photo-feature-card accent-terra">
+            <img src="assets/images/story-soil.jpg" alt="सुपीक शेतजमीन आणि पिके" loading="lazy">
+            <div class="photo-feature-body">
+              <h3 data-i18n="info_1_t">माती परीक्षण प्रथम</h3>
+              <p data-i18n="info_1_d">रासायनिक खते वापरण्यापूर्वी मृदा आरोग्य पत्रिकेनुसार मातीची तपासणी करावी; त्यामुळे खर्च वाचतो व जमीन सुपीक राहते.</p>
+            </div>
+          </article>
+          <article class="photo-feature-card accent-blue">
+            <img src="assets/images/tech-drip.jpg" alt="ठिबक सिंचन पाणी नियोजन" loading="lazy">
+            <div class="photo-feature-body">
+              <h3 data-i18n="info_2_t">पाण्याचे काटेकोर नियोजन</h3>
+              <p data-i18n="info_2_d">ठिबक सिंचन, तुषार सिंचन आणि पाचट/मल्चिंगच्या वापरामुळे कमी पाण्यात अधिक शाश्वत उत्पादन शक्य होते.</p>
+            </div>
+          </article>
+          <article class="photo-feature-card accent-amber">
+            <img src="assets/images/crop-cotton.jpg" alt="कापूस पिकाचे शेत" loading="lazy">
+            <div class="photo-feature-body">
+              <h3 data-i18n="info_3_t">अधिकृत पोर्टलवरूनच अर्ज</h3>
+              <p data-i18n="info_3_d">कोणत्याही सरकारी योजनेसाठी केवळ .gov.in किंवा राज्य शासनाच्या अधिकृत संकेतस्थळाचाच वापर करा.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="cta-banner mt-4">
+          <img src="assets/images/crop-rice.jpg" alt="" class="cta-bg" loading="lazy">
+          <div class="cta-overlay"></div>
+          <div class="cta-banner-inner">
+            <h2 data-i18n="cta_title">हवामान व बाजारभावाच्या अधिकृत स्रोतांची माहिती हवी आहे का?</h2>
+            <p data-i18n="cta_desc">IMD हवामान अंदाज, Agmarknet आणि e-NAM अधिकृत पोर्टल दुव्यांसह नमुना बाजारभाव डॅशबोर्ड पहा.</p>
+            <a href="weather-market.html" class="btn btn-gold" data-i18n="cta_btn">हवामान व बाजार विभाग पहा</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/icons/logo.svg" alt="ShetiSutra Logo" width="40" height="40">
+            <span><span class="footer-brand-name">ShetiSutra</span><span class="footer-brand-sub">शेतीसूत्र</span></span>
+          </div>
+          <p class="footer-tagline">शेतीला ज्ञानाची जोड, प्रगतीचा नवा शोध.</p>
+          <p class="footer-desc" data-i18n="footer_desc">भारतीय शेतकऱ्यांसाठी, विशेषतः महाराष्ट्रातील शेतकऱ्यांसाठी मराठी, इंग्रजी आणि हिंदीतील माहितीपूर्ण कृषी पोर्टल.</p>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_pages">महत्त्वाची पृष्ठे</h3>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="nav_home">मुख्यपृष्ठ</a></li>
+            <li><a href="crops.html" data-i18n="nav_crops">पीक मार्गदर्शक</a></li>
+            <li><a href="techniques.html" data-i18n="nav_techniques">शेती तंत्रज्ञान</a></li>
+            <li><a href="stories.html" data-i18n="nav_stories">यशोगाथा</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_more">अधिक माहिती</h3>
+          <ul class="footer-links">
+            <li><a href="schemes.html" data-i18n="nav_schemes">सरकारी योजना</a></li>
+            <li><a href="weather-market.html" data-i18n="nav_weather_market">हवामान व बाजार</a></li>
+            <li><a href="resources.html" data-i18n="nav_resources">संसाधने</a></li>
+          <li><a href="farmer-tools.html" data-i18n="nav_farmer_tools">शेतकरी साधने</a></li>
+            <li><a href="crop-health.html" data-i18n="ch_nav_hub">पीक आरोग्य</a></li>
+            <li><a href="about.html" data-i18n="nav_about">आमच्याबद्दल</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading" data-i18n="footer_official">उपयुक्त सरकारी दुवे</h3>
+          <ul class="footer-links">
+            <li><a href="https://pmkisan.gov.in/" target="_blank" rel="noopener noreferrer">PM-KISAN ↗</a></li>
+            <li><a href="https://pmfby.gov.in/" target="_blank" rel="noopener noreferrer">PMFBY ↗</a></li>
+            <li><a href="https://mahadbt.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer">MahaDBT ↗</a></li>
+            <li><a href="https://www.enam.gov.in/" target="_blank" rel="noopener noreferrer">e-NAM ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 ShetiSutra</span>
+        <span data-i18n="footer_note">SYBCA शैक्षणिक प्रकल्प • HTML5, CSS3 आणि Vanilla JavaScript ने निर्मित.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="वर जा" data-i18n-aria="back_top_aria">↑</button>
+
+  <script src="js/translations.js?v=5d1"></script>
+  <script src="js/main.js?v=5d1"></script>
+  <script src="js/search.js?v=5d1"></script>
+  <script src="js/crops.js?v=5d1"></script>
+</body>
+</html>
